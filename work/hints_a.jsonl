@@ -38,7 +38,7 @@
 {"id": "Q038", "hint": "Rule 147: a stalled queue at green is usually inattention, not defiance; give it a moment before using the horn."}
 {"id": "Q039", "hint": "Rule 126: the two-second gap is a measure of consideration as much as of physics."}
 {"id": "Q040", "hint": "Rule 147: keep the car sealed and your composure, and if a threat develops dial emergency services once it is safe."}
-{"id": "Q041", "hint": "Rule 126: at 30 mph thinking takes 9 m and braking 14 m, so add the two together."}
+{"id": "Q041", "hint": "Rule 126: add the thinking distance to the braking distance for 30 mph."}
 {"id": "Q042", "hint": "Rule 126: at 70 mph thinking is 21 m and braking 75 m, giving the overall figure in metres."}
 {"id": "Q043", "hint": "Rule 126: wet roads roughly double braking distance, so the time gap has to grow to match."}
 {"id": "Q044", "hint": "Rule 126: separate thinking from braking. The braking element is the larger share of the 73 m total at 60 mph."}
@@ -74,12 +74,12 @@
 {"id": "Q074", "hint": "A crest can hide oncoming traffic until it is very close; reduce speed and expect to yield."}
 {"id": "Q075", "hint": "Rule 167: a long vehicle turning left needs a wide sweep, so the gap on its inside closes fast."}
 {"id": "Q076", "hint": "A red triangle warns of a hazard ahead; the skidding car points to the surface under your tyres."}
-{"id": "Q077", "hint": "Rule 195: priority on a zebra crossing is not time-limited; wait until the pedestrian is clear."}
+{"id": "Q077", "hint": "Rule 195: give way to people waiting to cross, and always once they are on the crossing."}
 {"id": "Q078", "hint": "Think about unloading and stopping near shops; the carriageway may be partly blocked without warning."}
 {"id": "Q079", "hint": "Rule 126: compare the 23 m figure for 30 mph with the 30 m you have, and think hard about swerving."}
 {"id": "Q080", "hint": "Sightlines fail at the bottom of a dip, so drive so you could stop for whatever is hidden there."}
 {"id": "Q081", "hint": "Rule 212: the clearance for a cyclist is measured in metres, is more than one, and grows with speed."}
-{"id": "Q082", "hint": "Rule 195: a zebra crossing creates a duty to yield to people on it, so approach ready to stop."}
+{"id": "Q082", "hint": "Rule 195: since 2022 the duty starts before the pedestrian steps off the kerb."}
 {"id": "Q083", "hint": "Rule 211: look specifically for the narrow outline; a bike can be hidden behind a pillar or a car bonnet."}
 {"id": "Q084", "hint": "Rule 215: a horse can react to engine noise and sudden movement, so give it room and time."}
 {"id": "Q085", "hint": "Rule 213: a cyclist in the middle of a narrow lane is positioning for safety, not obstructing you."}

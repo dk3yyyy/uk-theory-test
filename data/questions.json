@@ -732,10 +732,10 @@
   ],
   "correct": "B",
   "difficulty": "medium",
-  "explanation": "At 30 mph, the thinking distance is 9m and braking distance is 14m, giving an overall stopping distance of 23 metres. (3 car lengths)",
+  "explanation": "At 30 mph, the thinking distance is 9 m and braking distance is 14 m, giving an overall stopping distance of 23 metres (about six car lengths).",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: at 30 mph thinking takes 9 m and braking 14 m, so add the two together."
+  "hint": "Rule 126: add the thinking distance to the braking distance for 30 mph."
  },
  {
   "id": "Q042",
@@ -1380,10 +1380,10 @@
   ],
   "correct": "B",
   "difficulty": "easy",
-  "explanation": "Pedestrians, once stepping onto a zebra crossing, have absolute priority. Be patient and allow them to cross fully at their own pace.",
+  "explanation": "Drivers should give way to pedestrians waiting to cross and must give way once they have stepped onto a zebra crossing (Rule 195, Rule H2). Be patient and let them cross at their own pace.",
   "hcRule": "Rule 195",
   "imageUrl": null,
-  "hint": "Rule 195: priority on a zebra crossing is not time-limited; wait until the pedestrian is clear."
+  "hint": "Rule 195: give way to people waiting to cross, and always once they are on the crossing."
  },
  {
   "id": "Q078",
@@ -1465,15 +1465,15 @@
   "options": [
    "A. Sound your horn to acknowledge them and drive through",
    "B. Flash your lights to tell them to wait",
-   "C. Slow down and give way once they step onto the crossing",
+   "C. Slow down and give way to the pedestrian waiting to cross",
    "D. Continue — they have not stepped out yet"
   ],
   "correct": "C",
   "difficulty": "easy",
-  "explanation": "You must give way to pedestrians on a zebra crossing. Once they have stepped onto the crossing, you must stop. Be prepared to stop even before they step out.",
+  "explanation": "The Highway Code (Rule 195 and Rule H2) says you should give way to pedestrians waiting to cross at a zebra crossing, and you MUST give way once they have stepped onto it. Never wave or flash someone across.",
   "hcRule": "Rule 195",
   "imageUrl": null,
-  "hint": "Rule 195: a zebra crossing creates a duty to yield to people on it, so approach ready to stop."
+  "hint": "Rule 195: since 2022 the duty starts before the pedestrian steps off the kerb."
  },
  {
   "id": "Q083",
@@ -1893,37 +1893,37 @@
   "id": "Q106",
   "category": "other-types-of-vehicle",
   "subcategory": "large-vehicles",
-  "question": "What is the blind spot area directly behind a large lorry sometimes called?",
+  "question": "Why should you avoid staying directly behind a large lorry for long?",
   "options": [
-   "A. The dead zone",
-   "B. The kill zone",
-   "C. The no-zone",
-   "D. The shadow zone"
+   "A. It blocks your view ahead and hides you from the lorry driver's mirrors",
+   "B. It shields you from rain and spray",
+   "C. It reduces your fuel consumption",
+   "D. Lorries are required to brake later than cars"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "hard",
-  "explanation": "The 'no-zone' refers to the large blind spots around trucks and lorries where the driver cannot see your vehicle. Avoid driving directly behind or beside a lorry for extended periods.",
-  "hcRule": "Rule 163",
+  "explanation": "Following a large vehicle closely blocks your view of the road ahead and puts you in the driver's blind spot. Drop back so you can see past it and the driver can see you (Rule 222).",
+  "hcRule": "Rule 222",
   "imageUrl": null,
-  "hint": "Think of the American trucking nickname for the deadly blind spots around a lorry."
+  "hint": "Rule 222: think about keeping back so you can see past a large vehicle and its driver can see you."
  },
  {
   "id": "Q107",
   "category": "other-types-of-vehicle",
   "subcategory": "buses",
-  "question": "A school bus is stopped with flashing amber lights. What does this mean?",
+  "question": "A vehicle ahead is displaying a flashing amber beacon. What does this mean?",
   "options": [
-   "A. The bus is broken down",
-   "B. Children are getting on or off — be prepared to stop",
-   "C. The bus is about to pull out",
-   "D. The bus driver needs assistance"
+   "A. It is an emergency vehicle on a call",
+   "B. It is a slow-moving vehicle — slow down and be ready to stop",
+   "C. It is a school bus with children crossing",
+   "D. You may sound your horn and pass it"
   ],
   "correct": "B",
   "difficulty": "medium",
-  "explanation": "Flashing amber lights on a school bus indicate children may be crossing the road. Be prepared to stop and wait until all children are safely across and the lights stop flashing.",
-  "hcRule": "Rule 209",
+  "explanation": "Amber beacons mark slow-moving or frequently stopping vehicles, such as bin lorries, road works vehicles and some agricultural vehicles. Slow down and be prepared to stop (Rule 220).",
+  "hcRule": "Rule 220",
   "imageUrl": null,
-  "hint": "Think about children near a stopped school bus: flashing amber is a warning to slow and be ready to stop."
+  "hint": "Rule 220: amber beacons mark vehicles that move slowly or stop often."
  },
  {
   "id": "Q108",

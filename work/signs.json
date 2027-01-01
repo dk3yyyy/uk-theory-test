@@ -1,219 +1,212 @@
 [
- {
-  "slug": "give-way",
-  "file": "assets/signs/give-way.svg",
-  "name": "Give way",
-  "meaning": "Give way to traffic on the road you are joining or crossing.",
-  "category": "priority"
- },
- {
-  "slug": "stop",
-  "file": "assets/signs/stop.svg",
-  "name": "Stop",
-  "meaning": "Stop completely at the line and give way to traffic on the major road.",
-  "category": "priority"
- },
- {
-  "slug": "no-entry",
-  "file": "assets/signs/no-entry.svg",
-  "name": "No entry",
-  "meaning": "No vehicles may enter this road.",
-  "category": "prohibition"
- },
- {
-  "slug": "speed-limit-20",
-  "file": "assets/signs/speed-limit-20.svg",
-  "name": "Speed limit 20 mph",
-  "meaning": "Maximum speed 20 mph.",
-  "category": "prohibition"
- },
- {
-  "slug": "speed-limit-30",
-  "file": "assets/signs/speed-limit-30.svg",
-  "name": "Speed limit 30 mph",
-  "meaning": "Maximum speed 30 mph.",
-  "category": "prohibition"
- },
- {
-  "slug": "speed-limit-40",
-  "file": "assets/signs/speed-limit-40.svg",
-  "name": "Speed limit 40 mph",
-  "meaning": "Maximum speed 40 mph.",
-  "category": "prohibition"
- },
- {
-  "slug": "speed-limit-50",
-  "file": "assets/signs/speed-limit-50.svg",
-  "name": "Speed limit 50 mph",
-  "meaning": "Maximum speed 50 mph.",
-  "category": "prohibition"
- },
- {
-  "slug": "speed-limit-60",
-  "file": "assets/signs/speed-limit-60.svg",
-  "name": "Speed limit 60 mph",
-  "meaning": "Maximum speed 60 mph.",
-  "category": "prohibition"
- },
- {
-  "slug": "speed-limit-70",
-  "file": "assets/signs/speed-limit-70.svg",
-  "name": "Speed limit 70 mph",
-  "meaning": "Maximum speed 70 mph.",
-  "category": "prohibition"
- },
- {
-  "slug": "national-speed-limit",
-  "file": "assets/signs/national-speed-limit.svg",
-  "name": "National speed limit",
-  "meaning": "The national speed limit applies: 60 mph on single carriageways and 70 mph on dual carriageways and motorways for cars.",
-  "category": "prohibition"
- },
- {
-  "slug": "no-overtaking",
-  "file": "assets/signs/no-overtaking.svg",
-  "name": "No overtaking",
-  "meaning": "You must not overtake any moving vehicle on this stretch of road until the restriction ends.",
-  "category": "prohibition"
- },
- {
-  "slug": "no-left-turn",
-  "file": "assets/signs/no-left-turn.svg",
-  "name": "No left turn",
-  "meaning": "No left turn for vehicular traffic.",
-  "category": "prohibition"
- },
- {
-  "slug": "no-right-turn",
-  "file": "assets/signs/no-right-turn.svg",
-  "name": "No right turn",
-  "meaning": "No right turn for vehicular traffic.",
-  "category": "prohibition"
- },
- {
-  "slug": "roundabout",
-  "file": "assets/signs/roundabout.svg",
-  "name": "Roundabout ahead",
-  "meaning": "Roundabout ahead.",
-  "category": "warning"
- },
- {
-  "slug": "bend-to-right",
-  "file": "assets/signs/bend-to-right.svg",
-  "name": "Bend to the right",
-  "meaning": "Bend to the right ahead.",
-  "category": "warning"
- },
- {
-  "slug": "bend-to-left",
-  "file": "assets/signs/bend-to-left.svg",
-  "name": "Bend to the left",
-  "meaning": "Bend to the left ahead.",
-  "category": "warning"
- },
- {
-  "slug": "crossroads",
-  "file": "assets/signs/crossroads.svg",
-  "name": "Crossroads ahead",
-  "meaning": "Crossroads ahead.",
-  "category": "warning"
- },
- {
-  "slug": "t-junction",
-  "file": "assets/signs/t-junction.svg",
-  "name": "T-junction ahead",
-  "meaning": "T-junction ahead.",
-  "category": "warning"
- },
- {
-  "slug": "school-crossing",
-  "file": "assets/signs/school-crossing.svg",
-  "name": "School crossing",
-  "meaning": "School crossing ahead: children may be crossing or waiting to cross the road.",
-  "category": "warning"
- },
- {
-  "slug": "pedestrian-crossing",
-  "file": "assets/signs/pedestrian-crossing.svg",
-  "name": "Pedestrian crossing ahead",
-  "meaning": "Pedestrian crossing ahead: be ready to stop for people waiting or crossing.",
-  "category": "warning"
- },
- {
-  "slug": "traffic-signals",
-  "file": "assets/signs/traffic-signals.svg",
-  "name": "Traffic signals ahead",
-  "meaning": "Traffic signals ahead; the lights may be against you.",
-  "category": "warning"
- },
- {
-  "slug": "road-works",
-  "file": "assets/signs/road-works.svg",
-  "name": "Road works ahead",
-  "meaning": "Road works ahead; there may be temporary speed limits and lane closures.",
-  "category": "warning"
- },
- {
-  "slug": "level-crossing-with-barrier",
-  "file": "assets/signs/level-crossing-with-barrier.svg",
-  "name": "Level crossing with barrier",
-  "meaning": "Level crossing with a gate or barrier ahead: stop when the lights show and never zig-zag around a barrier.",
-  "category": "warning"
- },
- {
-  "slug": "level-crossing-without-barrier",
-  "file": "assets/signs/level-crossing-without-barrier.svg",
-  "name": "Level crossing without barrier",
-  "meaning": "Level crossing without a gate or barrier ahead: stop, look and listen for trains before crossing.",
-  "category": "warning"
- },
- {
-  "slug": "wild-animals",
-  "file": "assets/signs/wild-animals.svg",
-  "name": "Wild animals",
-  "meaning": "Wild animals such as deer may be in the road ahead; slow down and watch the verges.",
-  "category": "warning"
- },
- {
-  "slug": "slippery-road",
-  "file": "assets/signs/slippery-road.svg",
-  "name": "Slippery road ahead",
-  "meaning": "Slippery road ahead: drive more slowly and leave more room to stop.",
-  "category": "warning"
- },
- {
-  "slug": "no-motor-vehicles",
-  "file": "assets/signs/no-motor-vehicles.svg",
-  "name": "No motor vehicles",
-  "meaning": "No motor vehicles allowed: cars and motorcycles are prohibited.",
-  "category": "prohibition"
- },
- {
-  "slug": "one-way-traffic",
-  "file": "assets/signs/one-way-traffic.svg",
-  "name": "One-way traffic",
-  "meaning": "One-way traffic: all traffic must flow in the direction of the arrow.",
-  "category": "information"
- },
- {
-  "slug": "motorway-start",
-  "file": "assets/signs/motorway-start.svg",
-  "name": "Start of motorway",
-  "meaning": "Start of a motorway: motorway rules apply from this point.",
-  "category": "information"
- },
- {
-  "slug": "no-stopping",
-  "file": "assets/signs/no-stopping.svg",
-  "name": "No stopping",
-  "meaning": "No stopping (clearway): you must not stop on the road at any time, except in an emergency.",
-  "category": "prohibition"
- },
- {
-  "slug": "parking",
-  "file": "assets/signs/parking.svg",
-  "name": "Parking",
-  "meaning": "Parking is permitted in the area shown; check any plate for times or permits.",
-  "category": "information"
- }
+  {
+    "slug": "give-way",
+    "file": "assets/signs/give-way.svg",
+    "name": "Give way",
+    "meaning": "Give way to traffic on the road you are joining or crossing.",
+    "category": "priority"
+  },
+  {
+    "slug": "stop",
+    "file": "assets/signs/stop.svg",
+    "name": "Stop",
+    "meaning": "Stop completely at the line and give way to traffic on the major road.",
+    "category": "priority"
+  },
+  {
+    "slug": "no-entry",
+    "file": "assets/signs/no-entry.svg",
+    "name": "No entry",
+    "meaning": "No vehicles may enter this road.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "speed-limit-20",
+    "file": "assets/signs/speed-limit-20.svg",
+    "name": "Speed limit 20 mph",
+    "meaning": "Maximum speed 20 mph.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "speed-limit-30",
+    "file": "assets/signs/speed-limit-30.svg",
+    "name": "Speed limit 30 mph",
+    "meaning": "Maximum speed 30 mph.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "speed-limit-40",
+    "file": "assets/signs/speed-limit-40.svg",
+    "name": "Speed limit 40 mph",
+    "meaning": "Maximum speed 40 mph.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "speed-limit-50",
+    "file": "assets/signs/speed-limit-50.svg",
+    "name": "Speed limit 50 mph",
+    "meaning": "Maximum speed 50 mph.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "speed-limit-60",
+    "file": "assets/signs/speed-limit-60.svg",
+    "name": "Speed limit 60 mph",
+    "meaning": "Maximum speed 60 mph.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "speed-limit-70",
+    "file": "assets/signs/speed-limit-70.svg",
+    "name": "Speed limit 70 mph",
+    "meaning": "Maximum speed 70 mph.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "national-speed-limit",
+    "file": "assets/signs/national-speed-limit.svg",
+    "name": "National speed limit",
+    "meaning": "The national speed limit applies: 60 mph on single carriageways and 70 mph on dual carriageways and motorways for cars.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "no-overtaking",
+    "file": "assets/signs/no-overtaking.svg",
+    "name": "No overtaking",
+    "meaning": "You must not overtake any moving vehicle on this stretch of road until the restriction ends.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "no-left-turn",
+    "file": "assets/signs/no-left-turn.svg",
+    "name": "No left turn",
+    "meaning": "No left turn for vehicular traffic.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "no-right-turn",
+    "file": "assets/signs/no-right-turn.svg",
+    "name": "No right turn",
+    "meaning": "No right turn for vehicular traffic.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "roundabout",
+    "file": "assets/signs/roundabout.svg",
+    "name": "Roundabout ahead",
+    "meaning": "Roundabout ahead.",
+    "category": "warning"
+  },
+  {
+    "slug": "bend-to-right",
+    "file": "assets/signs/bend-to-right.svg",
+    "name": "Bend to the right",
+    "meaning": "Bend to the right ahead.",
+    "category": "warning"
+  },
+  {
+    "slug": "bend-to-left",
+    "file": "assets/signs/bend-to-left.svg",
+    "name": "Bend to the left",
+    "meaning": "Bend to the left ahead.",
+    "category": "warning"
+  },
+  {
+    "slug": "crossroads",
+    "file": "assets/signs/crossroads.svg",
+    "name": "Crossroads ahead",
+    "meaning": "Crossroads ahead.",
+    "category": "warning"
+  },
+  {
+    "slug": "t-junction",
+    "file": "assets/signs/t-junction.svg",
+    "name": "T-junction ahead",
+    "meaning": "T-junction ahead.",
+    "category": "warning"
+  },
+  {
+    "slug": "school-crossing",
+    "file": "assets/signs/school-crossing.svg",
+    "name": "School crossing",
+    "meaning": "School crossing ahead: children may be crossing or waiting to cross the road.",
+    "category": "warning"
+  },
+  {
+    "slug": "pedestrian-crossing",
+    "file": "assets/signs/pedestrian-crossing.svg",
+    "name": "Pedestrian crossing ahead",
+    "meaning": "Pedestrian crossing ahead: be ready to stop for people waiting or crossing.",
+    "category": "warning"
+  },
+  {
+    "slug": "traffic-signals",
+    "file": "assets/signs/traffic-signals.svg",
+    "name": "Traffic signals ahead",
+    "meaning": "Traffic signals ahead; the lights may be against you.",
+    "category": "warning"
+  },
+  {
+    "slug": "road-works",
+    "file": "assets/signs/road-works.svg",
+    "name": "Road works ahead",
+    "meaning": "Road works ahead; there may be temporary speed limits and lane closures.",
+    "category": "warning"
+  },
+  {
+    "slug": "level-crossing-with-barrier",
+    "file": "assets/signs/level-crossing-with-barrier.svg",
+    "name": "Level crossing with barrier",
+    "meaning": "Level crossing with a gate or barrier ahead: stop when the lights show and never zig-zag around a barrier.",
+    "category": "warning"
+  },
+  {
+    "slug": "level-crossing-without-barrier",
+    "file": "assets/signs/level-crossing-without-barrier.svg",
+    "name": "Level crossing without barrier",
+    "meaning": "Level crossing without a gate or barrier ahead: stop, look and listen for trains before crossing.",
+    "category": "warning"
+  },
+  {
+    "slug": "wild-animals",
+    "file": "assets/signs/wild-animals.svg",
+    "name": "Wild animals",
+    "meaning": "Wild animals such as deer may be in the road ahead; slow down and watch the verges.",
+    "category": "warning"
+  },
+  {
+    "slug": "slippery-road",
+    "file": "assets/signs/slippery-road.svg",
+    "name": "Slippery road ahead",
+    "meaning": "Slippery road ahead: drive more slowly and leave more room to stop.",
+    "category": "warning"
+  },
+  {
+    "slug": "no-motor-vehicles",
+    "file": "assets/signs/no-motor-vehicles.svg",
+    "name": "No motor vehicles",
+    "meaning": "No motor vehicles allowed: cars and motorcycles are prohibited.",
+    "category": "prohibition"
+  },
+  {
+    "slug": "one-way-traffic",
+    "file": "assets/signs/one-way-traffic.svg",
+    "name": "One-way traffic",
+    "meaning": "One-way traffic: all traffic must flow in the direction of the arrow.",
+    "category": "information"
+  },
+  {
+    "slug": "motorway-start",
+    "file": "assets/signs/motorway-start.svg",
+    "name": "Start of motorway",
+    "meaning": "Start of a motorway: motorway rules apply from this point.",
+    "category": "information"
+  },
+  {
+    "slug": "no-stopping",
+    "file": "assets/signs/no-stopping.svg",
+    "name": "No stopping",
+    "meaning": "No stopping (clearway): you must not stop on the road at any time, except in an emergency.",
+    "category": "prohibition"
+  }
 ]
