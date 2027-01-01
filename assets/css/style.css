@@ -4,53 +4,37 @@
 */
 
 /* ── Fonts ─────────────────────────────────────────────────── */
-/* Self-hosted fonts (DM Sans, Syne) - no third-party requests */
+/* Self-hosted Google Sans (SIL Open Font Licence 1.1) - no third-party requests */
 @font-face {
-  font-family: 'DM Sans';
+  font-family: 'Google Sans';
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url(../fonts/dmsans-italic-latin-ext.woff2) format('woff2');
+  src: url(../fonts/googlesans-italic-latin-ext.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: 'DM Sans';
+  font-family: 'Google Sans';
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url(../fonts/dmsans-italic-latin.woff2) format('woff2');
+  src: url(../fonts/googlesans-italic-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: 'DM Sans';
+  font-family: 'Google Sans';
   font-style: normal;
-  font-weight: 300 700;
+  font-weight: 400 700;
   font-display: swap;
-  src: url(../fonts/dmsans-normal-latin-ext.woff2) format('woff2');
+  src: url(../fonts/googlesans-normal-latin-ext.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: 'DM Sans';
+  font-family: 'Google Sans';
   font-style: normal;
-  font-weight: 300 700;
+  font-weight: 400 700;
   font-display: swap;
-  src: url(../fonts/dmsans-normal-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Syne';
-  font-style: normal;
-  font-weight: 600 800;
-  font-display: swap;
-  src: url(../fonts/syne-normal-latin-ext.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Syne';
-  font-style: normal;
-  font-weight: 600 800;
-  font-display: swap;
-  src: url(../fonts/syne-normal-latin.woff2) format('woff2');
+  src: url(../fonts/googlesans-normal-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -156,7 +140,7 @@ html {
 }
 
 body {
-  font-family: 'DM Sans', system-ui, sans-serif;
+  font-family: 'Google Sans', system-ui, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
@@ -172,7 +156,7 @@ a:hover { text-decoration: underline; }
 button { cursor: pointer; font-family: inherit; }
 
 h1, h2, h3, h4 {
-  font-family: 'Syne', system-ui, sans-serif;
+  font-family: 'Google Sans', system-ui, sans-serif;
   line-height: 1.2;
   color: var(--text);
 }
@@ -210,8 +194,8 @@ main { flex: 1; padding-bottom: 40px; }
 }
 
 .nav-logo {
-  font-family: 'Syne', sans-serif;
-  font-weight: 800;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 700;
   font-size: 1.2rem;
   color: var(--white);
   display: flex;
@@ -331,7 +315,7 @@ main { flex: 1; padding-bottom: 40px; }
 }
 
 .stats-bar .stat { display: flex; align-items: center; gap: 6px; }
-.stats-bar .stat-num { font-family: 'Syne', sans-serif; font-size: 1.1rem; }
+.stats-bar .stat-num { font-family: 'Google Sans', sans-serif; font-size: 1.1rem; }
 
 /* ── Cards Grid ────────────────────────────────────────────── */
 .cards-grid {
@@ -363,7 +347,7 @@ main { flex: 1; padding-bottom: 40px; }
 }
 
 .card-icon { font-size: 2rem; margin-bottom: 12px; }
-.card-label { font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+.card-label { font-family: 'Google Sans', sans-serif; font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
 .card-sub { font-size: 0.825rem; color: var(--text-muted); }
 
 .card--primary {
@@ -434,7 +418,7 @@ main { flex: 1; padding-bottom: 40px; }
 
 .cat-card-icon { font-size: 1.8rem; flex-shrink: 0; }
 .cat-card-info { flex: 1; min-width: 0; }
-.cat-card-name { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.95rem; }
+.cat-card-name { font-family: 'Google Sans', sans-serif; font-weight: 700; font-size: 0.95rem; }
 .cat-card-meta { font-size: 0.8rem; color: var(--text-muted); }
 
 .cat-score {
@@ -736,7 +720,7 @@ main { flex: 1; padding-bottom: 40px; }
   display: flex;
   align-items: center;
   gap: 6px;
-  font-family: 'Syne', monospace;
+  font-family: 'Google Sans', monospace;
   font-weight: 700;
   font-size: 1.1rem;
   color: var(--text);
@@ -770,9 +754,9 @@ main { flex: 1; padding-bottom: 40px; }
 .score-circle.fail { border-color: var(--error); }
 
 .score-number {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Google Sans', sans-serif;
   font-size: 2.4rem;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1;
 }
 
@@ -852,9 +836,9 @@ main { flex: 1; padding-bottom: 40px; }
 }
 
 .stat-card-num {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Google Sans', sans-serif;
   font-size: 2rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--text);
   line-height: 1;
   margin-bottom: 6px;
@@ -865,7 +849,7 @@ main { flex: 1; padding-bottom: 40px; }
 /* ── Section ─────────────────────────────────────────────────── */
 .section { margin: 32px 0; }
 .section-title {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Google Sans', sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   margin-bottom: 16px;

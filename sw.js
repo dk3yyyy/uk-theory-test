@@ -1,7 +1,7 @@
 // Clearway UK - Service Worker
 // Cache-first for the app shell, sign images and question data.
 
-const CACHE_NAME = 'clearway-v18';
+const CACHE_NAME = 'clearway-v19';
 const BASE = '/uk-theory-test/';
 
 const APP_SHELL = [
@@ -15,9 +15,8 @@ const APP_SHELL = [
   BASE + 'pages/highway-code.html',
   BASE + 'data/highway-code.js',
   BASE + 'assets/css/style.css',
-  BASE + 'assets/fonts/dmsans-normal-latin.woff2',
-  BASE + 'assets/fonts/dmsans-italic-latin.woff2',
-  BASE + 'assets/fonts/syne-normal-latin.woff2',
+  BASE + 'assets/fonts/googlesans-normal-latin.woff2',
+  BASE + 'assets/fonts/googlesans-italic-latin.woff2',
   BASE + 'assets/js/quiz.js',
   BASE + 'assets/js/storage.js',
   BASE + 'assets/js/analytics.js',

@@ -1,0 +1,431 @@
+{
+  "390": {
+    "home": {
+      "label": "home",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": null,
+      "navVar": "96px",
+      "stickyProgressTop": null
+    },
+    "categories": {
+      "label": "categories",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": 91,
+      "navVar": "96px",
+      "stickyProgressTop": null
+    },
+    "quizPracticeBefore": {
+      "label": "quiz practice question",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 1,
+      "clipped": [
+        {
+          "tag": "H1",
+          "cls": "sr-only",
+          "sw": 609,
+          "cw": 1,
+          "text": "UK driving theory test practice quiz"
+        }
+      ],
+      "navHeight": 53,
+      "navVar": "96px",
+      "stickyProgressTop": 96
+    },
+    "quizPracticeAfter": {
+      "label": "quiz practice answer shown",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 1,
+      "clipped": [
+        {
+          "tag": "H1",
+          "cls": "sr-only",
+          "sw": 609,
+          "cw": 1,
+          "text": "UK driving theory test practice quiz"
+        }
+      ],
+      "navHeight": 53,
+      "navVar": "96px",
+      "stickyProgressTop": 96
+    },
+    "quizMock": {
+      "label": "quiz mock",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 1,
+      "clipped": [
+        {
+          "tag": "H1",
+          "cls": "sr-only",
+          "sw": 609,
+          "cw": 1,
+          "text": "UK driving theory test practice quiz"
+        }
+      ],
+      "navHeight": 53,
+      "navVar": "96px",
+      "stickyProgressTop": 96
+    },
+    "dashboard": {
+      "label": "dashboard",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 51,
+      "offRight": [
+        {
+          "tag": "TABLE",
+          "cls": "breakdown-table",
+          "left": 16,
+          "right": 433,
+          "inScrollable": true,
+          "text": "CATEGORY\tCORRECT\tACCURACY\tPROGRESS\n👁️ Alertness\t7"
+        },
+        {
+          "tag": "THEAD",
+          "cls": "",
+          "left": 16,
+          "right": 433,
+          "inScrollable": true,
+          "text": "CATEGORY\tCORRECT\tACCURACY\tPROGRESS"
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "left": 16,
+          "right": 433,
+          "inScrollable": true,
+          "text": "CATEGORY\tCORRECT\tACCURACY\tPROGRESS"
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "left": 329,
+          "right": 433,
+          "inScrollable": true,
+          "text": "PROGRESS"
+        },
+        {
+          "tag": "TBODY",
+          "cls": "",
+          "left": 16,
+          "right": 433,
+          "inScrollable": true,
+          "text": "👁️ Alertness\t7\t35%\t\n\n🤝 Attitude\t0\t-\t\n\n📏 Safety "
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "left": 16,
+          "right": 433,
+          "inScrollable": true,
+          "text": "👁️ Alertness\t7\t35%"
+        },
+        {
+          "tag": "TD",
+          "cls": "",
+          "left": 329,
+          "right": 433,
+          "inScrollable": true,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "cls": "mini-bar-wrap",
+          "left": 341,
+          "right": 421,
+          "inScrollable": true,
+          "text": ""
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "left": 16,
+          "right": 433,
+          "inScrollable": true,
+          "text": "🤝 Attitude\t0\t-"
+        },
+        {
+          "tag": "TD",
+          "cls": "",
+          "left": 329,
+          "right": 433,
+          "inScrollable": true,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "cls": "mini-bar-wrap",
+          "left": 341,
+          "right": 421,
+          "inScrollable": true,
+          "text": ""
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "left": 16,
+          "right": 433,
+          "inScrollable": true,
+          "text": "📏 Safety Margins\t0\t-"
+        }
+      ],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": 91,
+      "navVar": "96px",
+      "stickyProgressTop": null
+    },
+    "hazard": {
+      "label": "hazard",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": 91,
+      "navVar": "96px",
+      "stickyProgressTop": null
+    },
+    "highway": {
+      "label": "highway-code",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 1,
+      "clipped": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "sw": 189,
+          "cw": 1,
+          "text": "Search the Highway Code"
+        }
+      ],
+      "navHeight": 91,
+      "navVar": "91px",
+      "stickyProgressTop": null
+    },
+    "results": {
+      "label": "results",
+      "vw": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": 53,
+      "navVar": "96px",
+      "stickyProgressTop": null
+    },
+    "errors": {
+      "console": [],
+      "pageerrors": [],
+      "failed": [],
+      "httpErrors": []
+    }
+  },
+  "1280": {
+    "home": {
+      "label": "home",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": null,
+      "navVar": "",
+      "stickyProgressTop": null
+    },
+    "categories": {
+      "label": "categories",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": 57,
+      "navVar": "",
+      "stickyProgressTop": null
+    },
+    "quizPracticeBefore": {
+      "label": "quiz practice question",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 1,
+      "clipped": [
+        {
+          "tag": "H1",
+          "cls": "sr-only",
+          "sw": 609,
+          "cw": 1,
+          "text": "UK driving theory test practice quiz"
+        }
+      ],
+      "navHeight": 57,
+      "navVar": "56px",
+      "stickyProgressTop": 57
+    },
+    "quizPracticeAfter": {
+      "label": "quiz practice answer shown",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 1,
+      "clipped": [
+        {
+          "tag": "H1",
+          "cls": "sr-only",
+          "sw": 609,
+          "cw": 1,
+          "text": "UK driving theory test practice quiz"
+        }
+      ],
+      "navHeight": 57,
+      "navVar": "56px",
+      "stickyProgressTop": 57
+    },
+    "quizMock": {
+      "label": "quiz mock",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 1,
+      "clipped": [
+        {
+          "tag": "H1",
+          "cls": "sr-only",
+          "sw": 609,
+          "cw": 1,
+          "text": "UK driving theory test practice quiz"
+        }
+      ],
+      "navHeight": 57,
+      "navVar": "56px",
+      "stickyProgressTop": 57
+    },
+    "dashboard": {
+      "label": "dashboard",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": 57,
+      "navVar": "",
+      "stickyProgressTop": null
+    },
+    "hazard": {
+      "label": "hazard",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": 57,
+      "navVar": "",
+      "stickyProgressTop": null
+    },
+    "highway": {
+      "label": "highway-code",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 1,
+      "clipped": [
+        {
+          "tag": "LABEL",
+          "cls": "sr-only",
+          "sw": 189,
+          "cw": 1,
+          "text": "Search the Highway Code"
+        }
+      ],
+      "navHeight": 57,
+      "navVar": "57px",
+      "stickyProgressTop": null
+    },
+    "results": {
+      "label": "results",
+      "vw": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "hOverflow": 0,
+      "offRightCount": 0,
+      "offRight": [],
+      "clippedCount": 0,
+      "clipped": [],
+      "navHeight": 57,
+      "navVar": "",
+      "stickyProgressTop": null
+    },
+    "errors": {
+      "console": [],
+      "pageerrors": [],
+      "failed": [],
+      "httpErrors": []
+    }
+  }
+}

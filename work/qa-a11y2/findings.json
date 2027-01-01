@@ -1,0 +1,143 @@
+{
+  "passed": [
+    "Core palette passes AA in both themes: body text 15.86:1 light / 16.01:1 dark on bg; muted text 6.17:1 / 6.92:1; accent (links, eyebrow, hero emphasis) 5.32:1 / 7.00:1; text on accent-soft 13.98:1; footer muted links 6.17:1 / 6.92:1. Hint and correct/incorrect feedback copy pass (light error 5.79:1, success 5.51:1; dark error 5.70:1, success 5.29:1).",
+    "Focus indicator passes: 3px solid #8a5c17 at 5.32:1 on the light background and #c79a52 at 7.00:1 on dark, outline-offset 2px. Every Tab-tested control (logo, nav links, theme toggle, Start a mock test, Quit, Hint, all four options, Bookmark, Next) matched :focus-visible and showed the outline.",
+    "Keyboard operability: Tab reaches and Enter activates 'Start a mock test' (navigates to quiz.html?mode=mock), answer options (reveals feedback), Hint, Quit, Bookmark and Next; theme toggle and Quit are focusable; Escape closes the Quit dialog (verified with real keyDown/keyUp).",
+    "Modal semantics: role=dialog, aria-modal=true, aria-labelledby=quit-title; backdrop click and Escape both dismiss it; focus ring is visible on dialog controls.",
+    "prefers-reduced-motion: all transition/animation durations compute to 1e-05s and the layout is intact; hazard canvas still animates (full-canvas frame hash changed over 900 ms) and Space increments clicks (Clicks: 1 / 5).",
+    "Semantics: lang=en on all seven pages; exactly one h1 per page (quiz has a visually hidden h1, results has empty-state and dynamic h1); main present on every page; nav present on all app pages; aria-current=page on the active Categories, Progress and Highway Code links.",
+    "Highway Code search has an associated label (sr-only 'Search the Highway Code'); category filter pills expose aria-pressed; all 31 sign images have alt attributes; all interactive buttons/links have non-empty accessible names.",
+    "Theme switch persists to localStorage clearway_uk (settings.darkMode) and restores on reload in both directions; landing updates its aria-label between 'Switch to dark theme' and 'Switch to light theme'.",
+    "Interactive target sizes: all buttons, checkboxes and inputs are >=24x24 (options 60px, theme toggle 44px, primary buttons 48-52px, inputs 54px). The remaining small text links (17-20px high) satisfy the 2.5.8 spacing exception.",
+    "Non-text contrast that passes: option-button borders 3.11:1 light / 3.45:1 dark; dark-theme secondary control borders 3.45-3.81:1; dark-theme theme toggle 3.81:1; hazard HUD white text on its dark scrim; primary-button boundaries."
+  ],
+  "bugs": [
+    {
+      "page": "index.html (landing)",
+      "issue": "Dark theme breaks the 'Mock exam' card: .lp-card--mock flips to a light surface (#eef2f7) while its body copy stays light, so the card is unreadable. Computed ratios: p #c2cddb on #eef2f7 = 1.43:1, list items #c9d2e2 = 1.33:1, .k and .go #e2b863 = 1.66:1, the option badge letter (white on #c79a52) = 2.57:1. This is a retheme regression because --ink resolves to #eef2f7 in dark. Fix: pin the card in dark mode ([data-theme=dark] .lp-card--mock { background:#0f1b2d; border-color:#0f1b2d; color:#f7f5f0 }) and keep its p/li/k/go light, or restyle the light card's copy to dark text.",
+      "severity": "high",
+      "evidence": "getComputedStyle(.lp-card--mock).backgroundColor = rgb(238,242,247); p color rgb(194,205,219); seven contrast failures on landing dark, all inside this card; screenshot landing-dark-mockcard.png."
+    },
+    {
+      "page": "pages/quiz.html",
+      "issue": "Option buttons use aria-label 'Option A'...'Option D', which replaces the answer text in the computed accessible name. Screen readers announce only 'Option A', 'Option B', etc. (the AX tree confirms these names); after answering, labels become 'A - Incorrect' / 'B - Correct answer' and still omit the option text. This also violates 2.5.3 Label in Name because the visible answer copy is not in the name. Fix: remove the aria-label and put the letter in a visually-hidden span so the accessible name is the full option text, or use aria-label='Option A: <text>'.",
+      "severity": "high",
+      "evidence": "CDP Accessibility.getFullAXTree: role=button names 'Option A'..'Option D'; DOM aria-label attributes on .option-btn; visible text e.g. 'A Red background with white SOS phone symbol'."
+    },
+    {
+      "page": "pages/quiz.html",
+      "issue": "Answer feedback and question changes are not announced, and keyboard focus is lost. #explanation-result has no role or aria-live, and the quiz has no live region for feedback (only a polite toast and an aria-live=off timer). After answering, the focused option is disabled and focus falls to <body>; activating Next also leaves focus on <body>. The question text is a plain <p> with no heading/live semantics. Fix: give the result (or the whole panel) role=status/aria-live=polite, move focus to the result or a question heading after each render, and announce 'Question N of M'.",
+      "severity": "high",
+      "evidence": "After Enter on an option: document.activeElement = BODY; #explanation-result has aria-live=null and role=null; after btn-next: activeElement = BODY; live regions on the page are timer-display (off) and toast (polite)."
+    },
+    {
+      "page": "pages/quiz.html",
+      "issue": "The hidden Quit dialog remains keyboard-focusable and exposed in the accessibility tree. .modal-overlay is opacity:0 and pointer-events:none but still display:flex; Tab after the four options lands on the invisible 'Keep going' and 'Yes, quit' buttons, and the AX tree exposes the dialog heading and both buttons (no hidden/aria-hidden state). Fix: use hidden/display:none or visibility:hidden (or the inert attribute) while closed, toggling only on .show; only then expose aria-modal.",
+      "severity": "high",
+      "evidence": "computed opacity 0, display flex; btn-quit-cancel can be document.activeElement while closed; tab sequence ...Option D -> btn-quit-cancel -> btn-quit-confirm; AX nodes 'Cancel and keep going', 'Confirm quit and end session', 'Quit this session?'."
+    },
+    {
+      "page": "pages/quiz.html",
+      "issue": "All 31 image-based questions use the identical alt 'Road sign to identify' even though the question asks what the sign means ('What must you do when you approach this sign?', 'What is the speed limit shown on this sign?'). Non-visual users have no information with which to answer these items (WCAG 1.1.1). Fix: describe the sign's shape, colours and any numbers in alt (e.g. 'Circular sign with a red border and a black 20'); functional images need a real text equivalent even if that reveals the answer.",
+      "severity": "high",
+      "evidence": "data/questions.js: 31/31 questions with image have imageAlt='Road sign to identify'; e.g. assets/signs/speed-limit-20.svg question 'What is the speed limit shown on this sign?'; rendered <img alt='Road sign to identify'>."
+    },
+    {
+      "page": "pages/quiz.html",
+      "issue": "The Quit dialog does not receive or trap focus. Opening it leaves focus on the trigger (Quit), and Tab leaves the dialog into the page; the background is not inert. Fix: on open, focus the first dialog control (or the dialog with tabindex=-1), trap Tab/Shift+Tab inside, set inert/aria-hidden on the page behind, and restore focus to Quit on close.",
+      "severity": "medium",
+      "evidence": "Focus after opening remained btn-quit; Tab cycle recorded BODY -> A(nav) -> btn-theme -> btn-quit -> btn-hint; no focus-trap logic in the page."
+    },
+    {
+      "page": "pages/results.html",
+      "issue": "Dark-theme review letter badges fail 4.5:1: white 12px bold text on --success #4ea57c = 3.00:1 and on --error #d97a70 = 3.01:1 (20 correct + 12 incorrect badges). The same tokens pass in light mode. Fix: use dark text (#14110a) on these tinted badges, or darken the dark-theme success/error backgrounds until white reaches 4.5:1.",
+      "severity": "medium",
+      "evidence": "computed .review-option.opt-correct .opt-letter color rgb(255,255,255) on rgb(78,165,124) ratio 3.00; .opt-incorrect on rgb(217,122,112) ratio 3.01; 32 nodes in the audited results view."
+    },
+    {
+      "page": "pages/highway-code.html",
+      "issue": "The search field and section-jump buttons have only 1.38:1 (light: #d9d2c4 on white) and 1.56:1 (dark: #2a3a50 on #15212f) border contrast against their adjacent surfaces, below the 3:1 required for UI component boundaries. The later border-color: var(--border-control) override is beaten by more specific .hc-search input / .hc-jump button rules. Fix: add a rule of equal or higher specificity after them (e.g. .hc-search input, .hc-jump button { border-color:var(--border-control) }) and use the darkened light token (see next finding).",
+      "severity": "medium",
+      "evidence": "getComputedStyle borderTopColor rgb(217,210,196) light / rgb(42,58,80) dark; computed ratios 1.38:1 and 1.56:1; the search box and pills read as borderless in highway-code-light.png / -dark.png."
+    },
+    {
+      "page": "pages/quiz.html, pages/dashboard.html, pages/categories.html",
+      "issue": "Light-theme secondary controls use --border-control #9c917c against the off-white page (#f7f5f0) = 2.85:1, below 3:1: .btn.secondary (Quit, Reset), .btn-theme and .stat-card. The same border is 3.11:1 on white, so it only passes when a white surface happens to sit behind it. Fix: darken --border-control in light mode to about #857a66 (3.88:1 on #f7f5f0, 4.22:1 on white).",
+      "severity": "medium",
+      "evidence": "computed border 1px rgb(156,145,124) on background rgb(247,245,240): 2.85:1; measured across quiz, dashboard and categories pages."
+    },
+    {
+      "page": "index.html (landing)",
+      "issue": "Light-theme control borders are too faint: .lp-btn--quiet (#bfb8aa on #f7f5f0) is 1.81:1 and the theme toggle .lp-theme (#cfc8ba) is 1.53:1, both far below the 3:1 boundary requirement. Fix: use a >=3:1 token such as #857a66 for these borders (and match the app's --border-control).",
+      "severity": "medium",
+      "evidence": "computed borderTopColor rgb(191,184,170) ratio 1.81; rgb(207,200,186) ratio 1.53; visible in landing-light.png."
+    },
+    {
+      "page": "pages/highway-code.html",
+      "issue": "Dark-theme search placeholder is #757575 (Chrome's UA default; no ::placeholder rule exists) on #15212f = 3.53:1. Placeholder text is normal-size text and needs 4.5:1. Fix: .hc-search input::placeholder { color:var(--text-muted); opacity:1; } which gives 6.25:1 in dark (light 6.72:1).",
+      "severity": "medium",
+      "evidence": "getComputedStyle(input,'::placeholder').color = rgb(117,117,117); ratio 3.53 on rgb(21,33,47); light placeholder measured 4.61:1."
+    },
+    {
+      "page": "pages/highway-code.html",
+      "issue": "#hc-list, which holds all 310 rendered rules, is aria-live='polite'. Every search keystroke (120 ms debounce) replaces its innerHTML, so screen readers will re-announce the entire rule corpus rather than a result count. Fix: remove aria-live from #hc-list and put aria-live='polite' on #hc-count, announcing 'N rules match'.",
+      "severity": "medium",
+      "evidence": "#hc-list has aria-live=polite; #hc-count (the count) has no live attribute; draw() writes list.innerHTML and is called on input."
+    },
+    {
+      "page": "pages/quiz.html, pages/results.html",
+      "issue": "Option letter badges (.option-letter) fail 4.5:1 for normal-size bold text: light #4d5d72 on #d9d2c4 = 4.47:1; dark #93a2b4 on #2a3a50 = 4.43:1 (14px bold in quiz, 12px on results). Fix: darken the letter colour (e.g. #3a4658) or lighten/darken the badge background to clear 4.5:1 in both themes.",
+      "severity": "low",
+      "evidence": "computed colours and ratios 4.47 (light) / 4.43 (dark); 4 badges per question in quiz, dozens of opt-letter badges on results."
+    },
+    {
+      "page": "pages/results.html, pages/quiz.html",
+      "issue": "Heading-order violations: results goes H1 'Don't give up!' -> H3 'Areas to improve' -> H2 'Category Breakdown'; quiz goes H1 -> H3 'Quit this session?' with no H2 (the hidden dialog heading is exposed). Axe reports heading-order (moderate) on both. Fix: make 'Areas to improve' an h2; keep the dialog content hidden until open; give the quiz question an h2.",
+      "severity": "low",
+      "evidence": "axe-core 4.10.3 heading-order violations on results and quiz; DOM heading sequence recorded as H1 -> H3 -> H2."
+    },
+    {
+      "page": "index.html (landing)",
+      "issue": "The landing navigation is not inside a <nav> landmark: header.lp-nav contains a bare .lp-links list and the document has zero <nav> elements, so 'main navigation' landmark navigation is unavailable. Fix: wrap the link list (and CTA area if desired) in <nav aria-label='Main'>.",
+      "severity": "low",
+      "evidence": "document.querySelectorAll('nav').length === 0 on the landing page; links are in <ul class='lp-links'> inside <header>."
+    },
+    {
+      "page": "pages/quiz.html, pages/dashboard.html, pages/hazard.html, pages/highway-code.html",
+      "issue": "The app-page theme toggle keeps aria-label='Toggle dark mode' after switching to dark; only the landing updates to 'Switch to light theme'. The state change is therefore not reflected in the accessible name. Fix: mirror the landing logic inside applyTheme on every page (set aria-label to 'Switch to light theme' when dark, 'Switch to dark theme' when light).",
+      "severity": "low",
+      "evidence": "quiz #btn-theme aria-label remains 'Toggle dark mode' after the click sets data-theme=dark; landing measured 'Switch to dark theme' -> 'Switch to light theme'."
+    },
+    {
+      "page": "all pages",
+      "issue": "The global :focus-visible rule sets border-radius: 2px, so focusing any rounded control visibly snaps its corners square (option button 12px -> 2px, theme toggle 10px -> 2px). This is a distracting shape jump on every Tab. Fix: remove border-radius from :focus-visible; the outline already follows the element's radius.",
+      "severity": "low",
+      "evidence": "focused .option-btn computed borderRadius = '2px' (unfocused 12px); .btn-theme focused radius 2px; rule at assets/css/style.css:1043."
+    },
+    {
+      "page": "all pages",
+      "issue": "Most buttons omit a type attribute (btn-theme, btn-quit, all .option-btn, btn-bookmark, btn-next, modal buttons, hazard Start/Restart, category filter pills). Harmless while nothing is wrapped in a form, but it is invalid HTML and would default to submit if a form is added. Fix: add type='button' to action buttons (type='submit' where intended).",
+      "severity": "low",
+      "evidence": "DOM query: type=null on btn-theme, btn-quit, option-btn, btn-bookmark, btn-next, btn-quit-cancel/confirm, ov-btn, btn-restart and category pills; only btn-hint and hc-jump buttons declare type=button."
+    },
+    {
+      "page": "index.html, pages/quiz.html, pages/hazard.html",
+      "issue": "Landmark and bypass gaps: quiz.html and hazard.html have no footer/contentinfo landmark; the quiz's sr-only h1 sits outside <main> (axe 'region' violation); no page has a skip link, so keyboard users tab through the full nav on every page. Fix: add a footer or mirror the other pages, move the sr-only h1 inside main, and add a skip-to-content link at the start of each body.",
+      "severity": "low",
+      "evidence": "landmark counts quiz/hazard {main:1,nav:1,footer:0}; axe region node is <h1 class='sr-only'> on quiz and quiz-answered; no a[href^='#'] skip link found."
+    },
+    {
+      "page": "index.html, pages/dashboard.html, pages/highway-code.html",
+      "issue": "Several text-link hit areas are below 24px high: landing .lp-links a 59x20 (22px gaps), .lp-tertiary 225x23; dashboard category-table links 87x18 (44px row pitch); 310 .hc-official 'Read this rule on GOV.UK' links 158x17. They satisfy 2.5.8 only through the spacing exception; the pointer targets remain smaller than the 24px guideline. Fix: add vertical padding (e.g. padding-block:4px) or make them inline-flex with min-height:24px.",
+      "severity": "low",
+      "evidence": "getBoundingClientRect: landing nav 59x20, dashboard links 87x18 at 44px vertical pitch, hc-official 158x17 (310 instances)."
+    }
+  ],
+  "visual_notes": [
+    "Dark landing: the 'Mock exam' card flips to an almost-white surface (#eef2f7) while its body/list/link text stays pale - the card becomes the brightest object on the page and its copy is effectively invisible, inverting the intended hierarchy.",
+    "Dark mode has no color-scheme: dark, so the native scrollbar and any unstyled form controls stay light; a bright white scrollbar track runs down the right edge of every dark 1280px screenshot.",
+    "Focusing any rounded control visibly snaps its corners square (12px/10px radius -> 2px) because :focus-visible sets border-radius: 2px - a distracting jump when tabbing through buttons, pills and option rows.",
+    "Highway Code light: the search field and five rows of category pills read as borderless and dominate the first fold, pushing the first rule below 900px; strengthening the border and compacting/collapsing the filter rail would restore focus on the results.",
+    "Hazard page: the intro paragraph runs roughly 140 characters per line across the 900px column at 1280px; constrain the text to about 65ch while keeping the stage full width."
+  ]
+}

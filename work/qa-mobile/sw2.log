@@ -1,0 +1,213 @@
+{
+  "phase1Online": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/",
+    "title": "Clearway UK — Free UK Driving Theory Test Practice",
+    "h1": "Practise the theory testthe way it is asked.",
+    "home": true,
+    "quiz": false,
+    "hc": false,
+    "rules": 0,
+    "navLinks": [],
+    "heroImg": {
+      "src": "speed-limit-70.svg",
+      "nat": 150
+    },
+    "quizText": "",
+    "bodyText": "Clearway UK\nDVSA SYLLABUS · 15 TOPICS\nPractise the theory test\nthe way it is asked.\n\nClearway UK is a free set of origin"
+  },
+  "caches": {
+    "scope": "https://dk3yyyy.github.io/uk-theory-test/",
+    "controller": true,
+    "total": 54,
+    "detail": {
+      "clearway-v18": {
+        "count": 54,
+        "urls": [
+          "",
+          "pages/categories.html",
+          "pages/quiz.html",
+          "index.html",
+          "pages/hazard.html",
+          "pages/results.html",
+          "pages/dashboard.html",
+          "assets/css/style.css",
+          "pages/highway-code.html",
+          "assets/fonts/dmsans-normal-latin.woff2",
+          "data/highway-code.js",
+          "assets/fonts/dmsans-italic-latin.woff2",
+          "assets/fonts/syne-normal-latin.woff2",
+          "assets/js/storage.js",
+          "assets/js/analytics.js",
+          "data/questions.json",
+          "manifest.json",
+          "favicon.svg",
+          "preview.svg",
+          "assets/icons/icon-192.png",
+          "assets/icons/icon-512.png",
+          "assets/js/quiz.js",
+          "data/questions.js",
+          "assets/signs/crossroads.svg",
+          "assets/signs/bend-to-right.svg",
+          "assets/signs/bend-to-left.svg",
+          "assets/signs/level-crossing-with-barrier.svg",
+          "assets/signs/level-crossing-without-barrier.svg",
+          "assets/signs/give-way.svg",
+          "assets/signs/national-speed-limit.svg",
+          "assets/signs/motorway-start.svg",
+          "assets/signs/no-entry.svg",
+          "assets/signs/no-left-turn.svg",
+          "assets/signs/no-overtaking.svg",
+          "assets/signs/no-motor-vehicles.svg",
+          "assets/signs/no-stopping.svg",
+          "assets/signs/no-right-turn.svg",
+          "assets/signs/one-way-traffic.svg",
+          "assets/signs/road-works.svg",
+          "assets/signs/parking.svg",
+          "assets/signs/pedestrian-crossing.svg",
+          "assets/signs/slippery-road.svg",
+          "assets/signs/school-crossing.svg",
+          "assets/signs/roundabout.svg",
+          "assets/signs/speed-limit-20.svg",
+          "assets/signs/speed-limit-40.svg",
+          "assets/signs/speed-limit-30.svg",
+          "assets/signs/speed-limit-70.svg",
+          "assets/signs/speed-limit-50.svg",
+          "assets/signs/speed-limit-60.svg",
+          "assets/signs/stop.svg",
+          "assets/signs/wild-animals.svg",
+          "assets/signs/t-junction.svg",
+          "assets/signs/traffic-signals.svg"
+        ]
+      }
+    }
+  },
+  "cacheCaptureNote": "written before offline",
+  "offlineHomeReload": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/",
+    "title": "Clearway UK — Free UK Driving Theory Test Practice",
+    "h1": "Practise the theory testthe way it is asked.",
+    "home": true,
+    "quiz": false,
+    "hc": false,
+    "rules": 0,
+    "navLinks": [],
+    "heroImg": {
+      "src": "speed-limit-70.svg",
+      "nat": 150
+    },
+    "quizText": "",
+    "bodyText": "Clearway UK\nDVSA SYLLABUS · 15 TOPICS\nPractise the theory test\nthe way it is asked.\n\nClearway UK is a free set of origin"
+  },
+  "offlineFetchProbe": "503 Offline",
+  "offlineQuizMock": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=mock",
+    "title": "Clearway UK — Free UK Driving Theory Test Practice",
+    "h1": "Practise the theory testthe way it is asked.",
+    "home": true,
+    "quiz": false,
+    "hc": false,
+    "rules": 0,
+    "navLinks": [],
+    "heroImg": {
+      "src": "speed-limit-70.svg",
+      "nat": 0
+    },
+    "quizText": "",
+    "bodyText": "Clearway UK\nDVSA SYLLABUS · 15 TOPICS\nPractise the theory test\nthe way it is asked.\n\nClearway UK is a free set of origin"
+  },
+  "offlineQuizBare": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html",
+    "title": "Theory test quiz — UK driving theory practice — Clearway UK",
+    "h1": "UK driving theory test practice quiz",
+    "home": false,
+    "quiz": true,
+    "hc": false,
+    "rules": 1,
+    "navLinks": [],
+    "heroImg": null,
+    "quizText": "🛣️ Motorway Rules\nQuestion 1 of 20\n\nCan you use the hard shoulder on a traditional motorway to overtake?\n\n💡 Need a hin",
+    "bodyText": "Clearway UK\nUK driving theory test practice quiz\nPractice\nQuit\n🛣️ Motorway Rules\nQuestion 1 of 20\n\nCan you use the hard"
+  },
+  "offlineHighwayNeverVisited": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html",
+    "title": "The Highway Code — every UK rule, searchable — Clearway UK",
+    "h1": "The Highway Code",
+    "home": false,
+    "quiz": false,
+    "hc": true,
+    "rules": 310,
+    "navLinks": [
+      "Home",
+      "Categories",
+      "Highway Code",
+      "Progress"
+    ],
+    "heroImg": null,
+    "quizText": "",
+    "bodyText": "Clearway UK\nHome\nCategories\nHighway Code\nProgress\nThe Highway Code\n\nAll 307 rules (plus hierarchy rules H1–H3), copied f"
+  },
+  "offlineHighwayQuery": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html?utm=offline",
+    "title": "Clearway UK — Free UK Driving Theory Test Practice",
+    "h1": "Practise the theory testthe way it is asked.",
+    "home": true,
+    "quiz": false,
+    "hc": false,
+    "rules": 0,
+    "navLinks": [],
+    "heroImg": {
+      "src": "speed-limit-70.svg",
+      "nat": 0
+    },
+    "quizText": "",
+    "bodyText": "Clearway UK\nDVSA SYLLABUS · 15 TOPICS\nPractise the theory test\nthe way it is asked.\n\nClearway UK is a free set of origin"
+  },
+  "offline404": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/pages/does-not-exist.html",
+    "title": "Clearway UK — Free UK Driving Theory Test Practice",
+    "h1": "Practise the theory testthe way it is asked.",
+    "home": true,
+    "quiz": false,
+    "hc": false,
+    "rules": 0,
+    "navLinks": [],
+    "heroImg": {
+      "src": "speed-limit-70.svg",
+      "nat": 0
+    },
+    "quizText": "",
+    "bodyText": "Clearway UK\nDVSA SYLLABUS · 15 TOPICS\nPractise the theory test\nthe way it is asked.\n\nClearway UK is a free set of origin"
+  },
+  "offlineDeepLink211": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html#rule-211",
+    "title": "The Highway Code — every UK rule, searchable — Clearway UK",
+    "h1": "The Highway Code",
+    "home": false,
+    "quiz": false,
+    "hc": true,
+    "rules": 310,
+    "navLinks": [
+      "Home",
+      "Categories",
+      "Highway Code",
+      "Progress"
+    ],
+    "heroImg": null,
+    "quizText": "",
+    "bodyText": "Clearway UK\nHome\nCategories\nHighway Code\nProgress\nThe Highway Code\n\nAll 307 rules (plus hierarchy rules H1–H3), copied f",
+    "hash": "#rule-211",
+    "rule211top": 258.7,
+    "scrollY": 90888,
+    "nav": {
+      "h": 90.6,
+      "bottom": 90.6
+    },
+    "searchBottom": 245.1
+  },
+  "cachesAfterOffline": {
+    "clearway-v18": {
+      "count": 54,
+      "hasQuizQuery": false
+    }
+  }
+}

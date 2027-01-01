@@ -1,0 +1,450 @@
+{
+ "landing": {
+  "light": [
+   {
+    "sel": ".lp-btn--quiet",
+    "tag": "A",
+    "w": 170,
+    "h": 52,
+    "border": "1px rgb(191, 184, 170)",
+    "borderRatio": 1.81,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "10px"
+   },
+   {
+    "sel": ".lp-btn--primary",
+    "tag": "A",
+    "w": 196,
+    "h": 52,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "borderRatio": 19.27,
+    "bg": "rgb(15, 27, 45)",
+    "fg": "rgb(247, 245, 240)",
+    "radius": "10px"
+   },
+   {
+    "sel": ".lp-card",
+    "tag": "A",
+    "w": 509,
+    "h": 271,
+    "border": "1px rgb(15, 27, 45)",
+    "borderRatio": 15.86,
+    "bg": "rgb(15, 27, 45)",
+    "fg": "rgb(247, 245, 240)",
+    "radius": "14px"
+   },
+   {
+    "sel": ".lp-theme",
+    "tag": "BUTTON",
+    "w": 40,
+    "h": 40,
+    "border": "1px rgb(207, 200, 186)",
+    "borderRatio": 1.53,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(77, 93, 114)",
+    "radius": "10px"
+   }
+  ],
+  "dark": [
+   {
+    "sel": ".lp-btn--quiet",
+    "tag": "A",
+    "w": 170,
+    "h": 52,
+    "border": "1px rgb(191, 184, 170)",
+    "borderRatio": 9.13,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "10px"
+   },
+   {
+    "sel": ".lp-btn--primary",
+    "tag": "A",
+    "w": 196,
+    "h": 52,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "borderRatio": 1.17,
+    "bg": "rgb(199, 154, 82)",
+    "fg": "rgb(20, 17, 10)",
+    "radius": "10px"
+   },
+   {
+    "sel": ".lp-card",
+    "tag": "A",
+    "w": 509,
+    "h": 271,
+    "border": "1px rgb(238, 242, 247)",
+    "borderRatio": 16.01,
+    "bg": "rgb(238, 242, 247)",
+    "fg": "rgb(14, 23, 36)",
+    "radius": "14px"
+   },
+   {
+    "sel": ".lp-theme",
+    "tag": "BUTTON",
+    "w": 40,
+    "h": 40,
+    "border": "1px rgb(207, 200, 186)",
+    "borderRatio": 10.82,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(147, 162, 180)",
+    "radius": "10px"
+   }
+  ]
+ },
+ "quiz": {
+  "light": [
+   {
+    "sel": ".option-btn",
+    "tag": "BUTTON",
+    "w": 710,
+    "h": 60,
+    "border": "1px rgb(156, 145, 124)",
+    "borderRatio": 3.11,
+    "bg": "rgb(247, 245, 240)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "12px"
+   },
+   {
+    "sel": ".btn-hint",
+    "tag": "BUTTON",
+    "w": 136,
+    "h": 35,
+    "border": "1px rgba(160, 111, 34, 0.4)",
+    "borderRatio": 4.38,
+    "bg": "rgba(160, 111, 34, 0.12)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "100px"
+   },
+   {
+    "sel": ".btn-theme",
+    "tag": "BUTTON",
+    "w": 44,
+    "h": 44,
+    "border": "1px rgb(156, 145, 124)",
+    "borderRatio": 2.85,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(77, 93, 114)",
+    "radius": "50%"
+   },
+   {
+    "sel": ".btn.secondary",
+    "tag": "BUTTON",
+    "w": 61,
+    "h": 36,
+    "border": "1px rgb(156, 145, 124)",
+    "borderRatio": 2.85,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "6px"
+   }
+  ],
+  "dark": [
+   {
+    "sel": ".option-btn",
+    "tag": "BUTTON",
+    "w": 710,
+    "h": 60,
+    "border": "1px rgb(95, 117, 146)",
+    "borderRatio": 3.45,
+    "bg": "rgb(14, 23, 36)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "12px"
+   },
+   {
+    "sel": ".btn-hint",
+    "tag": "BUTTON",
+    "w": 136,
+    "h": 35,
+    "border": "1px rgba(160, 111, 34, 0.4)",
+    "borderRatio": 3.71,
+    "bg": "rgba(160, 111, 34, 0.12)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "100px"
+   },
+   {
+    "sel": ".btn-theme",
+    "tag": "BUTTON",
+    "w": 44,
+    "h": 44,
+    "border": "1px rgb(95, 117, 146)",
+    "borderRatio": 3.81,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(147, 162, 180)",
+    "radius": "50%"
+   },
+   {
+    "sel": ".btn.secondary",
+    "tag": "BUTTON",
+    "w": 61,
+    "h": 36,
+    "border": "1px rgb(95, 117, 146)",
+    "borderRatio": 3.81,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "6px"
+   }
+  ]
+ },
+ "highway": {
+  "light": [
+   {
+    "sel": ".btn-theme",
+    "tag": "BUTTON",
+    "w": 44,
+    "h": 44,
+    "border": "1px rgb(156, 145, 124)",
+    "borderRatio": 2.85,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(77, 93, 114)",
+    "radius": "50%"
+   },
+   {
+    "sel": ".hc-search input",
+    "tag": "INPUT",
+    "w": 728,
+    "h": 54,
+    "border": "1px rgb(217, 210, 196)",
+    "borderRatio": 1.38,
+    "bg": "rgb(255, 255, 255)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "12px"
+   },
+   {
+    "sel": ".hc-jump button",
+    "tag": "BUTTON",
+    "w": 103,
+    "h": 37,
+    "border": "1px rgb(217, 210, 196)",
+    "borderRatio": 1.38,
+    "bg": "rgb(255, 255, 255)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "999px"
+   },
+   {
+    "sel": "#hc-q",
+    "tag": "INPUT",
+    "w": 728,
+    "h": 54,
+    "border": "1px rgb(217, 210, 196)",
+    "borderRatio": 1.38,
+    "bg": "rgb(255, 255, 255)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "12px"
+   }
+  ],
+  "dark": [
+   {
+    "sel": ".btn-theme",
+    "tag": "BUTTON",
+    "w": 44,
+    "h": 44,
+    "border": "1px rgb(95, 117, 146)",
+    "borderRatio": 3.81,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(147, 162, 180)",
+    "radius": "50%"
+   },
+   {
+    "sel": ".hc-search input",
+    "tag": "INPUT",
+    "w": 728,
+    "h": 54,
+    "border": "1px rgb(42, 58, 80)",
+    "borderRatio": 1.56,
+    "bg": "rgb(21, 33, 47)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "12px"
+   },
+   {
+    "sel": ".hc-jump button",
+    "tag": "BUTTON",
+    "w": 104,
+    "h": 37,
+    "border": "1px rgb(42, 58, 80)",
+    "borderRatio": 1.56,
+    "bg": "rgb(21, 33, 47)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "999px"
+   },
+   {
+    "sel": "#hc-q",
+    "tag": "INPUT",
+    "w": 728,
+    "h": 54,
+    "border": "1px rgb(42, 58, 80)",
+    "borderRatio": 1.56,
+    "bg": "rgb(21, 33, 47)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "12px"
+   }
+  ]
+ },
+ "dashboard": {
+  "light": [
+   {
+    "sel": ".btn-theme",
+    "tag": "BUTTON",
+    "w": 44,
+    "h": 44,
+    "border": "1px rgb(156, 145, 124)",
+    "borderRatio": 2.85,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(77, 93, 114)",
+    "radius": "50%"
+   },
+   {
+    "sel": ".btn.secondary",
+    "tag": "BUTTON",
+    "w": 105,
+    "h": 48,
+    "border": "1px rgb(156, 145, 124)",
+    "borderRatio": 3.11,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "6px"
+   },
+   {
+    "sel": ".stat-card",
+    "tag": "DIV",
+    "w": 173,
+    "h": 100,
+    "border": "1px rgb(156, 145, 124)",
+    "borderRatio": 2.85,
+    "bg": "rgb(255, 255, 255)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "12px"
+   },
+   {
+    "sel": "input[type=checkbox]",
+    "tag": "INPUT",
+    "w": 20,
+    "h": 20,
+    "border": "0px rgb(0, 0, 0)",
+    "borderRatio": null,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(0, 0, 0)",
+    "radius": "0px"
+   }
+  ],
+  "dark": [
+   {
+    "sel": ".btn-theme",
+    "tag": "BUTTON",
+    "w": 44,
+    "h": 44,
+    "border": "1px rgb(95, 117, 146)",
+    "borderRatio": 3.81,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(147, 162, 180)",
+    "radius": "50%"
+   },
+   {
+    "sel": ".btn.secondary",
+    "tag": "BUTTON",
+    "w": 105,
+    "h": 48,
+    "border": "1px rgb(95, 117, 146)",
+    "borderRatio": 3.45,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "6px"
+   },
+   {
+    "sel": ".stat-card",
+    "tag": "DIV",
+    "w": 173,
+    "h": 100,
+    "border": "1px rgb(95, 117, 146)",
+    "borderRatio": 3.81,
+    "bg": "rgb(21, 33, 47)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "12px"
+   },
+   {
+    "sel": "input[type=checkbox]",
+    "tag": "INPUT",
+    "w": 20,
+    "h": 20,
+    "border": "0px rgb(0, 0, 0)",
+    "borderRatio": null,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(0, 0, 0)",
+    "radius": "0px"
+   }
+  ]
+ },
+ "categories": {
+  "light": [
+   {
+    "sel": ".btn-theme",
+    "tag": "BUTTON",
+    "w": 44,
+    "h": 44,
+    "border": "1px rgb(156, 145, 124)",
+    "borderRatio": 2.85,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(77, 93, 114)",
+    "radius": "50%"
+   },
+   {
+    "sel": ".btn.primary",
+    "tag": "A",
+    "w": 157,
+    "h": 52,
+    "border": "1px rgb(15, 27, 45)",
+    "borderRatio": 15.86,
+    "bg": "rgb(15, 27, 45)",
+    "fg": "rgb(247, 245, 240)",
+    "radius": "6px"
+   },
+   {
+    "sel": ".pill",
+    "tag": "BUTTON",
+    "w": 51,
+    "h": 36,
+    "border": "1px rgb(138, 92, 23)",
+    "borderRatio": 5.32,
+    "bg": "rgb(240, 230, 213)",
+    "fg": "rgb(15, 27, 45)",
+    "radius": "100px"
+   }
+  ],
+  "dark": [
+   {
+    "sel": ".btn-theme",
+    "tag": "BUTTON",
+    "w": 44,
+    "h": 44,
+    "border": "1px rgb(95, 117, 146)",
+    "borderRatio": 3.81,
+    "bg": "rgba(0, 0, 0, 0)",
+    "fg": "rgb(147, 162, 180)",
+    "radius": "50%"
+   },
+   {
+    "sel": ".btn.primary",
+    "tag": "A",
+    "w": 157,
+    "h": 52,
+    "border": "1px rgb(199, 154, 82)",
+    "borderRatio": 7,
+    "bg": "rgb(199, 154, 82)",
+    "fg": "rgb(20, 17, 10)",
+    "radius": "6px"
+   },
+   {
+    "sel": ".pill",
+    "tag": "BUTTON",
+    "w": 51,
+    "h": 36,
+    "border": "1px rgb(199, 154, 82)",
+    "borderRatio": 7,
+    "bg": "rgb(42, 36, 24)",
+    "fg": "rgb(238, 242, 247)",
+    "radius": "100px"
+   }
+  ]
+ }
+}

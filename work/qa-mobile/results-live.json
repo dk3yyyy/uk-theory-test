@@ -1,0 +1,126 @@
+{
+  "light": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/pages/results.html",
+    "title": "Your results — UK driving theory practice — Clearway UK",
+    "h1": "Don't give up!",
+    "overflow": 0,
+    "iw": 390,
+    "scrollHeight": 2241,
+    "navH": 53,
+    "navLinks": [],
+    "under44": [
+      {
+        "tag": "A",
+        "cls": "nav-logo",
+        "text": "Clearway UK home",
+        "r": {
+          "w": 233,
+          "h": 30.7,
+          "x": 16,
+          "y": 14.6,
+          "right": 249
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "pill active",
+        "text": "All Questions",
+        "r": {
+          "w": 122,
+          "h": 36,
+          "x": 16,
+          "y": 1335.2,
+          "right": 138
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "pill",
+        "text": "Incorrect Only",
+        "r": {
+          "w": 131,
+          "h": 36,
+          "x": 146,
+          "y": 1335.2,
+          "right": 277
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Highway Code: Rule 237",
+        "r": {
+          "w": 149,
+          "h": 17,
+          "x": 69,
+          "y": 1989,
+          "right": 218
+        }
+      }
+    ],
+    "resultsHero": true,
+    "heroText": "0%\n0/1\nDon't give up!\n\nReview the explanations and try again to improve your sco"
+  },
+  "dark": {
+    "url": "https://dk3yyyy.github.io/uk-theory-test/pages/results.html",
+    "title": "Your results — UK driving theory practice — Clearway UK",
+    "h1": "Don't give up!",
+    "overflow": 0,
+    "iw": 390,
+    "scrollHeight": 2241,
+    "navH": 53,
+    "navLinks": [],
+    "under44": [
+      {
+        "tag": "A",
+        "cls": "nav-logo",
+        "text": "Clearway UK home",
+        "r": {
+          "w": 233,
+          "h": 30.7,
+          "x": 16,
+          "y": 14.6,
+          "right": 249
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "pill active",
+        "text": "All Questions",
+        "r": {
+          "w": 122,
+          "h": 36,
+          "x": 16,
+          "y": 1335.2,
+          "right": 138
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "pill",
+        "text": "Incorrect Only",
+        "r": {
+          "w": 131,
+          "h": 36,
+          "x": 146,
+          "y": 1335.2,
+          "right": 277
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Highway Code: Rule 237",
+        "r": {
+          "w": 149,
+          "h": 17,
+          "x": 69,
+          "y": 1989,
+          "right": 218
+        }
+      }
+    ],
+    "resultsHero": true,
+    "heroText": "0%\n0/1\nDon't give up!\n\nReview the explanations and try again to improve your sco"
+  }
+}

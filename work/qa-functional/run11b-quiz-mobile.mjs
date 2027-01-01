@@ -1,0 +1,25 @@
+import { launch, attach, newRec, goto, sleep, BASE, log, initOnce, EVIDENCE } from './qa.mjs';
+const browser = await launch();
+const ctx = await browser.createBrowserContext();
+const page = await ctx.newPage();
+await page.setViewport({ width: 390, height: 844 });
+const rec = newRec(); attach(page, rec);
+await initOnce(page);
+await goto(page, BASE + 'pages/quiz.html?category=alertness&count=5');
+await sleep(500);
+const probe = () => page.evaluate(() => ({ scrollH: document.documentElement.scrollHeight, innerH: innerHeight, scrollY: Math.round(scrollY), bodyOverflow: getComputedStyle(document.body).overflow, htmlOverflow: getComputedStyle(document.documentElement).overflow, stickyTop: Math.round(document.querySelector('.sticky-progress').getBoundingClientRect().top), navBottom: Math.round(document.querySelector('.nav').getBoundingClientRect().bottom) }));
+const out = { before: await probe() };
+await page.evaluate(() => { const c = session.currentQuestion.correct; document.querySelector(`.option-btn[data-letter="${['A','B','C','D'].find(l => l !== c)}"]`).click(); });
+await sleep(600);
+out.afterAnswer = await probe();
+await page.evaluate(() => window.scrollTo(0, 350)); await sleep(400);
+out.afterScroll = await probe();
+out.elemTops = await page.evaluate(() => {
+  const g = s => { const e = document.querySelector(s); if (!e) return null; const r = e.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom) }; };
+  return { labelBar: g('.quiz-top-bar'), header: g('.quiz-header'), sticky: g('.sticky-progress'), nav: g('.nav'), expl: g('#explanation-panel') };
+});
+await page.screenshot({ path: `${EVIDENCE}/shots/layout-390-quiz-scrolled2.png` });
+out.errors = rec;
+log('11b-quiz-mobile.json', out);
+console.log(JSON.stringify(out, null, 2));
+await browser.close();

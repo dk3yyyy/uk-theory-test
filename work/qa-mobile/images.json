@@ -206,16 +206,8 @@
     "iw": 390,
     "overflow": 0,
     "quiz": {
-      "hasImg": true,
-      "src": "../assets/signs/bend-to-right.svg",
-      "nw": 167,
-      "nh": 150,
-      "w": 200,
-      "h": 180,
-      "right": 295,
-      "iw": 390,
-      "overflow": 0,
-      "qText": "🚦 Road Signs\nQuestion 1 of 31\n\nWhat does this sign warn of?\n\n💡 Need a hint?\nA\nA junction to the right\nB\nA bend to the right ahead\nC\nA bend to the left ahead\nD"
+      "hasImg": false,
+      "text": "🚦 Road Signs\nQuestion 1 of 31\n\nWhat does a circular blue sign with a white arrow pointing upwards mean?\n\n💡 Need a hint"
     }
   },
   "1280x900": {
@@ -425,7 +417,7 @@
     "overflow": 0,
     "quiz": {
       "hasImg": false,
-      "text": "🚦 Road Signs\nQuestion 1 of 31\n\nWhat colour are motorway information signs?\n\n💡 Need a hint?\nA\nGreen\nB\nWhite\nC\nBlue\nD\nYe"
+      "text": "🚦 Road Signs\nQuestion 1 of 31\n\nWhat do double yellow lines mean?\n\n💡 Need a hint?\nA\nNo parking between 8am and 6pm\nB\nNo"
     }
   }
 }

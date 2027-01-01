@@ -1,0 +1,1439 @@
+{
+  "hazardFocus": {
+    "canvasTabIndex": -1,
+    "canvasRole": null,
+    "canvasAria": "Hazard perception clip",
+    "stageTabIndex": -1,
+    "overlayRole": null,
+    "overlayLive": null,
+    "hudLive": null,
+    "startMinH": 48,
+    "restartMinH": 48
+  },
+  "hazardTabs": [
+    "A|Clearway UK home",
+    "A|Home",
+    "A|Categories",
+    "A|Highway Code",
+    "A|Progress",
+    "btn-theme|Toggle dark mode"
+  ],
+  "hazardCanvasAnimating": {
+    "hash1": 360632842,
+    "hash2": 4057109664,
+    "changed": true,
+    "overlay": "hz-overlay hidden"
+  },
+  "hazardSpace": "Clicks: 1 / 5",
+  "quizLoopIterations": 19,
+  "urlAfterQuiz": "https://dk3yyyy.github.io/uk-theory-test/pages/results.html",
+  "resultsSession": true,
+  "resultsCheck": {
+    "h1": 1,
+    "h1text": "Don't give up!",
+    "headings": [
+      "H1:Don't give up!",
+      "H3:⚠️ Areas to improve",
+      "H2:Category Breakdown",
+      "H2:Review Answers"
+    ],
+    "live": [
+      "DIV#review-list live=polite role=null"
+    ],
+    "scoreAria": "Score: 8 out of 20"
+  },
+  "resultsContrast": [
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(77, 93, 114)",
+      "bg": "rgb(217,210,196)",
+      "ratio": 4.47,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    }
+  ],
+  "resultsSmall": [
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 212",
+      "w": 140,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 238",
+      "w": 144,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 89",
+      "w": 137,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 123",
+      "w": 141,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 265",
+      "w": 144,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 128",
+      "w": 141,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 126",
+      "w": 141,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 283",
+      "w": 144,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 283",
+      "w": 144,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 126",
+      "w": 141,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 264",
+      "w": 144,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 283",
+      "w": 144,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 123",
+      "w": 141,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 264",
+      "w": 144,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 199",
+      "w": 142,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 219",
+      "w": 141,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 161",
+      "w": 139,
+      "h": 17
+    },
+    {
+      "sel": "a",
+      "text": "Highway Code: Rule 102",
+      "w": 142,
+      "h": 17
+    }
+  ],
+  "resultsContrastDark": [
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(217,122,112)",
+      "ratio": 3.01,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "A",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "B",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "C",
+      "color": "rgb(147, 162, 180)",
+      "bg": "rgb(42,58,80)",
+      "ratio": 4.43,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    },
+    {
+      "sel": "span.opt-letter",
+      "text": "D",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(78,165,124)",
+      "ratio": 3,
+      "fs": 12,
+      "fw": 700,
+      "large": false
+    }
+  ]
+}

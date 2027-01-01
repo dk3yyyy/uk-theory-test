@@ -1,0 +1,95 @@
+{
+  "osDarkFresh": {
+    "home": {
+      "theme": "dark",
+      "bg": "rgb(14, 23, 36)",
+      "color": "rgb(238, 242, 247)",
+      "stored": null,
+      "btn": "Switch to light theme"
+    },
+    "pages/categories.html": {
+      "theme": "dark",
+      "bg": "rgb(14, 23, 36)",
+      "color": "rgb(238, 242, 247)",
+      "stored": null,
+      "btn": "Toggle dark mode"
+    },
+    "pages/quiz.html?category=alertness&count=5": {
+      "theme": "dark",
+      "bg": "rgb(14, 23, 36)",
+      "color": "rgb(238, 242, 247)",
+      "stored": null,
+      "btn": "Toggle dark mode"
+    },
+    "pages/results.html": {
+      "theme": "dark",
+      "bg": "rgb(14, 23, 36)",
+      "color": "rgb(238, 242, 247)",
+      "stored": null,
+      "btn": "Toggle dark mode"
+    },
+    "pages/dashboard.html": {
+      "theme": "dark",
+      "bg": "rgb(14, 23, 36)",
+      "color": "rgb(238, 242, 247)",
+      "stored": null,
+      "btn": "Toggle dark mode"
+    },
+    "pages/hazard.html": {
+      "theme": "dark",
+      "bg": "rgb(14, 23, 36)",
+      "color": "rgb(238, 242, 247)",
+      "stored": null,
+      "btn": "Toggle dark mode"
+    },
+    "pages/highway-code.html": {
+      "theme": "dark",
+      "bg": "rgb(14, 23, 36)",
+      "color": "rgb(238, 242, 247)",
+      "stored": null,
+      "btn": "Toggle dark mode"
+    }
+  },
+  "osDarkErrors": {
+    "console": [],
+    "pageerrors": [],
+    "failed": [],
+    "httpErrors": []
+  },
+  "osLightFresh": {
+    "theme": "light",
+    "bg": "rgb(247, 245, 240)"
+  },
+  "afterToggle": {
+    "theme": "dark",
+    "stored": {
+      "darkMode": true,
+      "autoAdvance": false,
+      "timerEnabled": true
+    },
+    "bg": "rgb(14, 23, 36)"
+  },
+  "afterReload": {
+    "theme": "dark",
+    "stored": {
+      "darkMode": true,
+      "autoAdvance": false,
+      "timerEnabled": true
+    }
+  },
+  "persistedAcross": {
+    "pages/categories.html": "dark",
+    "pages/quiz.html?category=alertness&count=5": "dark",
+    "pages/dashboard.html": "dark",
+    "pages/hazard.html": "dark",
+    "pages/highway-code.html": "dark"
+  },
+  "toggledBack": {
+    "theme": "light",
+    "stored": {
+      "darkMode": false,
+      "autoAdvance": false,
+      "timerEnabled": true
+    }
+  }
+}
