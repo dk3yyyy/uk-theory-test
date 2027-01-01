@@ -11,3 +11,6 @@ __pycache__/
 .under-anything/
 .DS_Store
 _site/
+
+# Local QA agents write browser profiles and evidence here
+work/
