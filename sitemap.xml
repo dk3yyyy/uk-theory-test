@@ -1,27 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sahirvhora.github.io/clearway-uk/</loc>
+    <loc>https://dk3yyyy.github.io/uk-theory-test/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sahirvhora.github.io/clearway-uk/pages/results.html</loc>
+    <loc>https://dk3yyyy.github.io/uk-theory-test/pages/results.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sahirvhora.github.io/clearway-uk/pages/categories.html</loc>
+    <loc>https://dk3yyyy.github.io/uk-theory-test/pages/categories.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sahirvhora.github.io/clearway-uk/pages/quiz.html</loc>
+    <loc>https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sahirvhora.github.io/clearway-uk/pages/dashboard.html</loc>
+    <loc>https://dk3yyyy.github.io/uk-theory-test/pages/dashboard.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dk3yyyy.github.io/uk-theory-test/pages/hazard.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

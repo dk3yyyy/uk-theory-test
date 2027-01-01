@@ -1,153 +1,59 @@
-# Clearway UK - Free Theory Test Practice
+# Clearway UK — driving theory test practice
 
-A free, offline-capable Progressive Web App for UK Car Theory Test preparation. Practice 304 original questions across all 15 DVSA topic categories - no sign-up, no payment, no nonsense.
+A free, offline-capable practice site for the UK car theory test. No sign-up, no ads, no accounts.
 
-## Features
+Live: **https://dk3yyyy.github.io/uk-theory-test/**
 
-- **304 questions** across all 15 official DVSA categories (20-22 per topic)
-- **Mock test mode** - 50 random questions, 57-minute timer, 86% pass mark (mirrors real test)
-- **Category drill** - focus on specific topics
-- **Weak areas mode** - automatically targets your lowest-scoring categories
-- **Bookmarks** - save tricky questions and practice them as a dedicated set
-- **Instant feedback** - explanation + Highway Code rule reference after every answer
-- **Progress tracking** - per-category accuracy, streaks, session history (localStorage)
-- **Dark mode** - auto-detects system preference, manual toggle stored in localStorage
-- **Auto-advance** - optional 2-second auto-advance between questions
-- **Fully offline** - works without internet after first load (PWA + service worker)
-- **No backend, no account** - everything runs 100% client-side
-- **Open Trivia DB** - optional supplementary API questions for variety (degrades gracefully offline)
+## What is in it
 
-## Screenshots
+- **335 original practice questions** across the 15 DVSA topic areas (alertness, attitude, safety margins, hazard awareness, vulnerable road users, other vehicles, vehicle safety, safety first, rules of the road, road signs, documents, accidents, vehicle loading, motorway rules, environmental issues).
+- **Hints** on every question. A hint names the principle or the Highway Code rule to think about without giving the answer away. Hints are hidden in mock exam mode, as in the real test.
+- **31 road-sign questions with drawn SVG signs** (warning triangles, speed limits, prohibitions, blue information and motorway signs). The signs are original vector drawings, not photographs or copied artwork.
+- **Practice modes**: by category with instant feedback and the correct answer shown on a wrong answer, weak-area drill from your own wrong answers, and bookmarks.
+- **Mock test**: 50 questions, 57-minute timer, 43 to pass (86%), answers and explanations shown only after you submit.
+- **Hazard perception practice**: five simulated clips where one hazard develops and you click in the scoring window. 5 marks per clip; more than 5 clicks scores 0. Clearly labelled as a simulation — the real test uses 14 filmed clips and needs 44/75.
+- **Local progress**: accuracy per category, streaks, best mock score, saved in the browser's localStorage. No server, nothing leaves the device.
 
-The live site is deployed and available at: https://sahirvhora.github.io/clearway-uk/
+## What it is not
 
-## Project Structure
+- The questions are original practice material written against the DVSA syllabus and the Highway Code. They are **not** official DVSA questions, and this site is not affiliated with or endorsed by the DVSA.
+- The hazard clips are simple simulations for learning the timing rule, not real footage.
+- 335 questions is a practice bank, not the full question set of the real exam. Use it alongside official DVSA learning material.
 
-```
-clearway-uk/
-├── index.html                  # Home page
-├── pages/
-│   ├── categories.html         # Category selection with filter pills
-│   ├── quiz.html               # Quiz engine (all modes)
-│   ├── results.html            # Score + breakdown page
-│   └── dashboard.html          # Progress dashboard + settings
-├── assets/
-│   ├── css/style.css           # Single stylesheet (dark mode, mobile-first)
-│   ├── js/
-│   │   ├── quiz.js             # Session logic, shuffle, mode handling
-│   │   ├── storage.js          # localStorage persistence layer
-│   │   ├── api.js              # Open Trivia DB integration + caching
-│   │   └── analytics.js        # In-browser analytics (no external service)
-│   └── icons/                  # PWA icons (192px, 512px)
-├── data/
-│   └── questions.js            # 304 original questions
-├── tests/
-│   ├── test-questions.js       # Question bank integrity tests
-│   ├── test-scoring.js         # Scoring, storage, shuffle tests
-│   └── test-api.js             # API normalisation + fallback tests
-├── run-tests.js                # Test runner (node run-tests.js)
-├── manifest.json               # PWA manifest
-├── sw.js                       # Service worker (cache-first, offline)
-└── .github/workflows/deploy.yml
-```
+## Sources and accuracy
 
-## Run Locally
+- Question wording and explanations follow the rules in the current [Highway Code](https://www.gov.uk/highway-code).
+- Answers and rule references were drafted, then fact-checked in two independent passes against the Highway Code (2022+ edition); known errors were corrected (see `work/factcheck_a_summary.md` and `work/factcheck_b_summary.md`).
+- The 15 category names are the DVSA topic list.
+- The starting question bank came from the MIT-licensed [passmate-uk](https://github.com/SahirVhora/passmate-uk) project by Sahir Vhora; hints, sign images, sign questions, hazard clips, content fixes and UI changes are new. Original MIT licence retained in `LICENSE`.
 
-No build step required - just open the file:
+## Run locally
 
 ```bash
-# Option 1: Open directly in browser
-open index.html
-
-# Option 2: Serve locally (recommended - avoids some browser file:// restrictions for SW)
-npx serve .
-# Then visit http://localhost:3000
+python3 -m http.server 4173
+# open http://127.0.0.1:4173/
 ```
 
-## Run Tests
+No build step. Plain HTML, CSS and ES modules.
+
+## Tests
 
 ```bash
 node run-tests.js
 ```
 
-All 76 tests pass across three test files:
+## Structure
 
-| Test file | Tests | Coverage |
-|---|---|---|
-| `test-questions.js` | 16 | Schema, IDs, categories, count, difficulty spread |
-| `test-scoring.js` | 39 | Scoring, pass/fail, shuffle, storage, bookmarks, sessions |
-| `test-api.js` | 21 | API normalisation, fallback, caching, entity decoding |
+```
+index.html, pages/         app pages (CSS/JS in assets/)
+data/questions.json        the bank (335 records)
+data/questions.js          same data as a browser global
+assets/signs/              31 original SVG road signs
+assets/js/                 quiz, storage, scoring, api
+work/                      drafts: hints, fact-check reports, sign index
+scripts/                   merge_data.py, add_sign_questions.py, apply_factcheck.py
+```
 
-## Deploy to GitHub Pages
+## Licence and disclaimer
 
-1. Fork this repository
-2. Go to **Settings → Pages**
-3. Set source to **GitHub Actions**
-4. Push to `main` - the workflow in `.github/workflows/deploy.yml` runs tests then deploys automatically
-5. Your site will be live at `https://<your-username>.github.io/clearway-uk/`
-
-## Question Categories
-
-| # | Category | Questions |
-|---|---|---|
-| 1 | Alertness | 20 |
-| 2 | Attitude | 20 |
-| 3 | Safety Margins | 20 |
-| 4 | Hazard Awareness | 20 |
-| 5 | Vulnerable Road Users | 20 |
-| 6 | Other Types of Vehicle | 20 |
-| 7 | Vehicle Safety | 20 |
-| 8 | Safety First | 20 |
-| 9 | Rules of the Road | 22 |
-| 10 | Road Signs | 22 |
-| 11 | Documents | 20 |
-| 12 | Accidents | 20 |
-| 13 | Vehicle Loading | 20 |
-| 14 | Motorway Rules | 20 |
-| 15 | Environmental Issues | 20 |
-| | **Total** | **304** |
-
-## Contribute
-
-Contributions welcome! To add or correct questions:
-
-1. Fork the repo
-2. Edit `data/questions.js` - follow the existing schema:
-   ```js
-   {
-     id: "Q305",
-     category: "alertness",
-     subcategory: "observation",
-     question: "Your question here",
-     options: ["A. Option 1", "B. Option 2", "C. Option 3", "D. Option 4"],
-     correct: "A",
-     explanation: "Why A is correct, referencing Highway Code where applicable",
-     difficulty: "medium",   // easy | medium | hard
-     hcRule: "Rule 159",     // optional
-     imageUrl: null
-   }
-   ```
-3. Run `node run-tests.js` - all tests must pass
-4. Open a pull request
-
-## Disclaimer
-
-> **This is an independent, community-built tool. It is not affiliated with, endorsed by, or connected to the Driver and Vehicle Standards Agency (DVSA), the Driver and Vehicle Licensing Agency (DVLA), or any official UK government body.** Questions are original and written based on publicly available Highway Code knowledge domains. Always use official DVSA study materials as your primary preparation resource.
-
-## Licence
-
-MIT - free to use, modify, and distribute.
-
-## Next Learning Enhancement
-
-See [docs/spaced-repetition.md](docs/spaced-repetition.md) for the proposed local spaced-repetition queue. It builds on the existing weak-area and bookmark logic without changing the mock-test behaviour.
-
----
-
-## More free learning tools
-
-- [StarLearn](https://sahirvhora.github.io/starlearn/) - Free UK primary learning platform - Years 4-6, 494 topics
-- [Year 4 Prep](https://sahirvhora.github.io/year4-prep/) - Free Year 4 SATs practice papers - 36 PDFs, updated weekly
-- [Worksheet Generator](https://sahirvhora.github.io/worksheet-generator/) - Printable SATs-style worksheets - KS1/KS2 Maths, Reading, SPaG
-- [11+ Prep](https://sahirvhora.github.io/11plus-prep/) - Free 11+ exam practice - region-specific papers
-- [Nobel Explorer](https://sahirvhora.github.io/nobel-explorer/) - Explore 1,026 Nobel laureates - search, timeline, map, quiz
+MIT. Independent project — not affiliated with, endorsed by, or connected to the DVSA, DVLA or any government body.

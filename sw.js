@@ -1,25 +1,26 @@
 // Clearway UK - Service Worker
 // Cache-first strategy for full offline support
 
-const CACHE_NAME = 'clearway-v3';
+const CACHE_NAME = 'clearway-v4';
 
 const STATIC_ASSETS = [
-  '/clearway-uk/',
-  '/clearway-uk/index.html',
-  '/clearway-uk/pages/categories.html',
-  '/clearway-uk/pages/quiz.html',
-  '/clearway-uk/pages/results.html',
-  '/clearway-uk/pages/dashboard.html',
-  '/clearway-uk/assets/css/style.css',
-  '/clearway-uk/assets/js/quiz.js',
-  '/clearway-uk/assets/js/storage.js',
-  '/clearway-uk/assets/js/api.js',
-  '/clearway-uk/assets/js/analytics.js',
-  '/clearway-uk/data/questions.js',
-  '/clearway-uk/manifest.json',
-  '/clearway-uk/preview.svg',
-  '/clearway-uk/assets/icons/icon-192.png',
-  '/clearway-uk/assets/icons/icon-512.png',
+  '/uk-theory-test/',
+  '/uk-theory-test/index.html',
+  '/uk-theory-test/pages/categories.html',
+  '/uk-theory-test/pages/quiz.html',
+  '/uk-theory-test/pages/results.html',
+  '/uk-theory-test/pages/hazard.html',
+  '/uk-theory-test/pages/dashboard.html',
+  '/uk-theory-test/assets/css/style.css',
+  '/uk-theory-test/assets/js/quiz.js',
+  '/uk-theory-test/assets/js/storage.js',
+  '/uk-theory-test/assets/js/api.js',
+  '/uk-theory-test/assets/js/analytics.js',
+  '/uk-theory-test/data/questions.js',
+  '/uk-theory-test/manifest.json',
+  '/uk-theory-test/preview.svg',
+  '/uk-theory-test/assets/icons/icon-192.png',
+  '/uk-theory-test/assets/icons/icon-512.png',
   // Google Fonts - cache the loaded fonts (fetched dynamically)
   'https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap'
 ];
@@ -88,7 +89,7 @@ self.addEventListener('fetch', event => {
       }).catch(() => {
         // Offline and not cached - return offline page for navigation
         if (event.request.mode === 'navigate') {
-          return caches.match('/clearway-uk/index.html');
+          return caches.match('/uk-theory-test/index.html');
         }
         return new Response('Offline', { status: 503 });
       });

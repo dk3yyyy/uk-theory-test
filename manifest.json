@@ -1,9 +1,9 @@
 {
   "name": "Clearway UK",
   "short_name": "Clearway",
-  "description": "Free UK Car Theory Test practice - 304 questions, offline-capable",
-  "start_url": "/clearway-uk/",
-  "scope": "/clearway-uk/",
+  "description": "Clearway UK - free UK driving theory test practice: 335 questions, hints, road signs, mock tests",
+  "start_url": "/uk-theory-test/",
+  "scope": "/uk-theory-test/",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#0f172a",
@@ -12,19 +12,19 @@
   "lang": "en-GB",
   "icons": [
     {
-      "src": "/clearway-uk/preview.svg",
+      "src": "/uk-theory-test/preview.svg",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
     },
     {
-      "src": "/clearway-uk/assets/icons/icon-192.png",
+      "src": "/uk-theory-test/assets/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/clearway-uk/assets/icons/icon-512.png",
+      "src": "/uk-theory-test/assets/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -36,15 +36,15 @@
       "name": "Mock Test",
       "short_name": "Mock Test",
       "description": "Start a 50-question mock theory test",
-      "url": "/clearway-uk/pages/quiz.html?mode=mock",
-      "icons": [{ "src": "/clearway-uk/assets/icons/icon-192.png", "sizes": "192x192" }]
+      "url": "/uk-theory-test/pages/quiz.html?mode=mock",
+      "icons": [{ "src": "/uk-theory-test/assets/icons/icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Progress",
       "short_name": "Progress",
       "description": "View your progress dashboard",
-      "url": "/clearway-uk/pages/dashboard.html",
-      "icons": [{ "src": "/clearway-uk/assets/icons/icon-192.png", "sizes": "192x192" }]
+      "url": "/uk-theory-test/pages/dashboard.html",
+      "icons": [{ "src": "/uk-theory-test/assets/icons/icon-192.png", "sizes": "192x192" }]
     }
   ]
 }

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sahirvhora.github.io/clearway-uk/sitemap.xml
+Sitemap: https://dk3yyyy.github.io/uk-theory-test/sitemap.xml
