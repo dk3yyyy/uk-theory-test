@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hazard perception practice for the UK driving theory test: spot the developing hazard in the scoring window, 5 marks per clip.">
+  <title>Hazard perception practice - Clearway UK</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="manifest" href="../manifest.json">
+  <style>
+    .hz-wrap { max-width: 900px; margin: 0 auto; padding: 16px 0 64px; }
+    .hz-stage {
+      position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px;
+      overflow: hidden; background: #0b1220; border: 1px solid var(--border);
+      user-select: none; touch-action: manipulation;
+    }
+    .hz-stage canvas { width: 100%; height: 100%; display: block; }
+    .hz-hud {
+      position: absolute; top: 10px; left: 10px; right: 10px; display: flex;
+      justify-content: space-between; gap: 8px; pointer-events: none;
+      font-size: .8rem; color: #fff;
+    }
+    .hz-pill {
+      background: rgba(8, 15, 28, .72); border: 1px solid rgba(255,255,255,.16);
+      border-radius: 100px; padding: 5px 11px; font-weight: 600;
+    }
+    .hz-pill.alarm { border-color: #f08c3a; color: #ffcf9a; }
+    .hz-bar { position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: rgba(255,255,255,.12); }
+    .hz-bar > i { display: block; height: 100%; width: 0; background: #f5c842; }
+    .hz-overlay {
+      position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px;
+      align-items: center; justify-content: center; text-align: center; padding: 24px;
+      background: rgba(6, 11, 22, .82); color: #fff;
+    }
+    .hz-overlay h2 { margin: 0; font-size: 1.4rem; }
+    .hz-overlay p { margin: 0; max-width: 46ch; line-height: 1.5; color: #c9d4e4; font-size: .92rem; }
+    .hz-overlay.hidden { display: none; }
+    .hz-cta { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    .hz-actions { display: flex; gap: 10px; justify-content: space-between; align-items: center; margin: 14px 0; flex-wrap: wrap; }
+    .hz-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .hz-list li {
+      display: flex; justify-content: space-between; gap: 10px; padding: 10px 14px;
+      border: 1px solid var(--border); border-radius: 10px; font-size: .9rem;
+    }
+    .hz-score { font-variant-numeric: tabular-nums; font-weight: 700; }
+    .hz-note { font-size: .82rem; color: var(--text-muted); line-height: 1.55; }
+    .hz-kbd { border: 1px solid var(--border); border-radius: 5px; padding: 1px 6px; font-size: .78rem; }
+  </style>
+</head>
+<body>
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo" aria-label="Clearway UK home">
+        <span>🚗</span>
+        <span>Clear<span class="logo-accent">way</span> UK</span>
+      </a>
+      <div class="nav-actions">
+        <button class="btn-theme" id="btn-theme" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container hz-wrap">
+    <h1>Hazard perception</h1>
+    <p class="hz-note" style="margin-bottom: 16px;">
+      Five simulated clips. Click the scene the moment you spot a hazard starting to develop.
+      Each clip has one scoring window worth 5 marks; a click before the hazard starts developing
+      scores nothing, and more than 5 clicks in a clip scores nothing. The real test uses 14 filmed
+      clips, 75 marks, 44 to pass, with 5 marks maximum per clip.
+    </p>
+
+    <div class="hz-stage" id="stage">
+      <canvas id="cv" width="960" height="540" aria-label="Hazard perception clip"></canvas>
+      <div class="hz-hud">
+        <span class="hz-pill" id="hud-clip">Clip 1 / 5</span>
+        <span class="hz-pill" id="hud-clicks">Clicks: 0 / 5</span>
+      </div>
+      <div class="hz-bar"><i id="hud-bar"></i></div>
+      <div class="hz-overlay" id="overlay">
+        <h2 id="ov-title">Ready</h2>
+        <p id="ov-text">Watch the clip and click, tap or press Space when you see a hazard begin to develop.</p>
+        <div class="hz-cta">
+          <button class="btn primary" id="ov-btn">Start clip</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hz-actions">
+      <span class="hz-kbd">Click or <span class="hz-kbd">Space</span> to flag a hazard</span>
+      <button class="btn ghost" id="btn-restart">Restart all clips</button>
+    </div>
+
+    <h2 style="font-size: 1.05rem; margin: 18px 0 8px;">Results</h2>
+    <ul class="hz-list" id="results"></ul>
+  </main>
+
+  <script>
+  // Hazard perception practice: simulated scenes, 5 clips, 5 marks each.
+  const W = 960, H = 540;
+  const CLIPS = [
+    {
+      id: 'braking-car', name: 'Car ahead braking',
+      setup: 'A car ahead on a town road. The hazard develops when its brake lights come on.',
+      duration: 14, develop: 5.2,
+      draw: drawCarAhead
+    },
+    {
+      id: 'pedestrian-van', name: 'Pedestrian behind a van',
+      setup: 'Parked van on the left. The hazard develops when a pedestrian steps out from behind it.',
+      duration: 14, develop: 5.6,
+      draw: drawPedestrian
+    },
+    {
+      id: 'cyclist', name: 'Cyclist ahead',
+      setup: 'A cyclist ahead near parked cars. The hazard develops when they swing out.',
+      duration: 14, develop: 5.0,
+      draw: drawCyclist
+    },
+    {
+      id: 'side-road', name: 'Car at a side road',
+      setup: 'You are on a main road. The hazard develops when a car at the side road starts to pull out.',
+      duration: 14, develop: 5.8,
+      draw: drawSideRoad
+    },
+    {
+      id: 'child-ball', name: 'Child chasing a ball',
+      setup: 'Residential street, parked cars. The hazard develops when a child runs out.',
+      duration: 14, develop: 5.4,
+      draw: drawChild
+    }
+  ];
+  const WINDOW_SECONDS = 2.0;
+  const MAX_CLICKS = 5;
+  const MARKS = 5;
+
+  const cv = document.getElementById('cv');
+  const ctx = cv.getContext('2d');
+  const overlay = document.getElementById('overlay');
+  const ovTitle = document.getElementById('ov-title');
+  const ovText = document.getElementById('ov-text');
+  const ovBtn = document.getElementById('ov-btn');
+  const resultsEl = document.getElementById('results');
+  const hudClip = document.getElementById('hud-clip');
+  const hudClicks = document.getElementById('hud-clicks');
+  const hudBar = document.getElementById('hud-bar');
+
+  let clipIndex = 0;
+  let state = 'idle';           // idle | playing | result | done
+  let t0 = 0, raf = null, clicks = [], outcome = null;
+  const scores = [];
+
+  const btnTheme = document.getElementById('btn-theme');
+  function applyTheme(dark) {
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    btnTheme.textContent = dark ? '☀️' : '🌙';
+  }
+  let savedDark = null;
+  try {
+    const raw = localStorage.getItem('clearway_uk');
+    if (raw) { const st = JSON.parse(raw); if (st && st.settings && typeof st.settings.darkMode === 'boolean') savedDark = st.settings.darkMode; }
+  } catch (e) {}
+  applyTheme(savedDark !== null ? savedDark : window.matchMedia('(prefers-color-scheme: dark)').matches);
+  btnTheme.addEventListener('click', () => {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    applyTheme(!isDark);
+    try {
+      const raw = localStorage.getItem('clearway_uk');
+      const st = raw ? JSON.parse(raw) : {};
+      st.settings = Object.assign({}, st.settings, { darkMode: !isDark });
+      localStorage.setItem('clearway_uk', JSON.stringify(st));
+    } catch (e) {}
+  });
+
+  function setHud() {
+    hudClip.textContent = `Clip ${clipIndex + 1} / ${CLIPS.length}`;
+    hudClicks.textContent = `Clicks: ${clicks.length} / ${MAX_CLICKS}`;
+    hudClicks.classList.toggle('alarm', clicks.length >= MAX_CLICKS);
+  }
+
+  function startClip() {
+    if (clipIndex >= CLIPS.length) { showSummary(); return; }
+    clicks = []; outcome = null;
+    overlay.classList.add('hidden');
+    state = 'playing';
+    t0 = performance.now();
+    setHud();
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(loop);
+  }
+
+  function loop(now) {
+    const clip = CLIPS[clipIndex];
+    const t = (now - t0) / 1000;
+    frame(clip, Math.min(t, clip.duration));
+    hudBar.style.width = `${Math.min(100, (t / clip.duration) * 100)}%`;
+    if (t >= clip.duration) { endClip(); return; }
+    if (state === 'playing') raf = requestAnimationFrame(loop);
+  }
+
+  function registerClick() {
+    if (state !== 'playing') return;
+    const clip = CLIPS[clipIndex];
+    const t = (performance.now() - t0) / 1000;
+    clicks.push(t);   // a 6th click is recorded: more than 5 makes the clip score 0
+    if (clicks.length === MAX_CLICKS) setHud();
+    // immediate feedback ring where the click landed
+    clickMarks.push({ t, at: performance.now() });
+  }
+  const clickMarks = [];
+
+  function scoreFor(clip) {
+    if (clicks.length === 0) return { score: 0, why: 'No click — the hazard went unflagged.' };
+    if (clicks.length > MAX_CLICKS) return { score: 0, why: 'More than 5 clicks — the clip scores 0.' };
+    const good = clicks.find(t => t >= clip.develop && t <= clip.develop + WINDOW_SECONDS);
+    if (good !== undefined) return { score: MARKS, why: `Spotted in the scoring window (${good.toFixed(1)}s), 5 marks.` };
+    const first = clicks[0], last = clicks[clicks.length - 1];
+    if (last < clip.develop) return { score: 0, why: `Clicked too early (${last.toFixed(1)}s). The hazard had not started to develop.` };
+    return { score: 0, why: first > clip.develop + WINDOW_SECONDS
+      ? `Clicked too late (${first.toFixed(1)}s). The window closed at ${(clip.develop + WINDOW_SECONDS).toFixed(1)}s.`
+      : 'Outside the scoring window — no marks.' };
+  }
+
+  function endClip() {
+    cancelAnimationFrame(raf);
+    state = 'result';
+    const clip = CLIPS[clipIndex];
+    const res = scoreFor(clip);
+    outcome = res;
+    scores[clipIndex] = res.score;
+    renderResults();
+    setHud();
+    ovTitle.textContent = `${clip.name}: ${res.score} / ${MARKS}`;
+    ovText.textContent = res.why;
+    ovBtn.textContent = clipIndex + 1 < CLIPS.length ? 'Next clip' : 'See total';
+    overlay.classList.remove('hidden');
+    clickMarks.length = 0;
+  }
+
+  function renderResults() {
+    resultsEl.innerHTML = CLIPS.map((c, i) => {
+      const s = scores[i];
+      const label = s === undefined ? '—' : `${s} / ${MARKS}`;
+      return `<li><span>${i + 1}. ${c.name}</span><span class="hz-score">${label}</span></li>`;
+    }).join('') + (scores.length === CLIPS.length
+      ? `<li><span><strong>Total</strong></span><span class="hz-score">${scores.reduce((a, b) => a + b, 0)} / ${CLIPS.length * MARKS}</span></li>` : '');
+  }
+
+  function showSummary() {
+    state = 'done';
+    const total = scores.reduce((a, b) => a + b, 0);
+    const max = CLIPS.length * MARKS;
+    ovTitle.textContent = `Total: ${total} / ${max}`;
+    ovText.textContent = total >= max * 0.88
+      ? 'Strong timing. On the real 14-clip test you need 44 out of 75.'
+      : 'Aim for 4 or 5 on every clip. On the real 14-clip test you need 44 out of 75. Watch for the moment a hazard starts to develop, not when it is already obvious.';
+    ovBtn.textContent = 'Start again';
+    overlay.classList.remove('hidden');
+  }
+
+  ovBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (state === 'done') { clipIndex = 0; scores.length = 0; resultsEl.innerHTML = ''; renderResults(); state = 'idle'; }
+    if (state === 'result') { clipIndex += 1; }
+    startClip();
+  });
+
+  document.getElementById('btn-restart').addEventListener('click', () => {
+    clipIndex = 0; scores.length = 0; state = 'idle'; clicks = [];
+    overlay.classList.remove('hidden');
+    ovTitle.textContent = 'Ready';
+    ovText.textContent = 'Watch the clip and click, tap or press Space when you see a hazard begin to develop.';
+    ovBtn.textContent = 'Start clip';
+    renderResults(); setHud(); drawFrame(CLIPS[0], 0);
+  });
+
+  document.getElementById('stage').addEventListener('click', (e) => {
+    // Do not count clicks on overlay controls as hazard flags
+    if (e.target.closest && e.target.closest('#overlay')) return;
+    registerClick();
+  });
+  window.addEventListener('keydown', (e) => {
+    if (e.code === 'Space' && state === 'playing') { e.preventDefault(); registerClick(); }
+  });
+
+  // ── Scene drawing ───────────────────────────────────────────
+  function frame(clip, t) {
+    drawFrame(clip, t);
+    // click ripple feedback
+    const now = performance.now();
+    for (let i = clickMarks.length - 1; i >= 0; i--) {
+      const age = (now - clickMarks[i].at) / 1000;
+      if (age > 0.45) { clickMarks.splice(i, 1); continue; }
+      const r = 12 + age * 90, a = Math.max(0, 1 - age / 0.45);
+      ctx.beginPath(); ctx.arc(W / 2, H / 2, r, 0, Math.PI * 2);
+      ctx.strokeStyle = `rgba(245,200,66,${a})`; ctx.lineWidth = 4; ctx.stroke();
+    }
+  }
+
+  function drawFrame(clip, t) {
+    const horizon = 232;
+    // sky
+    let sky = ctx.createLinearGradient(0, 0, 0, horizon);
+    sky.addColorStop(0, '#5b93c9'); sky.addColorStop(1, '#c9dcf0');
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, horizon);
+    // ground
+    ctx.fillStyle = '#4f6b3a'; ctx.fillRect(0, horizon, W, H - horizon);
+    // road (perspective trapezoid) – camera at bottom centre
+    const roadTopHalf = 70, roadBotHalf = 520;
+    ctx.fillStyle = '#3a3f47';
+    ctx.beginPath();
+    ctx.moveTo(W / 2 - roadTopHalf, horizon); ctx.lineTo(W / 2 + roadTopHalf, horizon);
+    ctx.lineTo(W / 2 + roadBotHalf, H); ctx.lineTo(W / 2 - roadBotHalf, H);
+    ctx.closePath(); ctx.fill();
+    // kerb lines
+    ctx.strokeStyle = '#e7e7e7'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(W / 2 - roadTopHalf, horizon); ctx.lineTo(W / 2 - roadBotHalf, H); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(W / 2 + roadTopHalf, horizon); ctx.lineTo(W / 2 + roadBotHalf, H); ctx.stroke();
+    // dashed centre line scrolling toward camera
+    const speed = 1.35;
+    for (let i = 0; i < 14; i++) {
+      const p = ((i / 14) + (t * speed * 0.08)) % 1;      // 0 far, 1 near
+      const y1 = horizon + Math.pow(p, 2.2) * (H - horizon);
+      const y2 = horizon + Math.pow(Math.min(1, p + 0.035), 2.2) * (H - horizon);
+      const w1 = 2 + p * 12, w2 = 2 + Math.min(1, p + 0.035) * 12;
+      ctx.fillStyle = 'rgba(240,240,240,.85)';
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - w1 / 2, y1); ctx.lineTo(W / 2 + w1 / 2, y1);
+      ctx.lineTo(W / 2 + w2 / 2, y2); ctx.lineTo(W / 2 - w2 / 2, y2);
+      ctx.closePath(); ctx.fill();
+    }
+    // roadside blocks scrolling past for motion
+    for (let i = 0; i < 9; i++) {
+      const p = ((i / 9) + (t * speed * 0.08)) % 1;
+      const size = 10 + p * 130;
+      const y = horizon + Math.pow(p, 2.0) * (H - horizon) - size * 0.9;
+      ctx.fillStyle = 'rgba(30,52,30,.55)';
+      ctx.fillRect(W / 2 - roadTopHalf - size * (1.9 + p), y, size, size * 1.1);
+      ctx.fillRect(W / 2 + roadTopHalf + size * (0.9 + p * 0.6), y, size, size * 1.1);
+    }
+    // scene-specific actors
+    clip.draw(t, horizon);
+  }
+
+  function drawCarAhead(t, horizon) {
+    const clip = CLIPS[clipIndex];
+    const d = clip.develop;
+    // car ahead sits in our lane, slowly closing
+    const y = horizon + 118 - Math.sin(t * 0.1) * 4;
+    const w = 132, h = 76;
+    drawCar(W / 2 - w / 2, y, w, h, false);
+    // brake lights come on at develop, stays on
+    if (t >= d) {
+      const k = Math.min(1, (t - d) / 0.25);
+      ctx.fillStyle = `rgba(255,40,30,${0.55 + 0.45 * k})`;
+      ctx.beginPath(); ctx.arc(W / 2 - w / 2 + 16, y + h - 18, 8, 0, 6.3); ctx.fill();
+      ctx.beginPath(); ctx.arc(W / 2 + w / 2 - 16, y + h - 18, 8, 0, 6.3); ctx.fill();
+      ctx.fillStyle = `rgba(255,40,30,${0.25 * k})`;
+      ctx.fillRect(W / 2 - w / 2 + 4, y + h - 28, w - 8, 22);
+    }
+  }
+
+  function drawPedestrian(t, horizon) {
+    const clip = CLIPS[clipIndex];
+    const d = clip.develop;
+    // parked van on the left kerb
+    const vx = W / 2 - 352, vy = horizon + 150, vw = 150, vh = 120;
+    drawVan(vx, vy, vw, vh);
+    // pedestrian steps out from behind the van after develop
+    const out = Math.max(0, Math.min(1, (t - d) / 1.6));
+    const px = vx + vw + 8 + out * 150;
+    const py = vy + vh - 58;
+    drawPerson(px, py, out > 0 ? 1 : 0.4);
+  }
+
+  function drawCyclist(t, horizon) {
+    const clip = CLIPS[clipIndex];
+    const d = clip.develop;
+    // parked cars on the left
+    for (let i = 0; i < 3; i++) drawCar(W / 2 - 330 + i * 6, horizon + 170 - i * 28, 100 - i * 8, 62 - i * 5, true);
+    // cyclist ahead moving slowly, then swings out at develop
+    const baseX = W / 2 - 60 - t * 6;
+    const swing = Math.max(0, Math.min(1, (t - d) / 1.2));
+    const cx = baseX + swing * 120;
+    const cy = horizon + 152 - t * 1.2;
+    drawBike(cx, cy, swing);
+  }
+
+  function drawSideRoad(t, horizon) {
+    const clip = CLIPS[clipIndex];
+    const d = clip.develop;
+    // side road joining from the right
+    ctx.fillStyle = '#3a3f47';
+    ctx.beginPath();
+    ctx.moveTo(W / 2 + 70, horizon); ctx.lineTo(W, horizon + 40);
+    ctx.lineTo(W, horizon + 170); ctx.lineTo(W / 2 + 120, horizon + 6);
+    ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = '#e7e7e7'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(W / 2 + 70, horizon); ctx.lineTo(W / 2 + 120, horizon + 6); ctx.stroke();
+    // give way markings
+    ctx.setLineDash([10, 8]); ctx.strokeStyle = '#eeeeee';
+    ctx.beginPath(); ctx.moveTo(W / 2 + 128, horizon + 10); ctx.lineTo(W - 30, horizon + 128); ctx.stroke();
+    ctx.setLineDash([]);
+    // waiting car starts to pull out at develop
+    const pull = Math.max(0, Math.min(1, (t - d) / 2.2));
+    const cx = W / 2 + 250 - pull * 190;
+    const cy = horizon + 92 + pull * 34;
+    const scale = 0.72 + pull * 0.25;
+    drawCar(cx, cy, 130 * scale, 74 * scale, false, pull > 0.05 ? 'side' : 'side');
+    if (pull > 0.02) {
+      ctx.fillStyle = 'rgba(255,196,64,.9)';
+      ctx.beginPath(); ctx.arc(cx + 130 * scale - 6, cy + 30 * scale, 5, 0, 6.3); ctx.fill();
+    }
+  }
+
+  function drawChild(t, horizon) {
+    const clip = CLIPS[clipIndex];
+    const d = clip.develop;
+    // parked car left, ball rolls out at develop, child follows
+    drawCar(W / 2 - 330, horizon + 150, 130, 76, true);
+    const run = Math.max(0, Math.min(1, (t - d) / 1.5));
+    if (t >= d) {
+      const bx = W / 2 - 186 + run * 170;
+      const by = horizon + 176 - run * 10;
+      ctx.fillStyle = '#f5c842'; ctx.beginPath(); ctx.arc(bx, by, 9, 0, 6.3); ctx.fill();
+      drawPerson(bx + 6 + run * 34, by - 4, run);
+    }
+  }
+
+  // ── Actor drawing helpers ───────────────────────────────────
+  function drawCar(x, y, w, h, faded, variant) {
+    ctx.save();
+    ctx.fillStyle = faded ? '#7f8792' : '#c0392b';
+    // body
+    roundRect(x, y + h * 0.35, w, h * 0.5, 10); ctx.fill();
+    // roof / cabin
+    ctx.fillStyle = faded ? '#98a0ab' : '#e0e4ea';
+    roundRect(x + w * 0.16, y, w * 0.68, h * 0.45, 12); ctx.fill();
+    // windows
+    ctx.fillStyle = '#2b3a4a';
+    roundRect(x + w * 0.2, y + h * 0.06, w * 0.28, h * 0.3, 5); ctx.fill();
+    roundRect(x + w * 0.52, y + h * 0.06, w * 0.28, h * 0.3, 5); ctx.fill();
+    // wheels
+    ctx.fillStyle = '#16181c';
+    ctx.beginPath(); ctx.arc(x + w * 0.2, y + h * 0.86, h * 0.13, 0, 6.3); ctx.fill();
+    ctx.beginPath(); ctx.arc(x + w * 0.8, y + h * 0.86, h * 0.13, 0, 6.3); ctx.fill();
+    ctx.restore();
+  }
+
+  function drawVan(x, y, w, h) {
+    ctx.fillStyle = '#e8e8e8'; roundRect(x, y, w, h * 0.8, 8); ctx.fill();
+    ctx.fillStyle = '#b9c0c9'; roundRect(x + w * 0.55, y + h * 0.06, w * 0.4, h * 0.28, 5); ctx.fill();
+    ctx.fillStyle = '#16181c';
+    ctx.beginPath(); ctx.arc(x + w * 0.24, y + h * 0.82, 15, 0, 6.3); ctx.fill();
+    ctx.beginPath(); ctx.arc(x + w * 0.82, y + h * 0.82, 15, 0, 6.3); ctx.fill();
+    ctx.fillStyle = '#ffcb47'; ctx.fillRect(x - 5, y + h * 0.5, 5, 10);
+  }
+
+  function drawPerson(x, y, stride) {
+    ctx.save();
+    ctx.fillStyle = '#f0c9a4'; ctx.beginPath(); ctx.arc(x, y - 30, 11, 0, 6.3); ctx.fill();
+    ctx.fillStyle = stride > 0.5 ? '#2d6cdf' : '#3f7fb8';
+    ctx.fillRect(x - 10, y - 18, 20, 34);
+    ctx.fillStyle = '#1b1f27';
+    const leg = Math.sin((x / 12)) * 6 * (stride > 0 ? 1 : 0.3);
+    ctx.fillRect(x - 9, y + 16, 7, 24 + leg * 0.3);
+    ctx.fillRect(x + 2, y + 16, 7, 24 - leg * 0.3);
+    ctx.restore();
+  }
+
+  function drawBike(x, y, swing) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(swing * 0.22);
+    ctx.strokeStyle = '#16181c'; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.arc(-18, 24, 15, 0, 6.3); ctx.stroke();
+    ctx.beginPath(); ctx.arc(22, 24, 15, 0, 6.3); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-18, 24); ctx.lineTo(0, 2); ctx.lineTo(22, 24); ctx.stroke();
+    ctx.fillStyle = '#ff7b2c'; ctx.fillRect(-6, -14, 14, 22);
+    ctx.fillStyle = '#f0c9a4'; ctx.beginPath(); ctx.arc(1, -26, 9, 0, 6.3); ctx.fill();
+    ctx.restore();
+  }
+
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  // initial paint
+  renderResults(); setHud(); drawFrame(CLIPS[0], 0);
+  </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+  "name": "Clearway UK",
+  "short_name": "Clearway",
+  "description": "Free UK Car Theory Test practice - 304 questions, offline-capable",
+  "start_url": "/clearway-uk/",
+  "scope": "/clearway-uk/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#10B981",
+  "categories": ["education", "utilities"],
+  "lang": "en-GB",
+  "icons": [
+    {
+      "src": "/clearway-uk/preview.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/clearway-uk/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/clearway-uk/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Mock Test",
+      "short_name": "Mock Test",
+      "description": "Start a 50-question mock theory test",
+      "url": "/clearway-uk/pages/quiz.html?mode=mock",
+      "icons": [{ "src": "/clearway-uk/assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Progress",
+      "short_name": "Progress",
+      "description": "View your progress dashboard",
+      "url": "/clearway-uk/pages/dashboard.html",
+      "icons": [{ "src": "/clearway-uk/assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

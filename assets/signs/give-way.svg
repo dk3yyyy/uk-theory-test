@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="Give way sign">
+  <path d="M100 167 L186 18 L14 18 Z" fill="#ffffff" stroke="#C8102E" stroke-width="15" stroke-linejoin="round"/>
+  <text x="100" y="100" font-family="sans-serif" font-size="30" font-weight="bold" fill="#000000" text-anchor="middle" textLength="64" lengthAdjust="spacingAndGlyphs">Give</text>
+  <text x="100" y="128" font-family="sans-serif" font-size="28" font-weight="bold" fill="#000000" text-anchor="middle" textLength="46" lengthAdjust="spacingAndGlyphs">way</text>
+
+</svg>

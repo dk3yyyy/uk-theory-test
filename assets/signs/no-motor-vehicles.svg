@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="No motor vehicles sign">
+  <circle cx="100" cy="100" r="90" fill="#ffffff" stroke="#C8102E" stroke-width="16"/>
+  <g fill="#000000">
+    <rect x="36" y="92" width="58" height="26" rx="7"/>
+    <path d="M46 92 L52 72 Q54 68 58 68 H74 Q78 68 80 72 L86 92 Z"/>
+    <rect x="42" y="116" width="16" height="9" rx="4"/>
+    <rect x="72" y="116" width="16" height="9" rx="4"/>
+    <circle cx="49" cy="106" r="4" fill="#ffffff"/>
+    <circle cx="83" cy="106" r="4" fill="#ffffff"/>
+  </g>
+  <g fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round">
+    <circle cx="128" cy="112" r="13"/>
+    <circle cx="158" cy="112" r="13"/>
+    <path d="M128 112 L142 94 L156 112 M142 94 L150 86"/>
+  </g>
+  <circle cx="143" cy="80" r="7" fill="#000000"/>
+  <path d="M136 88 L150 96" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+</svg>

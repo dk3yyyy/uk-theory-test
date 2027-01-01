@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="Wild animals sign">
+  <path d="M100 15 L186 164 L14 164 Z" fill="#ffffff" stroke="#C8102E" stroke-width="15" stroke-linejoin="round"/>
+  <ellipse cx="106" cy="94" rx="23" ry="10.5" transform="rotate(-14 106 94)" fill="#000000"/>
+  <path d="M90 88 L84 72 L72 62 L86 62 L99 84 Z" fill="#000000"/>
+  <ellipse cx="74" cy="60" rx="11" ry="5.6" transform="rotate(-30 74 60)" fill="#000000"/>
+  <path d="M80 54 L86 46 L88 57 Z" fill="#000000"/>
+  <path d="M82 54 L84 43 M82 54 L75 45 M83 49 L90 46 M79 49 L71 43" stroke="#000000" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M94 99 L80 108" stroke="#000000" stroke-width="6" fill="none"/>
+  <path d="M100 101 L88 113" stroke="#000000" stroke-width="5.5" fill="none"/>
+  <path d="M116 95 L128 104" stroke="#000000" stroke-width="6.5" fill="none"/>
+  <path d="M118 99 L124 113" stroke="#000000" stroke-width="5.5" fill="none"/>
+  <path d="M127 88 L136 82 L132 93 Z" fill="#000000"/>
+
+</svg>

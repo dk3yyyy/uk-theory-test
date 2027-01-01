@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-label="One-way sign">
+  <rect x="6" y="6" width="188" height="148" rx="12" fill="#005EB8"/>
+  <rect x="28" y="68" width="106" height="24" fill="#ffffff"/>
+  <path d="M126 38 L176 80 L126 122 Z" fill="#ffffff"/>
+
+</svg>

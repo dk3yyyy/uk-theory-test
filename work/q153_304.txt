@@ -1,0 +1,1368 @@
+Q153 [safety-first/seat-belts] (medium)
+Q: Is it legal to wear a seat belt across the body but under the arm (armpit) rather than across the chest?
+  A. Yes — any method of wearing the belt is legal
+  B. No — this does not protect the upper body and is a misuse of the belt
+  C. Yes — this is recommended for pregnant women
+  D. Yes — if the vehicle is over 10 years old
+ANS: B | Wearing the shoulder belt under the arm does not protect the chest and ribs and can cause serious abdominal injuries. Seat belts must be worn across the chest and lap as designed.
+HC: Rule 100
+
+Q154 [safety-first/head-restraints] (medium)
+Q: How should a head restraint fit relative to the back of your head?
+  A. With a 10 cm gap for comfort
+  B. As close as possible to the back of the head (ideally touching), with no large gap
+  C. With your head tilted forward touching the restraint
+  D. Position doesn't matter for safety
+ANS: B | The closer the head restraint is to the back of your head, the more quickly it will support it in a rear impact. A large gap reduces its effectiveness in preventing whiplash.
+HC: Rule 97
+
+Q155 [safety-first/seat-belts] (medium)
+Q: You are pregnant. Should you wear a seat belt?
+  A. No — seat belts are dangerous during pregnancy
+  B. Yes — the lap belt across the thighs and shoulder belt over the collarbone, NOT over the bump
+  C. Yes — with the lap belt across the bump
+  D. Only in the first trimester
+ANS: B | Pregnant women must wear seat belts with the lap portion under the bump across the top of the thighs, and the shoulder portion between the breasts. Never place the lap belt over the bump.
+HC: Rule 100
+
+Q156 [safety-first/airbags] (hard)
+Q: When replacing a steering wheel that has an airbag, what should you always do?
+  A. Disconnect the airbag system first — accidental deployment is dangerous
+  B. Keep the airbag connected so it stays active during fitting
+  C. Leave the engine running to power the airbag
+  D. Nothing special is required
+ANS: A | Airbag systems must always be disabled (via the battery or system fuse) before working on the steering wheel. An accidental deployment can cause serious injury to anyone nearby.
+HC: Rule 97
+
+Q157 [safety-first/child-seats] (medium)
+Q: At what age or size can a child legally travel without a child car seat in the UK?
+  A. When they turn 10
+  B. When they are 135 cm tall or turn 12, whichever comes first
+  C. When they reach 50 kg
+  D. From age 7 if they wear an adult belt
+ANS: B | Children must use an appropriate child restraint until they are 135 cm tall or turn 12 years old, whichever comes first. After this they can use an adult seat belt.
+HC: Rule 102
+
+Q158 [safety-first/seat-belts] (hard)
+Q: Which vehicle type does NOT always require seat belts for passengers?
+  A. Sports cars
+  B. Older vehicles manufactured before seat belt regulations applied
+  C. Electric vehicles
+  D. 4x4 off-road vehicles
+ANS: B | Vehicles manufactured before seat belt fitting regulations came into effect may not have them. However, modern vehicles and all post-regulation vehicles must have seat belts.
+HC: Rule 100
+
+Q159 [safety-first/airbags] (easy)
+Q: Does the presence of airbags mean you do not need to wear a seat belt?
+  A. Yes — modern airbags replace seat belts
+  B. No — airbags are supplementary restraints; they work WITH seat belts, not instead of them
+  C. Only if there are front and side airbags
+  D. Only at speeds below 40 mph
+ANS: B | Airbags are Supplemental Restraint Systems (SRS) designed to work with seat belts. Without a seat belt, an inflating airbag can cause fatal injuries. Always wear your seat belt.
+HC: Rule 97
+
+Q160 [safety-first/child-seats] (medium)
+Q: What does ISOFIX mean?
+  A. A type of car insurance for child passengers
+  B. An international standard for attaching child seats directly to the car chassis via metal anchor points
+  C. A brand of child car seat
+  D. A repair kit for broken child seats
+ANS: B | ISOFIX is a standardised connection system that anchors child seats directly to the vehicle's chassis via metal brackets. It is more secure than using a seat belt alone and reduces incorrect fitting.
+HC: Rule 102
+
+Q161 [rules-of-the-road/speed-limits] (easy)
+Q: What is the national speed limit for a car on a single carriageway road in the UK (unless otherwise signed)?
+  A. 50 mph
+  B. 60 mph
+  C. 70 mph
+  D. 55 mph
+ANS: B | The national speed limit on a single carriageway for cars and motorcycles is 60 mph. On a dual carriageway or motorway it is 70 mph. This is indicated by the circular white sign with a diagonal black stripe.
+HC: Rule 124
+
+Q162 [rules-of-the-road/speed-limits] (medium)
+Q: What is the speed limit for a car towing a caravan on a motorway?
+  A. 50 mph
+  B. 60 mph
+  C. 70 mph
+  D. 55 mph
+ANS: B | Cars towing caravans or trailers are limited to 60 mph on motorways and dual carriageways, and 50 mph on single carriageways. They are also not permitted to use the right-hand lane on a 3-lane motorway.
+HC: Rule 124
+
+Q163 [rules-of-the-road/lane-discipline] (easy)
+Q: On a three-lane motorway, when is it legal to use the right-hand lane?
+  A. Whenever you wish
+  B. Only when overtaking and you must return to the left when it is safe
+  C. Only for long-distance travel
+  D. In congested traffic at all times
+ANS: B | The right-hand lane of a motorway is for overtaking only. You must move back to the left as soon as it is safe to do so after overtaking. Travelling in the right lane unnecessarily is 'lane hogging'.
+HC: Rule 264
+
+Q164 [rules-of-the-road/junctions] (medium)
+Q: At a T-junction with no markings, who has priority?
+  A. The driver turning right always has priority
+  B. Vehicles on the major road have priority over those emerging from the minor road
+  C. The first car to arrive has priority
+  D. All vehicles have equal priority — negotiate between yourselves
+ANS: B | At an unmarked T-junction, the vehicle on the continuing road (major road) generally has priority over those joining it from the minor road. Always give way to traffic on the road you are joining.
+HC: Rule 172
+
+Q165 [rules-of-the-road/roundabouts] (easy)
+Q: When approaching a roundabout, who has priority?
+  A. Vehicles entering the roundabout
+  B. Vehicles already ON the roundabout (circulating traffic)
+  C. The largest vehicle
+  D. Traffic coming from the right on the approach
+ANS: B | At a roundabout, you must give way to traffic already circulating on the roundabout (from the right). Only enter when there is a safe gap.
+HC: Rule 185
+
+Q166 [rules-of-the-road/lane-discipline] (easy)
+Q: What is 'lane hogging' on a motorway?
+  A. Driving in the left lane at all times
+  B. Driving continuously in the middle or right lane without overtaking
+  C. Overtaking other vehicles repeatedly
+  D. Driving below the national speed limit
+ANS: B | Lane hogging — staying in the middle or right lane when the left lane is clear — is illegal and can attract a fixed penalty. Always move back to the left after overtaking.
+HC: Rule 264
+
+Q167 [rules-of-the-road/speed-limits] (easy)
+Q: What is the default speed limit in a built-up area with street lighting?
+  A. 20 mph
+  B. 30 mph
+  C. 40 mph
+  D. 50 mph
+ANS: B | In built-up areas with street lighting (lamp posts less than 200 metres apart), the default speed limit is 30 mph unless otherwise signed. Many areas now have 20 mph zones — always look for signs.
+HC: Rule 124
+
+Q168 [rules-of-the-road/junctions] (easy)
+Q: At a junction, you want to turn right but cannot see past vehicles parked near the junction. What should you do?
+  A. Edge out quickly and rely on other drivers to stop
+  B. Sound your horn and proceed
+  C. Creep forward cautiously until you can see clearly, waiting for a safe gap
+  D. Wait for another driver to signal it is safe
+ANS: C | Creep slowly forward until you can see clearly in both directions. Never rely on other drivers to warn you. Never pull out until you are certain it is safe.
+HC: Rule 170
+
+Q169 [rules-of-the-road/roundabouts] (medium)
+Q: You are at a roundabout and want to turn right (take the third exit). Which lane should you approach in?
+  A. Left lane
+  B. Either lane depending on signs/markings
+  C. Right lane
+  D. Straight-ahead lane
+ANS: C | For exits past the 12 o'clock position (generally right turns or U-turns), approach in the right lane. Signal right on approach, keep right on the roundabout, signal left AFTER passing the exit before yours.
+HC: Rule 186
+
+Q170 [rules-of-the-road/lane-discipline] (easy)
+Q: What does a solid white line along the centre of a road mean?
+  A. You may overtake if safe
+  B. You must not cross or straddle the line
+  C. A lane for cyclists only
+  D. A pedestrian crossing area
+ANS: B | A solid white centre line means you must not cross or straddle it. It is used where overtaking is dangerous — typically on bends, hills, or near junctions. A hazard warning line (long dashes) means do not cross unless safe.
+HC: Rule 128
+
+Q171 [rules-of-the-road/junctions] (easy)
+Q: What does a 'GIVE WAY' double dotted white line across the road mean?
+  A. You must stop completely
+  B. You must give way to traffic on the major road before crossing
+  C. You have priority
+  D. Slow down to 20 mph
+ANS: B | A give way line (two broken white lines) means you must give priority to traffic on the road you are joining. You do not have to stop unless necessary.
+HC: Rule 172
+
+Q172 [rules-of-the-road/speed-limits] (medium)
+Q: What speed limit applies to a car on a motorway during a 'smart motorway' variable speed limit display showing '50'?
+  A. 50 mph is advisory only
+  B. 50 mph is the mandatory maximum and enforced by cameras
+  C. 60 mph is still the limit — 50 is a suggestion
+  D. Only heavy vehicles are restricted to 50
+ANS: B | Variable speed limits displayed on smart motorway gantries are mandatory when displayed on a red-ringed sign. They are enforced by average speed cameras. Treat them the same as any fixed speed limit.
+HC: Rule 262
+
+Q173 [rules-of-the-road/lane-discipline] (hard)
+Q: You are travelling on a dual carriageway and see a vehicle travelling the wrong way towards you in your lane. What should you do?
+  A. Flash your lights and sound horn, then pull onto the verge if necessary
+  B. Stop in your lane and wait for them to swerve
+  C. Continue at speed — they will move
+  D. Accelerate and overtake them on the left
+ANS: A | A wrong-way driver is an extreme emergency. Flash, sound horn to warn them, and if a collision is imminent, steer to the left onto the hard shoulder or verge. Never stop in the carriageway.
+HC: Rule 263
+
+Q174 [rules-of-the-road/roundabouts] (easy)
+Q: At a mini roundabout, which direction do you go around?
+  A. Clockwise
+  B. Anticlockwise
+  C. Either direction if the road is clear
+  D. Straight over the central marking
+ANS: B | At a mini roundabout, as with all UK roundabouts, you travel anticlockwise around the central marking. You must give way to the right as usual.
+HC: Rule 187
+
+Q175 [rules-of-the-road/junctions] (hard)
+Q: You are turning right from a major road into a minor road. What should you do if an oncoming vehicle is also turning right?
+  A. You have priority — proceed first
+  B. Normally pass offside-to-offside (right side to right side) if the road layout allows it
+  C. Stop and wait for the other vehicle to complete its turn
+  D. Both vehicles should proceed simultaneously
+ANS: B | When two vehicles are both turning right, the safest method is offside-to-offside (passing each other driver's side to driver's side). This allows both drivers to see oncoming traffic. Follow road markings where they indicate otherwise.
+HC: Rule 179
+
+Q176 [rules-of-the-road/speed-limits] (easy)
+Q: What is the speed limit for a car on a dual carriageway?
+  A. 60 mph
+  B. 70 mph
+  C. 80 mph
+  D. The same as a single carriageway
+ANS: B | The national speed limit for cars on a dual carriageway is 70 mph. Some stretches may have lower limits shown on signs. Vehicles towing trailers are limited to 60 mph.
+HC: Rule 124
+
+Q177 [rules-of-the-road/lane-discipline] (medium)
+Q: You are on a motorway approaching an exit. When should you move to the left lane to exit?
+  A. At the exit sign
+  B. Start moving left in good time before the exit, but do not cut across lanes suddenly
+  C. Only after passing the countdown markers
+  D. Signal and move over all lanes at once at the 300-yard marker
+ANS: B | Plan ahead and begin moving to the left lane well before your exit. Use the countdown markers (three, two, one bar) to monitor your approach. Do not cut across lanes at the last second.
+HC: Rule 261
+
+Q178 [rules-of-the-road/junctions] (easy)
+Q: When emerging from a side road at a T-junction with a give way line, when can you safely enter the major road?
+  A. When the major road appears clear at a distance
+  B. When there is a gap in traffic that is clearly sufficient to complete your manoeuvre safely
+  C. When a vehicle on the major road slows down
+  D. When another car in the side road toots their horn
+ANS: B | You must be certain there is a safe gap large enough for your complete manoeuvre before emerging. Do not rely on vehicles slowing — they may not. Never emerge on hope.
+HC: Rule 172
+
+Q179 [rules-of-the-road/roundabouts] (medium)
+Q: When going straight ahead at a roundabout, which lane should you normally use?
+  A. Left lane
+  B. Right lane
+  C. Middle lane on wide roundabouts
+  D. Either — there is no rule
+ANS: A | Unless signs or markings indicate otherwise, use the left lane when going straight ahead. Signal left as you pass the exit before yours to indicate you are leaving. Check right mirror before moving left.
+HC: Rule 186
+
+Q180 [rules-of-the-road/speed-limits] (easy)
+Q: You are driving on a road where the speed limit is 30 mph and you regularly drive at 35 mph. What risk does this present?
+  A. No risk — 35 mph is close enough
+  B. You risk a fixed penalty notice, penalty points, and increased stopping distance puts pedestrians at greater risk
+  C. Only a risk during school hours
+  D. Risk only if wet roads are present
+ANS: B | Even slightly exceeding the speed limit is illegal and increases stopping distances. In a 30 mph zone, even a few mph extra dramatically reduces reaction time to protect pedestrians.
+HC: Rule 124
+
+Q181 [rules-of-the-road/lane-discipline] (medium)
+Q: What do diagonal white stripes (chevrons) on the road indicate?
+  A. A cycle lane
+  B. A separation area to divide lanes of traffic — you must not enter this area unless instructed by signs
+  C. A bus lane
+  D. A pedestrian crossing zone
+ANS: B | Diagonal white stripes or chevrons mark separation areas used to protect traffic turning right or to separate opposing traffic. You must not enter a hatched area bounded by a solid white line.
+HC: Rule 130
+
+Q182 [rules-of-the-road/junctions] (medium)
+Q: What does a flashing amber traffic light at a junction mean?
+  A. Stop — red is about to show
+  B. Give way to pedestrians on the crossing — you may proceed with caution if the crossing is clear
+  C. All vehicles have right of way
+  D. The traffic light system has failed — treat as a give way
+ANS: B | A flashing amber light at a pelican crossing means you may proceed only if the crossing is clear. Give way to any pedestrians still on the crossing.
+HC: Rule 196
+
+Q183 [road-signs/warning-signs] (easy)
+Q: What shape are UK warning signs?
+  A. Circular with red border
+  B. Rectangular
+  C. Triangular with red border
+  D. Diamond-shaped
+ANS: C | Warning signs are triangular with a red border on a white background. They warn of hazards ahead such as bends, junctions, schools, and level crossings.
+HC: Rule 74
+
+Q184 [road-signs/mandatory-signs] (easy)
+Q: What do circular signs with a red border indicate?
+  A. Information
+  B. Prohibition or restriction — you must not do the thing shown
+  C. Direction
+  D. Warning
+ANS: B | Circular signs with a red border are prohibitory signs — they tell you what you MUST NOT do (e.g., no entry, speed limit, no overtaking). They are mandatory.
+HC: Rule 74
+
+Q185 [road-signs/mandatory-signs] (easy)
+Q: What does a circular blue sign with a white arrow pointing upwards mean?
+  A. Right of way for oncoming traffic
+  B. One-way street — proceed ahead only
+  C. Road narrows — keep left
+  D. Motorway ahead
+ANS: B | Circular blue signs with white symbols give positive instructions — you MUST follow them. A white upward arrow means you must proceed in that direction (one-way ahead).
+HC: Rule 74
+
+Q186 [road-signs/information-signs] (easy)
+Q: What colour are motorway information signs?
+  A. Green
+  B. White
+  C. Blue
+  D. Yellow
+ANS: C | Motorway signs have blue backgrounds. Green signs are used on primary routes (A roads). White signs are used on local roads. Brown signs indicate tourist attractions.
+HC: Rule 74
+
+Q187 [road-signs/road-markings] (easy)
+Q: What does a yellow cross painted on a junction box in the road mean?
+  A. Cyclists have priority here
+  B. You must not enter the box unless your exit is clear
+  C. Stop and give way
+  D. No vehicles over 3.5 tonnes
+ANS: B | A yellow box junction prevents vehicles blocking the junction. You must not enter until your exit is clear. Exception: you may enter to turn right if only oncoming traffic or vehicles turning right block you.
+HC: Rule 174
+
+Q188 [road-signs/warning-signs] (easy)
+Q: A triangular sign showing a silhouette of a child with a flag. What does this mean?
+  A. Children's hospital ahead
+  B. School crossing patrol ahead — be prepared to stop
+  C. Playground on the right
+  D. School zone speed camera
+ANS: B | This sign warns of a school crossing patrol (lollipop person) ahead. You must stop when the crossing patrol shows their stop sign — this is a legal requirement.
+HC: Rule 195
+
+Q189 [road-signs/mandatory-signs] (medium)
+Q: A circular sign with a red border, blue background and a white car shows two vehicles side by side. What does it prohibit?
+  A. Parking
+  B. Overtaking
+  C. Waiting
+  D. Two-way traffic
+ANS: B | The 'no overtaking' sign shows two cars side by side (car and motorcycle symbol) on a circular white/red-bordered sign. You must not overtake in this area.
+HC: Rule 74
+
+Q190 [road-signs/road-markings] (medium)
+Q: What do zigzag white lines on either side of a zebra crossing mean?
+  A. No parking at any time on the zigzag area
+  B. Emergency stopping only
+  C. Loading bay restrictions
+  D. Bus only zone
+ANS: A | The zigzag markings on approaches to zebra crossings prohibit parking or overtaking. They ensure pedestrians and drivers have clear sightlines at the crossing.
+HC: Rule 191
+
+Q191 [road-signs/information-signs] (medium)
+Q: What does a brown sign with a camera symbol indicate?
+  A. CCTV surveillance area
+  B. Scenic viewpoint — photography recommended
+  C. Speed camera ahead
+  D. A tourist attraction or place of historic interest
+ANS: D | Brown signs with white symbols indicate tourist attractions and places of interest — historic houses, museums, theme parks, country parks, etc.
+HC: Rule 74
+
+Q192 [road-signs/warning-signs] (medium)
+Q: A triangular sign with a red border shows a train on a level crossing. What warning does it give?
+  A. Speed camera ahead
+  B. Level crossing with automatic half-barriers ahead
+  C. Railway station ahead
+  D. Train yard — no entry
+ANS: B | A level crossing warning sign alerts you to an automatic half-barrier crossing ahead where trains may be passing. The variant showing a train without barriers indicates an unguarded crossing.
+HC: Rule 291
+
+Q193 [road-signs/mandatory-signs] (easy)
+Q: What does a circular sign with a red border and the number '30' inside mean?
+  A. Minimum speed 30 mph
+  B. Maximum speed limit of 30 mph
+  C. Speed camera at 30 mph
+  D. Recommended speed of 30 mph
+ANS: B | A circular sign with a red border and a number is a mandatory maximum speed limit. You must not exceed this speed. A circular blue sign with a number is a minimum speed limit.
+HC: Rule 124
+
+Q194 [road-signs/road-markings] (medium)
+Q: What do single yellow lines along the kerb mean?
+  A. No parking at any time
+  B. Restricted parking — times shown on nearby sign or plate
+  C. Loading only at all times
+  D. No stopping
+ANS: B | A single yellow line means parking is restricted. The times of restriction are shown on a nearby sign or plate. Outside the restricted hours, parking may be permitted.
+HC: Rule 247
+
+Q195 [road-signs/information-signs] (medium)
+Q: A rectangular white sign with a black border and the text 'STOP 100 yds'. What does this mean?
+  A. You may stop here for 100 yards
+  B. There is a STOP sign or junction 100 yards ahead
+  C. Speed bump 100 yards ahead
+  D. Speed camera 100 yards ahead
+ANS: B | Distance warning signs — rectangular with black borders — tell you how far ahead a hazard or feature is. This sign warns of a STOP junction ahead, giving you time to prepare.
+HC: Rule 74
+
+Q196 [road-signs/warning-signs] (medium)
+Q: A triangular sign with two arrows pointing opposite ways (left and right). What does this warn of?
+  A. Crossroads ahead
+  B. Two-way traffic ahead
+  C. One-way system ends
+  D. Road narrows
+ANS: B | This sign warns you are about to encounter two-way traffic, often after a one-way section or on a bridge. Be prepared for oncoming vehicles.
+HC: Rule 74
+
+Q197 [road-signs/road-markings] (easy)
+Q: What do double yellow lines mean?
+  A. No parking between 8am and 6pm
+  B. No waiting at any time
+  C. No loading at any time
+  D. Residents parking only
+ANS: B | Double yellow lines mean no waiting (parking) at any time of day on any day, including Sundays and bank holidays. Breaking this restriction risks a penalty charge notice (PCN).
+HC: Rule 247
+
+Q198 [road-signs/mandatory-signs] (easy)
+Q: What does a red circle with a white horizontal bar across it mean?
+  A. No vehicles over 7.5 tonnes
+  B. No entry for vehicular traffic
+  C. No overtaking
+  D. No waiting
+ANS: B | The 'no entry' sign — a red circle with a white horizontal bar — prohibits all vehicular traffic from entering that road. It is a one-way road entry from the wrong direction.
+HC: Rule 74
+
+Q199 [road-signs/information-signs] (easy)
+Q: What does a green rectangular sign on a primary route indicate?
+  A. Motorway direction
+  B. Tourist attraction
+  C. Direction of travel on primary A-roads
+  D. Cycle route
+ANS: C | Green rectangular signs indicate primary route directions on major A-roads. Blue is for motorways, white for local roads, brown for tourist attractions, and yellow for temporary diversions.
+HC: Rule 74
+
+Q200 [road-signs/warning-signs] (easy)
+Q: A triangular sign shows a car skidding to the right with wavy lines beneath it. What does it warn of?
+  A. Slippery road surface ahead
+  B. Speed humps ahead
+  C. Gravel road ahead
+  D. Flooding ahead
+ANS: A | This warning sign indicates a risk of skidding — the road surface may be slippery due to ice, mud, water, or loose material. Reduce speed and drive smoothly.
+HC: Rule 74
+
+Q201 [road-signs/road-markings] (hard)
+Q: What does a 'box junction' (yellow hatched box) allow you to do that you might think is prohibited?
+  A. Nothing — you must never enter it
+  B. You may enter to turn right if you are only prevented from completing the turn by oncoming traffic or vehicles turning right
+  C. You may enter if the left lane of your exit is clear
+  D. You may wait for up to 30 seconds inside it
+ANS: B | You must not enter a yellow box junction unless your exit is clear. The exception is turning right — you may wait in the box for a gap in oncoming traffic, provided your exit is clear.
+HC: Rule 174
+
+Q202 [road-signs/mandatory-signs] (medium)
+Q: A blue circle with a white cycle symbol. What does it mean?
+  A. No cycling allowed
+  B. Cycle route — cyclists only
+  C. Shared pedestrian and cycle route
+  D. Cycle parking area
+ANS: B | A blue circular sign with a white cycle symbol indicates a route for cyclists only — vehicles are not permitted. A shared route sign (blue rectangle) shows both a walking and cycling symbol.
+HC: Rule 140
+
+Q203 [road-signs/information-signs] (hard)
+Q: What does a white rectangular sign with 'URBAN CLEARWAY' and times written on it mean?
+  A. Parking is free during the stated times
+  B. You must not stop to pick up or set down passengers during the stated times, except in a marked bay
+  C. No vehicles during the stated times
+  D. No loading or unloading during the stated times
+ANS: B | An urban clearway prohibits stopping (including to pick up or drop off passengers) during the hours shown. The exception is stopping in a specifically marked bay.
+HC: Rule 247
+
+Q204 [road-signs/warning-signs] (hard)
+Q: What does a triangular sign with a red border showing a car and motorbike side by side inside mean?
+  A. Motorbike parking ahead
+  B. End of no-overtaking zone
+  C. Shared road for cars and motorcycles only
+  D. Warning — risk of side winds
+ANS: B | A triangular (warning) sign showing two vehicles side by side indicates the END of the no-overtaking restriction. Note: this is different from the circular no-overtaking prohibition sign.
+HC: Rule 74
+
+Q205 [documents/licence] (medium)
+Q: How long is a standard UK driving licence photo card valid before the photo must be renewed?
+  A. 5 years
+  B. 10 years
+  C. 15 years
+  D. Until age 70 then every 3 years
+ANS: B | The photo on a UK driving licence must be renewed every 10 years, even though the driving entitlement may last longer. The licence itself typically lasts until age 70 then requires renewal every 3 years.
+HC: Rule 1
+
+Q206 [documents/insurance] (easy)
+Q: What is the minimum level of insurance required by law to drive on UK roads?
+  A. Fully comprehensive
+  B. Third party, fire and theft
+  C. Third party only
+  D. Any level if you are under 25
+ANS: C | The legal minimum is third party insurance, which covers damage or injury to third parties (other people and their property). It does not cover your own vehicle, fire, or theft.
+HC: Rule 143
+
+Q207 [documents/mot] (easy)
+Q: When does a new car require its first MOT test?
+  A. After 1 year
+  B. After 2 years
+  C. After 3 years
+  D. After 4 years
+ANS: C | A new vehicle's first MOT is required when it is 3 years old. After that, an annual MOT is required. Driving without a valid MOT is illegal (except when driving to a pre-booked MOT).
+HC: Rule 89
+
+Q208 [documents/vehicle-registration] (easy)
+Q: What must you do when you buy a new vehicle?
+  A. Notify your local council
+  B. Notify the DVLA that you are now the registered keeper
+  C. Apply for a new number plate
+  D. Produce your old registration document at a Post Office
+ANS: B | When you buy a vehicle, you must notify the DVLA that you are the new registered keeper (V5C logbook). The previous keeper tears off Section 2 and sends it to DVLA, and you keep the main V5C.
+HC: Rule 144
+
+Q209 [documents/insurance] (hard)
+Q: You lend your car to a friend. Whose insurance covers them driving it?
+  A. Your insurance automatically
+  B. It depends — only if your policy includes 'driving other cars' extension or the friend has their own policy that covers them driving other cars
+  C. The friend's licence covers them in any car
+  D. No insurance is needed for occasional loans
+ANS: B | Just because you own the car does not mean your friend is covered. Check your policy. The friend needs to be a named driver on your policy, or they need a 'driving other cars' extension on their own policy.
+HC: Rule 143
+
+Q210 [documents/mot] (medium)
+Q: Can you legally drive a vehicle with an expired MOT?
+  A. Yes, for up to 30 days after expiry
+  B. Only to a pre-booked MOT test centre
+  C. Yes — MOT is only checked when you get a new insurance policy
+  D. Yes, if the vehicle is under 5 years old
+ANS: B | It is illegal to drive a vehicle with an expired MOT except when driving it to a pre-booked MOT appointment. You are also not covered by road tax without a valid MOT.
+HC: Rule 89
+
+Q211 [documents/licence] (medium)
+Q: You receive 6 penalty points within 2 years of passing your test. What happens?
+  A. Nothing — 12 points is the limit for everyone
+  B. Your licence is automatically revoked and you must retake both theory and practical tests
+  C. You receive a warning letter only
+  D. Your licence is suspended for 6 months
+ANS: B | New drivers who accumulate 6 or more penalty points within 2 years of passing their first full test have their licence revoked. They must then reapply for a provisional and pass both tests again.
+HC: Rule 2
+
+Q212 [documents/vehicle-registration] (easy)
+Q: What is the V5C document?
+  A. An MOT certificate
+  B. The vehicle registration certificate (logbook) showing the registered keeper
+  C. Proof of insurance
+  D. A vehicle tax receipt
+ANS: B | The V5C is the vehicle registration certificate (logbook). It records the registered keeper, not necessarily the owner. It must be updated when ownership changes and is needed for selling, taxing, and registration queries.
+HC: Rule 144
+
+Q213 [documents/insurance] (medium)
+Q: What is a 'Certificate of Motor Insurance'?
+  A. Your full policy document
+  B. The document that proves your vehicle is insured — required to tax a vehicle
+  C. Proof of no-claims discount
+  D. The insurance company's registration document
+ANS: B | A Certificate of Motor Insurance (or insurance certificate) is the legal proof that your vehicle is insured. It is required to tax a vehicle and may be requested at the roadside by police.
+HC: Rule 143
+
+Q214 [documents/mot] (easy)
+Q: Which of these items is checked during an MOT test?
+  A. Engine compression
+  B. Seatbelt operation, lights, steering, brakes, tyres, and exhaust emissions
+  C. Service history records
+  D. Satellite navigation systems
+ANS: B | An MOT covers safety items including brakes, tyres, lights, steering, seat belts, windscreen, horn, mirrors, and exhaust emissions. It does not test engine internals or general mechanical condition.
+HC: Rule 89
+
+Q215 [documents/licence] (medium)
+Q: At what age must you notify the DVLA if you develop a medical condition that may affect your driving?
+  A. Only at age 70 or above
+  B. At any age, as soon as the condition is diagnosed or becomes relevant
+  C. Only if you are under 25
+  D. Only if the condition results in hospitalisation
+ANS: B | You must notify the DVLA of any medical condition that may affect your ability to drive safely, at any age. Failure to do so can result in prosecution and invalidation of your insurance.
+HC: Rule 90
+
+Q216 [documents/vehicle-registration] (medium)
+Q: If you change your address, who must you notify?
+  A. Your insurance company only
+  B. DVLA, your insurance company, and any relevant finance company
+  C. Only your insurance company within 7 days
+  D. No one — addresses do not need to be updated on documents
+ANS: B | You must notify the DVLA (to update your licence and V5C), your insurance company (as address affects premium and coverage), and any finance company that holds interest in the vehicle.
+HC: Rule 144
+
+Q217 [documents/insurance] (medium)
+Q: What does 'driving without insurance' carry as a minimum penalty?
+  A. A verbal warning
+  B. A fixed penalty of £300 and 6 penalty points
+  C. A driving ban
+  D. Up to £1000 fine only
+ANS: B | The minimum fixed penalty for driving without insurance is £300 and 6 penalty points. In court, an unlimited fine and disqualification can be imposed. Your vehicle can also be seized and crushed.
+HC: Rule 143
+
+Q218 [documents/licence] (easy)
+Q: What is the eyesight standard required to hold a UK driving licence?
+  A. 20/20 vision uncorrected
+  B. Ability to read a standard number plate at 20 metres (with glasses or contacts if worn)
+  C. Passing an annual eye test
+  D. No standard — eyesight is self-reported
+ANS: B | You must be able to read a standard number plate (new format) at 20 metres. If you cannot do this without correction, you must wear glasses or contact lenses whenever driving.
+HC: Rule 92
+
+Q219 [documents/mot] (medium)
+Q: Can a vehicle with an MOT 'advisory' item still legally be driven?
+  A. No — all advisory items must be repaired before use
+  B. Yes — advisories are not failures but should be monitored and repaired soon
+  C. Only with a speed restriction sign on the vehicle
+  D. Only if accompanied by a qualified mechanic
+ANS: B | Advisory items recorded during an MOT are not failures — the vehicle has passed. However, advisories indicate items approaching failure that should be monitored and repaired to maintain safety.
+HC: Rule 89
+
+Q220 [documents/licence] (easy)
+Q: How many penalty points can a driver accumulate before losing their licence (for an established driver)?
+  A. 6 points
+  B. 9 points
+  C. 12 points
+  D. 15 points
+ANS: C | An established driver (more than 2 years after passing) reaches the totting-up threshold at 12 penalty points within 3 years. A court can then impose a disqualification.
+HC: Rule 2
+
+Q221 [documents/vehicle-registration] (medium)
+Q: What does SORN mean?
+  A. Standard Off Road Notification
+  B. Statutory Off Road Notification — declared when you take a vehicle off the road and stop taxing it
+  C. Safe Operations Road Notice
+  D. Special Operator Road Network
+ANS: B | A SORN (Statutory Off Road Notification) must be made if you are not taxing your vehicle and it is kept off the road. A vehicle with a SORN cannot legally be on a public road.
+HC: Rule 144
+
+Q222 [documents/insurance] (hard)
+Q: What is 'continuous insurance enforcement' (CIE)?
+  A. A legal requirement that all vehicles kept on public roads must be insured, whether driven or not
+  B. Annual MOT enforcement
+  C. A government scheme for young drivers
+  D. Monthly insurance payment enforcement
+ANS: A | Under CIE, a vehicle must be insured at all times if it is taxed and registered (not SORNed). The DVLA compares its registry with insurance records and can issue fixed penalties to uninsured keepers.
+HC: Rule 143
+
+Q223 [documents/licence] (medium)
+Q: What must you do if your driving licence is lost or stolen?
+  A. Nothing — you can continue driving without it
+  B. Apply for a replacement from DVLA (online or by post) — driving is still legal if you are otherwise licensed
+  C. Stop driving immediately until a new licence arrives
+  D. Attend a police station to report it within 24 hours
+ANS: B | If your licence is lost or stolen, apply for a replacement from the DVLA. You can continue to drive legally as the entitlement exists — you just need to carry a replacement once received.
+HC: Rule 1
+
+Q224 [documents/vehicle-registration] (hard)
+Q: What colour is a DVLA 'retention' document for a personalised number plate?
+  A. Red
+  B. Green
+  C. Blue
+  D. Yellow
+ANS: C | DVLA retention certificates for personalised registrations (V778) are blue. They confirm your right to retain and later assign the number to a vehicle. They are valid for 12 months and renewable.
+HC: Rule 144
+
+Q225 [accidents/first-aid] (easy)
+Q: You arrive at the scene of an accident. Someone is unconscious but breathing. What position should they be placed in?
+  A. Flat on their back
+  B. Sitting up
+  C. The recovery position
+  D. Face down
+ANS: C | An unconscious person who is breathing should be placed in the recovery position (on their side, lower arm out, top knee bent) to keep the airway clear and prevent choking.
+HC: Rule 283
+
+Q226 [accidents/reporting] (medium)
+Q: You are involved in an accident that injures another person. What must you do?
+  A. Leave a note and continue your journey
+  B. Stop, give your details to anyone with reasonable grounds to require them, and if no police present, report to a police station within 24 hours
+  C. Phone your insurance company within 7 days
+  D. Attend your local council office within 48 hours
+ANS: B | If injury occurs, you must stop, exchange details, and if a police officer is not present, report the accident at a police station as soon as practicable and within 24 hours.
+HC: Rule 286
+
+Q227 [accidents/breakdowns] (medium)
+Q: Your vehicle breaks down on a motorway. Where should you stop and what should you do?
+  A. In the left lane with hazard lights on
+  B. On the hard shoulder as far left as possible, get out via the left-side doors and stand behind a barrier
+  C. Stop at the next junction and call breakdown services from there
+  D. Park in a motorway service area
+ANS: B | On a motorway, pull onto the hard shoulder and stop as far left as possible. Exit via the left doors, go to the embankment behind the barrier (not alongside the vehicle), and call for help using a motorway SOS phone.
+HC: Rule 277
+
+Q228 [accidents/first-aid] (hard)
+Q: How many chest compressions should you give per minute during CPR on an adult?
+  A. 30 compressions per minute
+  B. 60 compressions per minute
+  C. 100 compressions per minute
+  D. 120 compressions per minute
+ANS: C | Current UK Resuscitation Council guidance recommends 100-120 compressions per minute for adult CPR, with compressions 5-6 cm deep. Alternate 30 compressions with 2 rescue breaths if trained.
+HC: Rule 283
+
+Q229 [accidents/fire] (easy)
+Q: Your vehicle catches fire. What should you do first?
+  A. Try to extinguish the fire yourself before leaving
+  B. Stop the engine, get everyone out of the vehicle, move away, and call 999
+  C. Open the bonnet to ventilate the fire
+  D. Drive to the nearest garage
+ANS: B | Vehicle fires can escalate within seconds. Stop the engine, evacuate all occupants, move well away from the vehicle, and call 999. Only use a fire extinguisher if it is very small and not spreading.
+HC: Rule 283
+
+Q230 [accidents/first-aid] (easy)
+Q: Someone at an accident has a bleeding wound. What is the most effective first aid you can give?
+  A. Apply a tourniquet immediately
+  B. Apply firm direct pressure to the wound with a clean cloth
+  C. Pour water over the wound to clean it
+  D. Elevate the person's legs
+ANS: B | Direct pressure stops bleeding by allowing the blood to clot. Use a clean cloth or bandage. Keep pressing firmly. Only use a tourniquet for life-threatening limb bleeding as a last resort.
+HC: Rule 283
+
+Q231 [accidents/reporting] (easy)
+Q: You hit a parked car and the owner is nowhere to be found. What should you do?
+  A. Drive away — it was an accident
+  B. Leave a note with your name and contact details, and report to police
+  C. Take a photo and leave without leaving details
+  D. Wait for at least one hour then drive away
+ANS: B | If you cannot find the other owner, leave a note with your name and contact details. You should also report the incident to a police station within 24 hours to cover your legal obligations.
+HC: Rule 286
+
+Q232 [accidents/breakdowns] (medium)
+Q: You break down on a smart motorway without a hard shoulder. What should you do?
+  A. Stop in any lane and put on hazard lights
+  B. Try to reach an Emergency Refuge Area (ERA) — marked with blue signs with an orange SOS phone symbol
+  C. Walk to the nearest junction
+  D. Open your bonnet and wait
+ANS: B | On smart motorways without hard shoulders, Emergency Refuge Areas (ERAs) are provided at regular intervals. Get to one as quickly as possible. If you cannot move, put on hazard lights and call 999.
+HC: Rule 277
+
+Q233 [accidents/first-aid] (medium)
+Q: Someone's arm is trapped in a vehicle after an accident. Should you try to pull them free?
+  A. Yes — get them out as quickly as possible
+  B. Only if there is a fire risk
+  C. No — unless there is immediate danger, wait for emergency services who have the right equipment
+  D. Yes — with another person helping
+ANS: C | Moving someone with possible spinal injuries can cause permanent damage or death. Unless there is immediate danger (fire, etc.), keep them still and calm until emergency services arrive.
+HC: Rule 283
+
+Q234 [accidents/fire] (medium)
+Q: What type of fire extinguisher is suitable for an electrical fire in a vehicle?
+  A. Water extinguisher
+  B. CO2 (carbon dioxide) or dry powder extinguisher
+  C. Foam extinguisher
+  D. Wet chemical extinguisher
+ANS: B | Water and foam must not be used on electrical fires. CO2 or dry powder extinguishers are safe for electrical fires. A CO2 extinguisher is also less damaging to the vehicle interior.
+HC: Rule 283
+
+Q235 [accidents/reporting] (medium)
+Q: After a collision involving only property damage (no injury), what documents must you produce to the other party?
+  A. Your driving licence and insurance certificate
+  B. Your name, address, and vehicle registration number
+  C. Your full insurance policy
+  D. Your MOT certificate
+ANS: B | Following a damage-only collision, you must provide your name, address, and the vehicle's registration number to anyone who has reasonable grounds to require them. Insurance details are also commonly exchanged.
+HC: Rule 286
+
+Q236 [accidents/breakdowns] (medium)
+Q: At what distance behind your broken-down vehicle should you place a warning triangle on a single carriageway?
+  A. 10 metres
+  B. 25 metres
+  C. 45 metres
+  D. 100 metres
+ANS: C | A warning triangle should be placed at least 45 metres (approximately 150 feet) behind a broken-down vehicle on a single carriageway to give following drivers adequate warning. Do NOT use them on motorways.
+HC: Rule 274
+
+Q237 [accidents/first-aid] (hard)
+Q: A motorcyclist is injured and their helmet is on. Should you remove it?
+  A. Always remove it to check for head injuries
+  B. Only remove it if they are not breathing — otherwise leave it
+  C. Always remove it if they are conscious
+  D. Only remove it if the visor is cracked
+ANS: B | Remove a motorcyclist's helmet only if they are not breathing and you need to perform CPR. The neck must be kept stable during removal. Otherwise, leave it on to avoid aggravating potential spinal injuries.
+HC: Rule 283
+
+Q238 [accidents/reporting] (medium)
+Q: How many days after an accident resulting in injury must you report to police if you did not do so at the scene?
+  A. 24 hours
+  B. 48 hours
+  C. 5 days
+  D. 7 days
+ANS: A | You must report an accident involving injury to a police station as soon as reasonably practicable and within 24 hours. You must also produce insurance details at the station within 7 days.
+HC: Rule 286
+
+Q239 [accidents/fire] (easy)
+Q: Your vehicle is on fire near a petrol station. What should you do?
+  A. Try to push the vehicle away from the pumps
+  B. Move away from the vehicle and the petrol station immediately and call 999
+  C. Pour sand over the fire from the petrol station sand bucket
+  D. Use the petrol station's hose to extinguish the fire with water
+ANS: B | Near a petrol station, the risk of explosion is extreme. Get everyone away from both the vehicle AND the station as fast as possible. Call 999 immediately.
+HC: Rule 283
+
+Q240 [accidents/breakdowns] (hard)
+Q: You have a blowout on a motorway and cannot reach the hard shoulder. What should you do?
+  A. Stop in your lane, put hazard lights on, and attempt to change the tyre
+  B. Put hazard lights on, call 999, stay in your car with seatbelt on until help arrives
+  C. Get out and flag down other vehicles
+  D. Continue driving slowly to the next junction
+ANS: B | If you cannot reach the hard shoulder after a blowout, stay in your vehicle with the seatbelt on. Put hazard lights on, call 999, and wait. Exiting onto a live motorway lane is extremely dangerous.
+HC: Rule 277
+
+Q241 [accidents/first-aid] (medium)
+Q: How do you check if an unconscious person is breathing?
+  A. Check their pulse at the wrist
+  B. Look for chest rise, listen for breath sounds, and feel for air on your cheek for up to 10 seconds
+  C. Shake them gently
+  D. Pinch their nose and look for reaction
+ANS: B | The 'look, listen, feel' technique: look for chest movement, listen for sounds of breathing, and feel for air on your cheek. Do this for no more than 10 seconds before deciding if CPR is needed.
+HC: Rule 283
+
+Q242 [accidents/reporting] (hard)
+Q: Which animals must by law be reported to the police if you hit them on the road?
+  A. All animals including cats
+  B. Dogs, horses, cattle, pigs, goats, sheep, donkeys, and mules
+  C. Only dogs and horses
+  D. Only farm animals on agricultural land
+ANS: B | Under the Road Traffic Act, you must stop and report to police if you hit a dog, horse, cattle, pigs, goats, sheep, donkeys, or mules. Cats are not legally included, though it is good practice to report them.
+HC: Rule 286
+
+Q243 [accidents/breakdowns] (medium)
+Q: What colour and markings do Emergency Refuge Areas (ERAs) on smart motorways have?
+  A. Red background with white SOS phone symbol
+  B. Blue background with orange SOS telephone symbol
+  C. Yellow background with breakdown vehicle symbol
+  D. Green background with white arrow
+ANS: B | ERAs are marked with a blue sign featuring an orange SOS telephone symbol. They are typically 500-800 metres apart on smart motorways and provide a safe place to stop and call for help.
+HC: Rule 277
+
+Q244 [accidents/fire] (medium)
+Q: If you see a petrol fire, which type of extinguisher should you NOT use?
+  A. Dry powder
+  B. Foam
+  C. Water
+  D. CO2
+ANS: C | Water must never be used on a petrol fire — it can spread the burning fuel and make the fire worse. Use foam, dry powder, or CO2 on fuel-based fires.
+HC: Rule 283
+
+Q245 [vehicle-loading/carrying-loads] (medium)
+Q: When carrying a load in your car boot, where should the heaviest items be placed?
+  A. On top, so they are easiest to access
+  B. As low as possible and towards the front of the boot
+  C. Spread evenly across the rear seat and boot
+  D. Behind the rear axle for better balance
+ANS: B | Heavy items should be positioned low and as close to the rear seats as possible to keep the vehicle's centre of gravity low and reduce the effect on handling.
+HC: Rule 98
+
+Q246 [vehicle-loading/towing] (medium)
+Q: What does a vehicle's 'gross vehicle weight' (GVW) mean?
+  A. The weight of the vehicle alone
+  B. The maximum permitted total weight including vehicle, passengers, fuel, and load
+  C. The weight of the vehicle when fully fuelled
+  D. The engine weight only
+ANS: B | GVW (or Gross Vehicle Weight Rating, GVWR) is the maximum total weight the vehicle is designed to carry — including itself, fuel, passengers, and any load. Exceeding it is illegal and dangerous.
+HC: Rule 98
+
+Q247 [vehicle-loading/carrying-loads] (medium)
+Q: You are carrying passengers in the rear of your estate car. What must you ensure?
+  A. The boot is separate from the passenger area by a screen or barrier
+  B. The boot is empty if passengers are in the rear
+  C. Items in the boot are secured so they cannot slide forward in a collision
+  D. Rear passengers must use the middle seat only
+ANS: C | Unsecured loads in the boot can become dangerous projectiles in a sudden stop or collision. Always secure heavy or loose items to protect passengers.
+HC: Rule 98
+
+Q248 [vehicle-loading/towing] (hard)
+Q: What is the maximum noseweight a typical car towbar will support?
+  A. 25 kg
+  B. 50 kg
+  C. 75 kg
+  D. 100 kg
+ANS: C | Most car towbars are rated to a maximum noseweight of 75 kg. Exceeding this places excessive load on the rear axle, affecting steering and braking. Check your vehicle handbook for the specific limit.
+HC: Rule 98
+
+Q249 [vehicle-loading/carrying-loads] (hard)
+Q: You are carrying a load that overhangs the back of your vehicle by more than 1 metre. What must you do?
+  A. Nothing if the load is visible
+  B. Mark the end of the load with a red flag or reflective marker and inform the police if over 3.05 m
+  C. Drive only on motorways where there is more space
+  D. You cannot legally carry such a load
+ANS: B | An overhang of 1 metre or more must be marked with a flag during the day or a red reflector/light at night. Loads over 3.05 m may require police notification or a special order.
+HC: Rule 98
+
+Q250 [vehicle-loading/towing] (medium)
+Q: When towing a trailer, are you permitted to use the right-hand lane on a three-lane motorway?
+  A. Yes, if you are overtaking
+  B. Yes, at any time
+  C. No — vehicles towing trailers are prohibited from the right-hand lane of a motorway with 3 or more lanes
+  D. Only if the trailer is under 750 kg
+ANS: C | Vehicles towing trailers may only use the left and middle lanes of a three-or-more-lane motorway. They are prohibited from the right-hand lane except in roadworks or where signed otherwise.
+HC: Rule 265
+
+Q251 [vehicle-loading/carrying-loads] (easy)
+Q: How does an overloaded vehicle affect braking?
+  A. No effect — brakes are designed for any load
+  B. Braking distance increases as extra weight creates more momentum to be absorbed
+  C. Braking improves as more weight keeps tyres on the road
+  D. Only affects braking on wet roads
+ANS: B | Excess weight increases kinetic energy, meaning brakes must work harder to stop the vehicle. Stopping distances increase significantly with an overloaded vehicle.
+HC: Rule 98
+
+Q252 [vehicle-loading/towing] (easy)
+Q: When setting off with a loaded trailer, what should you check first?
+  A. That the trailer is the right colour
+  B. That the trailer lights, coupling, safety chain, and load are all secure and functioning
+  C. That the engine oil level is correct
+  D. That all passengers have their windows closed
+ANS: B | Before towing, check: the coupling is locked, safety chain is attached, electrical connection works (lights, indicators, brakes), load is secure, and trailer tyres are correctly inflated.
+HC: Rule 98
+
+Q253 [vehicle-loading/carrying-loads] (medium)
+Q: What effect does a heavy load on a roof rack have?
+  A. Improves aerodynamics and fuel economy
+  B. Raises the centre of gravity, reducing stability, especially when cornering
+  C. Has no effect on handling
+  D. Reduces noise inside the vehicle
+ANS: B | A heavy roof load raises the vehicle's centre of gravity, making it more prone to rolling, especially at corners and in crosswinds. It also increases wind resistance and fuel consumption.
+HC: Rule 98
+
+Q254 [vehicle-loading/towing] (medium)
+Q: What is 'snaking' or 'snaking and swaying' when towing a caravan?
+  A. The caravan weaving rhythmically from side to side in an uncontrollable manner
+  B. A type of advanced towing technique
+  C. The noise made by the towbar at speed
+  D. The caravan brakes activating unexpectedly
+ANS: A | Snaking occurs when a caravan sways from side to side in increasing arcs. To correct it: ease off the accelerator (do NOT brake hard), and hold the steering wheel straight. Reduce speed and load to prevent recurrence.
+HC: Rule 98
+
+Q255 [vehicle-loading/carrying-loads] (hard)
+Q: When carrying a very long piece of timber that extends beyond your vehicle, when must you use a night-marker?
+  A. Never — daytime flags are sufficient at all times
+  B. When driving between sunset and sunrise — the end must carry a red light visible from behind
+  C. Only on motorways
+  D. Only when the load exceeds 3 metres
+ANS: B | At night, any load projecting beyond your vehicle must carry a red light (or reflector) visible from behind. By day, a red/white flag or bright marker must be used on the projection.
+HC: Rule 98
+
+Q256 [vehicle-loading/towing] (medium)
+Q: If a trailer becomes detached while you are driving, what should you do?
+  A. Accelerate away to separate from it faster
+  B. Stop safely and as quickly as possible, put hazard lights on, and retrieve the trailer
+  C. Continue driving — the safety chain will hold it
+  D. Reverse to reconnect the trailer
+ANS: B | Stop safely and quickly. A detached trailer is an extreme road hazard. Put on hazard lights, warn other drivers, and secure the trailer. The safety chain is only a secondary backup, not a towing solution.
+HC: Rule 98
+
+Q257 [vehicle-loading/carrying-loads] (medium)
+Q: How does an improperly secured load affect your legal liability?
+  A. You have no liability once it leaves your vehicle
+  B. You could be prosecuted for an insecure load and held liable for any damage or injury caused
+  C. Liability rests with the loading company only
+  D. Only the vehicle owner is liable, not the driver
+ANS: B | If your load falls from your vehicle and causes an accident, you can be prosecuted for an insecure load and may face civil liability for injury or damage. The driver and owner share responsibility.
+HC: Rule 98
+
+Q258 [vehicle-loading/towing] (hard)
+Q: What is the maximum width of a vehicle and trailer combination permitted on UK roads without a special permit?
+  A. 2.0 metres
+  B. 2.5 metres
+  C. 3.0 metres
+  D. 3.5 metres
+ANS: B | The maximum width for a standard vehicle or trailer on UK roads is 2.55 metres (sometimes stated as 2.5m for general guidance). Wider loads require special authorisation and may need a police escort.
+HC: Rule 98
+
+Q259 [vehicle-loading/carrying-loads] (medium)
+Q: You are moving house and loading a hired van. What precaution should you take before driving?
+  A. Ensure you are comfortable with the extra height and length, secure all items, and check mirrors are correctly set for the van
+  B. No precautions are needed — van hire includes full training
+  C. Only load the van in daylight
+  D. Reduce tyre pressure for heavy loads
+ANS: A | Driving a van for the first time requires adjustment: understand its height (risk of low bridges), length (turning and parking), and ensure all mirrors are correctly positioned. Secure all items to prevent movement.
+HC: Rule 98
+
+Q260 [vehicle-loading/towing] (hard)
+Q: What category of licence do you need to tow a trailer with a Maximum Authorised Mass (MAM) exceeding 3,500 kg?
+  A. A standard category B (car) licence
+  B. Category BE
+  C. Category C1E or CE depending on the towing vehicle
+  D. No special category — any licence permits trailer towing
+ANS: C | Category B (car) licence with the appropriate allowance permits towing up to certain limits. Heavy trailers require C1E (medium lorry and trailer) or CE (large lorry and trailer) entitlements.
+HC: Rule 38
+
+Q261 [vehicle-loading/carrying-loads] (medium)
+Q: Why should you not drive with items hanging from your rear-view mirror?
+  A. It is only illegal on motorways
+  B. It can obstruct your forward vision and is an MOT failure point
+  C. It may distract pedestrians
+  D. There is no rule against it
+ANS: B | Items hanging from the rear-view mirror can obstruct forward vision and distract the driver. An obstructed windscreen is an MOT failure and could result in prosecution.
+HC: Rule 97
+
+Q262 [vehicle-loading/towing] (medium)
+Q: When reversing a trailer, which way do you steer to make the trailer go left?
+  A. Steer left
+  B. Steer right
+  C. The same as without a trailer
+  D. Apply the handbrake
+ANS: B | When reversing a trailer, steering is opposite to normal. To make the trailer go left, steer right. To make it go right, steer left. Practice slowly in a large open space first.
+HC: Rule 254
+
+Q263 [vehicle-loading/carrying-loads] (medium)
+Q: When are you required to check your vehicle's load is secure?
+  A. Only before setting off
+  B. Before setting off and after any stop where the load may have shifted
+  C. Only if the load weighs over 1 tonne
+  D. Only if driving on a motorway
+ANS: B | Check your load is secure before setting off and again after any stop (especially on rough roads or after an emergency brake). Loads can shift during transit and become insecure.
+HC: Rule 98
+
+Q264 [vehicle-loading/towing] (hard)
+Q: What is the effect of a heavily rear-biased load in a car (most weight in the boot)?
+  A. Better grip on the rear wheels
+  B. Front wheels may lighten causing reduced steering response
+  C. Fuel economy improves
+  D. Stopping distances decrease
+ANS: B | A heavy rear bias lifts the front axle weight, reducing front tyre grip and making steering lighter and less responsive. This is particularly dangerous at speed. Distribute load as evenly as possible.
+HC: Rule 98
+
+Q265 [motorway-rules/joining] (easy)
+Q: When joining a motorway from a slip road, who has priority?
+  A. Vehicles on the slip road always have priority
+  B. Traffic already on the motorway has priority
+  C. The largest vehicle has priority
+  D. Priority alternates at set intervals
+ANS: B | Traffic on the motorway has priority. You must adjust your speed on the slip road to join safely in a gap in the traffic. Do not stop at the end of the slip road unless absolutely necessary.
+HC: Rule 259
+
+Q266 [motorway-rules/lanes] (medium)
+Q: What is the minimum motorway speed you should normally maintain to avoid being a hazard?
+  A. 30 mph
+  B. 40 mph
+  C. 50 mph
+  D. There is no minimum speed limit on motorways
+ANS: D | There is no statutory minimum speed limit on motorways, but you must not drive so slowly that you create a hazard for other traffic. Driving extremely slowly on a motorway can be as dangerous as speeding.
+HC: Rule 253
+
+Q267 [motorway-rules/lanes] (easy)
+Q: You are on a two-lane motorway and wish to overtake a slow vehicle. Which lane should you use?
+  A. The right-hand (lane 2) lane only
+  B. Either lane
+  C. Undertake on the left if the right is also slow
+  D. Move to the hard shoulder to pass
+ANS: A | Overtaking on a motorway must be done in a lane to the right of the vehicle being overtaken. On a two-lane motorway, use lane 2 to overtake. Return to lane 1 when safe.
+HC: Rule 264
+
+Q268 [motorway-rules/contraflow] (medium)
+Q: What does a contraflow mean on a motorway?
+  A. Traffic is routed the wrong way down a motorway
+  B. Traffic is directed into lanes on the opposite side of the central barrier using temporary cones
+  C. The motorway is operating in one direction only
+  D. A special lane for emergency vehicles
+ANS: B | In a contraflow, roadworks cones divert traffic onto the opposite carriageway, creating a two-way flow separated by cones. Lanes are usually narrower and speed limits are lower.
+HC: Rule 288
+
+Q269 [motorway-rules/smart-motorways] (easy)
+Q: What does a red X on a smart motorway gantry mean?
+  A. Road works 500 metres ahead
+  B. That lane is closed — do not proceed in that lane
+  C. A speed camera is operating in that lane
+  D. Heavy traffic in that lane
+ANS: B | A red X on a smart motorway overhead gantry means the lane is closed. You must not proceed beyond the red X in that lane. Enforcement cameras may issue fines for ignoring a red X.
+HC: Rule 262
+
+Q270 [motorway-rules/joining] (easy)
+Q: You miss your motorway exit. What should you do?
+  A. Stop on the hard shoulder and reverse to the exit
+  B. Make a U-turn across the central reservation
+  C. Continue to the next junction and use a different route
+  D. Cross the chevron markings to reach the exit
+ANS: C | If you miss a motorway exit, continue to the next junction and exit there. Stopping on the hard shoulder or reversing on a motorway is extremely dangerous and illegal.
+HC: Rule 261
+
+Q271 [motorway-rules/lanes] (easy)
+Q: Can you use the hard shoulder on a traditional motorway to overtake?
+  A. Yes, if traffic is very heavy
+  B. Yes, at off-peak times
+  C. No — the hard shoulder is for emergencies only and must not be used for driving
+  D. Yes, if indicated by overhead signs
+ANS: C | The hard shoulder of a traditional motorway is reserved for genuine emergencies and breakdowns. It must never be used for normal driving, overtaking, or as a shortcut to exits.
+HC: Rule 264
+
+Q272 [motorway-rules/smart-motorways] (medium)
+Q: On an 'All Lane Running' (ALR) smart motorway, what has the hard shoulder been converted to?
+  A. A cycle lane
+  B. A permanent running lane
+  C. A bus-only lane
+  D. An emergency vehicle lane
+ANS: B | On All Lane Running (ALR) smart motorways, the hard shoulder has been permanently converted to a running lane. Emergency Refuge Areas replace the hard shoulder for breakdowns.
+HC: Rule 262
+
+Q273 [motorway-rules/contraflow] (medium)
+Q: In a motorway contraflow, which lane should you choose?
+  A. The fastest lane available
+  B. Follow overhead signs and choose the lane appropriate for your exit, keeping left unless overtaking
+  C. Always use the rightmost available lane
+  D. Lane choice does not apply in contraflows
+ANS: B | In a contraflow, follow lane markings and overhead signs carefully. Keep left unless overtaking, as in normal motorway driving, and plan your exit well in advance as sight lines may be limited.
+HC: Rule 288
+
+Q274 [motorway-rules/joining] (medium)
+Q: You are on the slip road and the motorway is very busy. The vehicle ahead of you has stopped at the end of the slip road. What should you do?
+  A. Overtake the stopped vehicle and force a gap in the motorway traffic
+  B. Stay behind and wait for a safe gap before moving
+  C. Sound your horn to indicate the vehicle ahead should move
+  D. Use the hard shoulder to join the motorway
+ANS: B | Stopping on a slip road is a last resort. Stay behind the vehicle and wait for a safe gap. Never use the hard shoulder to join the motorway or overtake stopped traffic on the slip road.
+HC: Rule 259
+
+Q275 [motorway-rules/lanes] (medium)
+Q: What should you do if you realise you are about to run out of fuel on a motorway?
+  A. Stop in the left lane with hazard lights on
+  B. Signal and move to the hard shoulder before you run out, then call for assistance
+  C. Accelerate to reach a service station
+  D. Ask a passing motorist for fuel
+ANS: B | Move to the hard shoulder as soon as possible if you think you are running low on fuel and cannot reach a services. Running out of fuel in a live lane is extremely dangerous.
+HC: Rule 277
+
+Q276 [motorway-rules/smart-motorways] (medium)
+Q: What does a variable speed limit of 50 on a smart motorway gantry help manage?
+  A. Traffic flow to reduce stop-start congestion and emissions
+  B. The police speed enforcement activity level
+  C. Fuel pricing at motorway services
+  D. The number of vehicles permitted on a section at once
+ANS: A | Variable speed limits smooth traffic flow by preventing bunching, reducing stop-start driving which wastes fuel and increases accident risk. They can also reduce noise and emissions in sensitive areas.
+HC: Rule 262
+
+Q277 [motorway-rules/lanes] (medium)
+Q: What colour are the reflective studs between motorway lanes?
+  A. Red
+  B. Green
+  C. White
+  D. Amber
+ANS: C | White reflective studs mark the lane dividers between lanes. Red studs mark the left edge (hard shoulder boundary). Amber studs mark the central reservation. Green studs mark slip road entries/exits.
+HC: Rule 132
+
+Q278 [motorway-rules/contraflow] (easy)
+Q: Why are speed limits typically reduced in motorway roadworks (contraflow) zones?
+  A. To allow road workers time to clear the area
+  B. Because lanes are narrower, barriers are closer, and road workers are present — reducing reaction time margins
+  C. To prevent damage to road-laying machinery
+  D. There is no legal requirement for reduced speed in roadworks
+ANS: B | Roadwork zones have reduced speed limits because lanes are narrower, the central barrier is closer, and workers may be nearby. There is less margin for error at higher speeds.
+HC: Rule 288
+
+Q279 [motorway-rules/joining] (medium)
+Q: When is it permissible to reverse on a motorway?
+  A. If you have missed your exit
+  B. If directed to do so by a police officer or Highways England officer
+  C. Never under any circumstances
+  D. When the motorway is closed ahead
+ANS: B | Reversing on a motorway is generally prohibited. The only exception is if you are directed to do so by a uniformed police officer or Highways England traffic officer in an emergency situation.
+HC: Rule 263
+
+Q280 [motorway-rules/smart-motorways] (hard)
+Q: What does a 'Dynamic Hard Shoulder' (DHS) smart motorway use that ALR does not?
+  A. More cameras
+  B. A hard shoulder that can be opened during busy periods to provide an extra running lane
+  C. A dedicated breakdown lane at all times
+  D. Higher speed limits during quiet periods
+ANS: B | On a DHS motorway, the hard shoulder can be opened as an extra lane during peak demand (shown by overhead signs). When not open, it remains an emergency stopping area.
+HC: Rule 262
+
+Q281 [motorway-rules/lanes] (medium)
+Q: Which vehicle may use a motorway's right-hand lane as a normal running lane?
+  A. A car towing a trailer
+  B. A car with no trailer or special restriction
+  C. A large lorry over 7.5 tonnes
+  D. A minibus carrying 9 or more passengers
+ANS: B | Standard cars (Category B) with no towing restriction can use all lanes. Vehicles over 3.5 tonnes, those towing trailers, and certain buses are prohibited from the right-hand lane on 3-lane motorways.
+HC: Rule 264
+
+Q282 [motorway-rules/joining] (easy)
+Q: At what speed should you join a motorway from a slip road?
+  A. 40 mph to be safe
+  B. As close to the speed of motorway traffic as possible to merge smoothly
+  C. 30 mph to give way to motorway traffic
+  D. The speed shown on the slip road limit sign
+ANS: B | Use the slip road to build up your speed to match motorway traffic flow so you can merge smoothly and safely. Joining too slowly forces motorway traffic to brake and increases collision risk.
+HC: Rule 259
+
+Q283 [motorway-rules/smart-motorways] (medium)
+Q: How quickly must you exit a lane where a red X is showing?
+  A. At the next junction
+  B. Within 100 metres
+  C. As soon as it is safe to do so
+  D. You can remain until the lane becomes physically blocked
+ANS: C | When you see a red X, you must move out of that lane as soon as it is safe to do so. Do not drive past a red X in that lane. The lane may be closed due to an accident, debris, or a broken-down vehicle.
+HC: Rule 262
+
+Q284 [motorway-rules/lanes] (easy)
+Q: You have been travelling in the middle lane for some time. Traffic ahead clears and the left lane is empty. What should you do?
+  A. Stay in the middle lane — it is more comfortable
+  B. Move to the left lane as soon as it is safe
+  C. Signal right and move further right
+  D. There is no obligation to move left on motorways
+ANS: B | You must move back to the left lane when it is safe and when there is no traffic to overtake. Staying in the middle lane unnecessarily is lane hogging — an endorsable offence.
+HC: Rule 264
+
+Q285 [environmental-issues/emissions] (easy)
+Q: What is the purpose of a catalytic converter?
+  A. To improve fuel economy
+  B. To reduce harmful exhaust emissions by converting pollutants into less harmful gases
+  C. To increase engine power
+  D. To reduce engine noise
+ANS: B | A catalytic converter chemically converts harmful exhaust gases (carbon monoxide, nitrogen oxides, and hydrocarbons) into less harmful carbon dioxide, nitrogen, and water vapour.
+HC: Rule 123
+
+Q286 [environmental-issues/fuel-efficiency] (easy)
+Q: Which of the following driving techniques MOST reduces fuel consumption?
+  A. Accelerating hard then braking late
+  B. Driving at high revs in a low gear
+  C. Smooth acceleration, maintaining steady speed, and anticipating traffic to reduce unnecessary braking
+  D. Keeping the engine running at all times to maintain temperature
+ANS: C | Smooth, progressive acceleration, maintaining steady speeds, and anticipating traffic to avoid unnecessary braking significantly reduces fuel consumption and emissions.
+HC: Rule 123
+
+Q287 [environmental-issues/emissions] (easy)
+Q: What does 'idling' a vehicle mean and why should you avoid it?
+  A. Driving slowly — unavoidable in traffic
+  B. Running the engine when the vehicle is stationary — wastes fuel and produces unnecessary emissions
+  C. Driving in too high a gear
+  D. Leaving the air conditioning on while driving
+ANS: B | Idling means leaving the engine running while stationary. It produces exhaust emissions for no purpose and wastes fuel. Switch off the engine if stationary for more than a minute or two.
+HC: Rule 123
+
+Q288 [environmental-issues/fuel-efficiency] (medium)
+Q: At what speed does a petrol car typically achieve its best fuel economy on motorways?
+  A. 50 mph
+  B. 60 mph
+  C. 70 mph
+  D. 80 mph
+ANS: B | Most petrol cars are most efficient at around 55-60 mph. Above 60 mph, aerodynamic drag increases exponentially, sharply reducing fuel economy. Driving at 70 mph uses significantly more fuel than 60 mph.
+HC: Rule 123
+
+Q289 [environmental-issues/emissions] (medium)
+Q: What does a DPF (Diesel Particulate Filter) do?
+  A. Reduces engine noise
+  B. Removes soot and particulate matter from diesel exhaust gases
+  C. Improves fuel injection efficiency
+  D. Converts diesel exhaust to natural gas
+ANS: B | A DPF captures soot and particulate matter from diesel exhaust. It requires periodic 'regeneration' — best achieved by driving at sustained motorway speeds to burn off accumulated soot.
+HC: Rule 123
+
+Q290 [environmental-issues/fuel-efficiency] (medium)
+Q: How does tyre pressure affect fuel consumption?
+  A. Higher pressure reduces fuel consumption by reducing rolling resistance
+  B. Under-inflated tyres increase rolling resistance, increasing fuel consumption
+  C. Tyre pressure has no effect on fuel economy
+  D. Lower pressure improves grip and reduces fuel use
+ANS: B | Underinflated tyres flex more, increasing rolling resistance and requiring more fuel to maintain speed. Check tyres monthly and inflate to the manufacturer's recommended pressure.
+HC: Rule 89
+
+Q291 [environmental-issues/emissions] (medium)
+Q: What is a ULEZ (Ultra Low Emission Zone)?
+  A. A motorway zone with enforced minimum speeds
+  B. An urban area where older, more polluting vehicles must pay a daily charge or be banned
+  C. A zone where zero emissions are permitted at all times
+  D. A government programme for electric vehicle charging
+ANS: B | A ULEZ (such as London's) requires vehicles not meeting minimum emission standards (Euro 4 petrol, Euro 6 diesel) to pay a daily charge when driving in the zone. It aims to improve air quality.
+HC: Rule 123
+
+Q292 [environmental-issues/fuel-efficiency] (easy)
+Q: What effect does carrying unnecessary weight in your vehicle have?
+  A. Improves stability and fuel economy
+  B. Increases fuel consumption — remove unnecessary items from the boot
+  C. Has no effect on fuel consumption
+  D. Reduces tyre wear
+ANS: B | Every 50 kg of excess weight increases fuel consumption by about 1-2%. Remove items you do not need for the journey — especially heavy items in the boot.
+HC: Rule 123
+
+Q293 [environmental-issues/emissions] (easy)
+Q: Which gas from vehicle exhausts is the main contributor to the greenhouse effect?
+  A. Carbon monoxide (CO)
+  B. Nitrogen oxide (NOx)
+  C. Carbon dioxide (CO2)
+  D. Sulphur dioxide (SO2)
+ANS: C | Carbon dioxide (CO2) is the primary greenhouse gas produced by vehicle combustion. It is measured in g/km and forms the basis for UK Vehicle Excise Duty (car tax) rates.
+HC: Rule 123
+
+Q294 [environmental-issues/fuel-efficiency] (medium)
+Q: Why does using air conditioning increase fuel consumption?
+  A. It increases engine temperature
+  B. The A/C compressor is driven by the engine, creating additional mechanical load that requires more fuel
+  C. A/C uses electrical power from the battery which the alternator must recharge
+  D. A/C systems reduce aerodynamics
+ANS: B | Air conditioning's compressor is belt-driven by the engine. Running A/C adds mechanical load, which increases fuel consumption by around 10-20%, especially at low speeds.
+HC: Rule 123
+
+Q295 [environmental-issues/emissions] (easy)
+Q: What is 'eco-driving'?
+  A. Driving exclusively on electric vehicles
+  B. A style of driving that minimises fuel consumption and emissions through smooth, anticipatory driving
+  C. Driving only in designated eco zones
+  D. Using biofuels exclusively
+ANS: B | Eco-driving involves smooth acceleration, anticipating traffic to reduce braking, maintaining steady speeds, and switching off the engine when stationary — reducing fuel use and emissions.
+HC: Rule 123
+
+Q296 [environmental-issues/fuel-efficiency] (easy)
+Q: In which gear should you cruise on a motorway at 60 mph for best fuel economy?
+  A. Third gear
+  B. Fourth gear
+  C. Fifth or sixth gear (highest appropriate gear)
+  D. The gear does not matter
+ANS: C | Higher gears at appropriate speeds keep engine revs lower, using less fuel. On a motorway at 60 mph, use the highest gear in which the engine runs smoothly without labouring.
+HC: Rule 123
+
+Q297 [environmental-issues/emissions] (medium)
+Q: What does a green number plate on a UK vehicle indicate?
+  A. Agricultural vehicle
+  B. Fully electric (zero emission) vehicle
+  C. Hybrid vehicle
+  D. Vehicle exempt from road tax
+ANS: B | Green number plates (green flash or fully green plate) were introduced in the UK to identify fully electric, zero-emission vehicles. They can help with access to clean air zones and charging priority.
+HC: Rule 123
+
+Q298 [environmental-issues/fuel-efficiency] (medium)
+Q: How does anticipating traffic lights improve fuel economy?
+  A. It does not — braking patterns do not affect fuel use
+  B. Easing off the accelerator early lets the engine brake, saving fuel compared to hard braking then re-accelerating
+  C. Anticipating lights allows you to use lower gears more often
+  D. It only helps diesel vehicles
+ANS: B | If you ease off the accelerator well before a red light, you use engine braking (coasting) which uses minimal fuel. Hard braking and then re-accelerating from zero wastes significantly more fuel.
+HC: Rule 123
+
+Q299 [environmental-issues/emissions] (easy)
+Q: Why is it particularly important to reduce vehicle emissions in urban areas?
+  A. Urban roads have lower speed limits
+  B. Concentrated emissions in cities contribute to poor air quality, health issues, and NOx pollution
+  C. Urban roads are made of different materials sensitive to pollution
+  D. Urban vehicles use different fuel types
+ANS: B | In urban areas, vehicle exhaust (particularly NOx and particulates from diesels) concentrates at street level, contributing to poor air quality linked to respiratory disease, premature death, and climate change.
+HC: Rule 123
+
+Q300 [environmental-issues/fuel-efficiency] (medium)
+Q: What single action could save you the most fuel on a long motorway journey?
+  A. Switching off the radio
+  B. Reducing your speed from 70 mph to 60 mph
+  C. Inflating tyres by 5 psi above the recommended pressure
+  D. Removing the spare tyre
+ANS: B | Aerodynamic drag increases with the square of speed. Slowing from 70 to 60 mph reduces fuel consumption by approximately 15-25%. It is the single biggest fuel-saving change on motorways.
+HC: Rule 123
+
+Q301 [environmental-issues/emissions] (medium)
+Q: What does it mean when a diesel engine produces black or dark grey smoke from the exhaust?
+  A. The engine is warming up normally
+  B. The engine is using premium diesel
+  C. The engine is burning excess fuel or has a blocked DPF — an environmental and mechanical concern
+  D. The vehicle needs an oil change
+ANS: C | Black or dark smoke from a diesel exhaust indicates incomplete combustion — excess fuel, a faulty injector, a blocked DPF, or a dirty air filter. It is an emission failure and should be investigated immediately.
+HC: Rule 89
+
+Q302 [environmental-issues/fuel-efficiency] (medium)
+Q: Which of the following reduces fuel consumption on a longer journey?
+  A. Fitting wider tyres
+  B. Combining multiple short trips into one longer journey
+  C. Running the engine to warm up before setting off
+  D. Using premium fuel at all times
+ANS: B | Cold engines use significantly more fuel. Combining several short trips into one means the engine runs warm for more of the journey, improving efficiency and reducing total emissions.
+HC: Rule 123
+
+Q303 [environmental-issues/emissions] (medium)
+Q: What does a car's Euro emission standard rating indicate?
+  A. The country in which the car was manufactured
+  B. The level of exhaust pollutants the vehicle produces — higher numbers (Euro 6) indicate cleaner engines
+  C. The vehicle's fuel efficiency in mpg
+  D. The age of the vehicle
+ANS: B | Euro emission standards (Euro 1-6) set limits on exhaust pollutants. Euro 6 is the current standard for new cars, setting strict limits on NOx, carbon monoxide, hydrocarbons, and particulates.
+HC: Rule 123
+
+Q304 [environmental-issues/fuel-efficiency] (easy)
+Q: Why should you remove a roof rack when not in use?
+  A. Roof racks are illegal when not carrying a load
+  B. An empty roof rack significantly increases aerodynamic drag and fuel consumption
+  C. Roof racks cause tyre wear
+  D. They interfere with GPS signals
+ANS: B | An empty roof rack can increase fuel consumption by up to 10% by creating aerodynamic drag. Always remove it when not in use. A roof box with items inside is even worse for drag.
+HC: Rule 123
+

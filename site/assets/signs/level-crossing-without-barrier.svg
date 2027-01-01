@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="Level crossing without barrier sign">
+  <path d="M100 15 L186 164 L14 164 Z" fill="#ffffff" stroke="#C8102E" stroke-width="15" stroke-linejoin="round"/>
+  <rect x="68" y="84" width="50" height="22" rx="3" fill="#000000"/>
+  <rect x="114" y="72" width="20" height="34" rx="3" fill="#000000"/>
+  <rect x="71" y="68" width="16" height="6" fill="#000000"/>
+  <rect x="74" y="72" width="10" height="12" fill="#000000"/>
+  <path d="M98 84 a9 9 0 0 1 0 -14 Z" fill="#000000"/>
+  <circle cx="82" cy="110" r="7" fill="#000000"/>
+  <circle cx="101" cy="110" r="7" fill="#000000"/>
+  <circle cx="120" cy="110" r="7" fill="#000000"/>
+  <rect x="64" y="96" width="7" height="9" fill="#000000"/>
+
+</svg>

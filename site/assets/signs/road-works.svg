@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="Road works sign">
+  <path d="M100 15 L186 164 L14 164 Z" fill="#ffffff" stroke="#C8102E" stroke-width="15" stroke-linejoin="round"/>
+  <path d="M66 112 Q88 92 110 112 Z" fill="#000000"/>
+  <circle cx="118" cy="56" r="7.5" fill="#000000"/>
+  <path d="M118 65 L121 92" stroke="#000000" stroke-width="11" fill="none"/>
+  <path d="M121 92 L112 110" stroke="#000000" stroke-width="7" fill="none"/>
+  <path d="M121 92 L126 108" stroke="#000000" stroke-width="7" fill="none"/>
+  <path d="M119 72 L106 84" stroke="#000000" stroke-width="6" fill="none"/>
+  <path d="M110 76 L98 108" stroke="#000000" stroke-width="5" fill="none"/>
+  <path d="M92 104 L104 104 L100 116 L94 116 Z" fill="#000000"/>
+
+</svg>
