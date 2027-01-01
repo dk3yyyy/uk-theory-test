@@ -1,7 +1,7 @@
 // Clearway UK - Service Worker
 // Cache-first for the app shell, sign images and question data.
 
-const CACHE_NAME = 'clearway-v26';
+const CACHE_NAME = 'clearway-v27';
 const BASE = '/uk-theory-test/';
 
 const APP_SHELL = [
@@ -63,7 +63,7 @@ const SIGN_ASSETS = [
   'traffic-signals.webp',
   'wild-animals.webp',
   'no-u-turn.webp',
-]].map(name => BASE + 'assets/signs/' + name);
+].map(name => BASE + "assets/signs/" + name);
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -108,6 +108,28 @@ self.addEventListener('fetch', event => {
         return (await caches.match(pagePath))
           || (await caches.match(event.request, { ignoreSearch: true }))
           || (await caches.match(BASE + '404.html'))
+          || new Response('Offline', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+      }
+    })());
+    return;
+  }
+
+  const url = new URL(event.request.url);
+
+  // Code and data: network first, so a deploy is never hidden behind cached JS/JSON.
+  // (HTML navigations are handled above; this covers script, stylesheet and data fetches.)
+  if (/\.(?:js|css|json)$/i.test(url.pathname)) {
+    event.respondWith((async () => {
+      try {
+        const response = await fetch(event.request);
+        if (response && response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
+        }
+        return response;
+      } catch (err) {
+        return (await caches.match(event.request))
+          || (await caches.match(url.pathname))
           || new Response('Offline', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
       }
     })());

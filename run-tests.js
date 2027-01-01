@@ -37,6 +37,25 @@ try {
   suiteResults.push({ name: 'test-scoring.js', passed: 0, failed: 1, failures: [{ label: 'Module load error', detail: err.message }] });
 }
 
+// ── Service worker sanity ────────────────────────────────────
+try {
+  const fs = require('fs');
+  const vm = require('vm');
+  const sw = fs.readFileSync('./sw.js', 'utf8');
+  new vm.Script(sw, { filename: 'sw.js' });              // must parse
+  const m = sw.match(/const CACHE_NAME = 'clearway-v(\d+)'/);
+  if (!m) throw new Error('missing CACHE_NAME');
+  const shell = sw.slice(sw.indexOf('const APP_SHELL'), sw.indexOf('self.addEventListener'));
+  const missing = [...shell.matchAll(/BASE \+ '([^']+)'/g)].map(x => x[1]).filter(rel => !fs.existsSync(rel));
+  if (missing.length) throw new Error('missing from disk: ' + missing.join(', '));
+  const names = [...shell.matchAll(/'([^']+\.(?:webp|svg|png|jpg))'/g)].map(x => x[1]).filter(n => n.includes('-'));
+  totalPassed++;
+  suiteResults.push({ name: 'sw.js sanity', passed: 1, failed: 0, failures: [] });
+} catch (err) {
+  totalFailed++;
+  suiteResults.push({ name: 'sw.js sanity', passed: 0, failed: 1, failures: [{ label: 'Service worker', detail: err.message }] });
+}
+
 printSummary();
 
 function printSummary() {
