@@ -1,7 +1,7 @@
 // Clearway UK - Service Worker
 // Cache-first strategy for full offline support
 
-const CACHE_NAME = 'clearway-v4';
+const CACHE_NAME = 'clearway-v5';
 
 const STATIC_ASSETS = [
   '/uk-theory-test/',

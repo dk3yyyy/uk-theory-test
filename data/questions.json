@@ -591,7 +591,7 @@
   "explanation": "Cyclists may position themselves in the centre of a narrow lane for safety. Be patient and only overtake when there is enough room to pass at a safe distance.",
   "hcRule": "Rule 212",
   "imageUrl": null,
-  "hint": "Rule 213: cyclists may ride in the centre of a narrow lane for safety; passing needs a wide margin, so wait."
+  "hint": "Cyclists may ride in the centre of a narrow lane for safety; passing needs a wide margin, so wait."
  },
  {
   "id": "Q034",
@@ -969,7 +969,7 @@
   "explanation": "On ice, stopping distances can be up to 10 times greater than on dry roads. Reduce speed significantly and allow enormous gaps when driving in icy conditions.",
   "hcRule": "Rule 227",
   "imageUrl": null,
-  "hint": "Rule 230: ice removes almost all grip, so the safety margin has to be multiplied by a large factor."
+  "hint": "Ice removes almost all grip, so the safety margin has to be multiplied by a large factor."
  },
  {
   "id": "Q055",
@@ -1779,7 +1779,7 @@
   "explanation": "When reversing, other road users have priority. Stop and wait until the path is clear. Never continue reversing around a pedestrian.",
   "hcRule": "Rule 206",
   "imageUrl": null,
-  "hint": "Rule 202: reversing gives you least visibility and least claim on the space; a person behind means the manoeuvre waits."
+  "hint": "Reversing gives you least visibility and least claim on the space; a person behind means the manoeuvre waits."
  },
  {
   "id": "Q100",
@@ -2031,7 +2031,7 @@
   "explanation": "Width restriction signs show the maximum width allowed — stated in metres. Wide vehicles including lorries, vans with wing mirrors, and some cars towing wide trailers may be unable to proceed.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Rule 248: the figure is the widest vehicle allowed through, and mirrors or a trailer add to your width."
+  "hint": "The figure is the widest vehicle allowed through, and mirrors or a trailer add to your width."
  },
  {
   "id": "Q114",
@@ -2121,7 +2121,7 @@
   "explanation": "Low bridge signs indicate a height restriction in metres and feet. Vehicles taller than this must NOT pass — striking a bridge causes serious damage and injury, and can disrupt rail services.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Rule 248: height limits are signed in metric and imperial, so know your vehicle height including any roof load."
+  "hint": "Height limits are signed in metric and imperial, so know your vehicle height including any roof load."
  },
  {
   "id": "Q119",
@@ -2409,7 +2409,7 @@
   "explanation": "A warning triangle placed at least 45m behind a broken-down vehicle (further on a motorway if used) warns approaching traffic. Slow down and pass carefully.",
   "hcRule": "Rule 276",
   "imageUrl": null,
-  "hint": "Rule 274: a triangle set out behind a vehicle warns of a stationary obstruction, so slow and pass wide."
+  "hint": "A triangle set out behind a vehicle warns of a stationary obstruction, so slow and pass wide."
  },
  {
   "id": "Q135",
@@ -2553,7 +2553,7 @@
   "explanation": "A deploying airbag strikes the back of a rear-facing child seat with enormous force, potentially killing the child. Never use a rear-facing baby seat in a seat with an active airbag.",
   "hcRule": "Rule 101",
   "imageUrl": null,
-  "hint": "Rule 102: a front airbag fires straight into the shell of a rear-facing seat, hitting the child head on."
+  "hint": "A front airbag fires straight into the shell of a rear-facing seat, hitting the child head on."
  },
  {
   "id": "Q143",
@@ -2697,7 +2697,7 @@
   "explanation": "Adults (14+) are responsible for wearing their own seat belt. If they refuse, they face the fixed penalty — not the driver. However, the driver is responsible for under-14s.",
   "hcRule": "Rule 99",
   "imageUrl": null,
-  "hint": "Rule 100: from 14 upward the person belting up carries the offence themselves, not the person behind the wheel."
+  "hint": "From 14 upward the person belting up carries the offence themselves, not the person behind the wheel."
  },
  {
   "id": "Q151",
@@ -3003,7 +3003,7 @@
   "explanation": "In built-up areas with street lighting (lamp posts less than 200 yards apart), the default speed limit is 30 mph unless otherwise signed. Many areas now have 20 mph zones — always look for signs.",
   "hcRule": "Rule 124",
   "imageUrl": null,
-  "hint": "Rule 124: where street lamps stand less than 200 metres apart, a default limit applies unless signs say otherwise."
+  "hint": "Street lamps less than 200 yards apart mark a built-up area, where the default limit is 30 mph unless signs say otherwise."
  },
  {
   "id": "Q168",
@@ -3093,7 +3093,7 @@
   "explanation": "Variable speed limits displayed on smart motorway gantries are mandatory when displayed on a red-ringed sign. They are enforced by average speed cameras. Treat them the same as any fixed speed limit.",
   "hcRule": "Rule 261",
   "imageUrl": null,
-  "hint": "Rule 262: a red-ringed gantry figure is a mandatory limit enforced by average speed cameras, not advice."
+  "hint": "A red-ringed gantry figure is a mandatory limit enforced by average speed cameras, not advice."
  },
  {
   "id": "Q173",
@@ -3147,7 +3147,7 @@
   "explanation": "When two vehicles are both turning right, the safest method is offside-to-offside (passing each other driver's side to driver's side). This allows both drivers to see oncoming traffic. Follow road markings where they indicate otherwise.",
   "hcRule": "Rule 181",
   "imageUrl": null,
-  "hint": "Rule 179: passing driver side to driver side keeps both of you able to see the traffic coming the other way."
+  "hint": "Passing driver side to driver side keeps both of you able to see the traffic coming the other way."
  },
  {
   "id": "Q176",
@@ -3291,7 +3291,7 @@
   "explanation": "Warning signs are triangular with a red border on a white background. They warn of hazards ahead such as bends, junctions, schools, and level crossings.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Rule 74: shape carries meaning, circles command, triangles warn and rectangles inform."
+  "hint": "Shape carries meaning, circles command, triangles warn and rectangles inform."
  },
  {
   "id": "Q184",
@@ -3309,7 +3309,7 @@
   "explanation": "Circular signs with a red border are prohibitory signs — they tell you what you MUST NOT do (e.g., no entry, speed limit, no overtaking). They are mandatory.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Rule 74: a red ring means restriction, and the symbol inside shows what is banned."
+  "hint": "A red ring means restriction, and the symbol inside shows what is banned."
  },
  {
   "id": "Q185",
@@ -3327,7 +3327,7 @@
   "explanation": "Blue circles give positive instructions you must follow. A white arrow pointing up means ahead only: at the junction you must go straight on. A one-way street is a blue rectangle, not a circle.",
   "hcRule": "Rule 74",
   "imageUrl": null,
-  "hint": "Rule 74: blue circles give positive orders, so this arrow shows the only direction you may take."
+  "hint": "A blue circle gives a positive instruction, so the arrow shows the only direction you may take at the junction."
  },
  {
   "id": "Q186",
@@ -3345,7 +3345,7 @@
   "explanation": "Motorway signs have blue backgrounds. Green signs are used on primary routes (A roads). White signs are used on local roads. Brown signs indicate tourist attractions.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Rule 74: sign background colour follows the road class, and motorways have a colour of their own."
+  "hint": "Sign background colour follows the road class, and motorways have a colour of their own."
  },
  {
   "id": "Q187",
@@ -3489,7 +3489,7 @@
   "explanation": "A single yellow line means parking is restricted. The times of restriction are shown on a nearby sign or plate. Outside the restricted hours, parking may be permitted.",
   "hcRule": "Rule 238",
   "imageUrl": null,
-  "hint": "Rule 247: a single yellow line is a timed restriction, so read the nearby plate for the hours it applies."
+  "hint": "A single yellow line is a timed restriction, so read the nearby plate for the hours it applies."
  },
  {
   "id": "Q195",
@@ -3525,7 +3525,7 @@
   "explanation": "Two-way traffic ahead: oncoming vehicles will share the road, often after a one-way section or over a narrow bridge. Keep left and be ready to slow.",
   "hcRule": "Rule 74",
   "imageUrl": null,
-  "hint": "Rule 74: opposing arrows warn of traffic running both ways, often just after a one-way stretch."
+  "hint": "Opposing vertical arrows warn of traffic running both ways, often just after a one-way stretch."
  },
  {
   "id": "Q197",
@@ -3543,7 +3543,7 @@
   "explanation": "Double yellow lines mean no waiting (parking) at any time of day on any day, including Sundays and bank holidays. Breaking this restriction risks a penalty charge notice (PCN).",
   "hcRule": "Rule 238",
   "imageUrl": null,
-  "hint": "Rule 247: double lines are stricter than single, applying at all times without needing a plate."
+  "hint": "Double lines are stricter than single, applying at all times without needing a plate."
  },
  {
   "id": "Q198",
@@ -3561,7 +3561,7 @@
   "explanation": "The 'no entry' sign — a red circle with a white horizontal bar — prohibits all vehicular traffic from entering that road. It is a one-way road entry from the wrong direction.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Rule 74: a white bar in a red circle means nothing may pass, often the wrong end of a one-way street."
+  "hint": "A white bar in a red circle means nothing may pass, often the wrong end of a one-way street."
  },
  {
   "id": "Q199",
@@ -3579,7 +3579,7 @@
   "explanation": "Green rectangular signs indicate primary route directions on major A-roads. Blue is for motorways, white for local roads, brown for tourist attractions, and yellow for temporary diversions.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Rule 74: green panels guide longer distance traffic on the main A-road network, not the motorways."
+  "hint": "Green panels guide longer distance traffic on the main A-road network, not the motorways."
  },
  {
   "id": "Q200",
@@ -3651,7 +3651,7 @@
   "explanation": "On an urban clearway you must not stop during the hours shown, except briefly to let passengers out or in (Rule 240). Loading can also be restricted on the ground.",
   "hcRule": "Rule 240",
   "imageUrl": null,
-  "hint": "Rule 247: urban clearways keep traffic flowing by banning stopping in the hours shown, passengers included."
+  "hint": "An urban clearway bans stopping in the hours shown, but picking up and setting down passengers is allowed."
  },
  {
   "id": "Q204",
@@ -3669,7 +3669,7 @@
   "explanation": "A blue sign with a white 'P' shows parking is permitted. Any restrictions, such as a time limit or permit bay, are shown on the same sign or a plate beneath it.",
   "hcRule": "Rule 74",
   "imageUrl": null,
-  "hint": "Consider what a triangular red-bordered sign does: it warns of a hazard rather than giving an order."
+  "hint": "Blue rectangles give information; the white P on this one says parking is allowed."
  },
  {
   "id": "Q205",

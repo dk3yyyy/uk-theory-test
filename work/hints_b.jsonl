@@ -8,12 +8,12 @@
 {"id": "Q110", "hint": "Think about kinetic energy: braking distance grows with mass, so a loaded lorry needs far more road to stop."}
 {"id": "Q111", "hint": "Rule 206: think about who could step out from in front of a stopped bus without seeing you."}
 {"id": "Q112", "hint": "Rule 219: if there is nowhere safe to pull in before the bridge, cross it first and then get out of the way."}
-{"id": "Q113", "hint": "Rule 248: the figure is the widest vehicle allowed through, and mirrors or a trailer add to your width."}
+{"id": "Q113", "hint": "The figure is the widest vehicle allowed through, and mirrors or a trailer add to your width."}
 {"id": "Q114", "hint": "Rule 163: an out of service bus is still a large vehicle that can move off or halt without much warning."}
 {"id": "Q115", "hint": "Rule 219: any police signal, whether lights, siren or loudhailer, means stop as soon as it is safe."}
 {"id": "Q116", "hint": "Rule 219: green beacons mark medical responders on a call, distinct from the blue used by emergency services."}
 {"id": "Q117", "hint": "Think about who may carry passengers for hire or reward in a minibus: the age bar is higher than for a car."}
-{"id": "Q118", "hint": "Rule 248: height limits are signed in metric and imperial, so know your vehicle height including any roof load."}
+{"id": "Q118", "hint": "Height limits are signed in metric and imperial, so know your vehicle height including any roof load."}
 {"id": "Q119", "hint": "Rule 219: coastguard and mountain rescue are emergency services, so their beacons use the emergency colour."}
 {"id": "Q120", "hint": "Rule 163: bin lorries halt every few hundred metres, so hold back where the driver can see you."}
 {"id": "Q121", "hint": "Rule 89: every tyre needs a legal minimum tread across the central three-quarters and all the way round."}
@@ -29,7 +29,7 @@
 {"id": "Q131", "hint": "Rule 89: pressure falls gradually unnoticed, so check cold at a regular interval and ahead of any big run."}
 {"id": "Q132", "hint": "Adjust the mirrors while stationary; doing it on the move takes your eyes off the road at the worst time."}
 {"id": "Q133", "hint": "Rule 89: a bulge means the casing is damaged inside and could burst, so do not drive on that tyre."}
-{"id": "Q134", "hint": "Rule 274: a triangle set out behind a vehicle warns of a stationary obstruction, so slow and pass wide."}
+{"id": "Q134", "hint": "A triangle set out behind a vehicle warns of a stationary obstruction, so slow and pass wide."}
 {"id": "Q135", "hint": "Rule 89: coolant is dyed to show its type, so bright and clean is fine while muddy brown is not."}
 {"id": "Q136", "hint": "Rule 89: temporary spares carry a lower maximum speed, so check the tyre or handbook before using one."}
 {"id": "Q137", "hint": "Rule 116: hazard flashers override the indicators, leaving other drivers unsure which way you intend to go."}
@@ -37,7 +37,7 @@
 {"id": "Q139", "hint": "Rule 89: braking pulling unevenly to one side points to a fault, so have it checked rather than correct it."}
 {"id": "Q140", "hint": "Rule 89: cross-ply and radial tyres behave differently, so mixing types front and rear upsets the balance."}
 {"id": "Q141", "hint": "Rule 100: for a child under 14, the duty to see them restrained rests with the person driving."}
-{"id": "Q142", "hint": "Rule 102: a front airbag fires straight into the shell of a rear-facing seat, hitting the child head on."}
+{"id": "Q142", "hint": "A front airbag fires straight into the shell of a rear-facing seat, hitting the child head on."}
 {"id": "Q143", "hint": "Rule 102: the smallest infant carriers are rear-facing and grouped by the weight of the child, not age."}
 {"id": "Q144", "hint": "Rule 97: it stops the skull snapping backwards in a rear-end impact, cutting the risk of whiplash."}
 {"id": "Q145", "hint": "Rule 100: there is a narrow exemption for repeated short-hop delivery stops, and only for those hops."}
@@ -45,7 +45,7 @@
 {"id": "Q147", "hint": "Rule 97: check the buckle latches, the webbing is sound and the belt retracts freely before setting off."}
 {"id": "Q148", "hint": "Rule 102: taxis have a limited exemption when a suitable seat is not on board, with age and seating conditions."}
 {"id": "Q149", "hint": "Rule 97: a restraint set too low pivots at the neck instead of supporting the skull, so raise it to suit."}
-{"id": "Q150", "hint": "Rule 100: from 14 upward the person belting up carries the offence themselves, not the person behind the wheel."}
+{"id": "Q150", "hint": "From 14 upward the person belting up carries the offence themselves, not the person behind the wheel."}
 {"id": "Q151", "hint": "Rule 97: bags inflate explosively in milliseconds, so sitting near the wheel or slumped sideways can cause injury."}
 {"id": "Q152", "hint": "Rule 102: the newer child seat standard is tougher than the old weight groups, keeping little ones facing backwards longer."}
 {"id": "Q153", "hint": "Rule 100: a strap tucked under the arm loads the ribs and abdomen instead of the chest, and is not correct use."}
@@ -62,15 +62,15 @@
 {"id": "Q164", "hint": "Rule 172: traffic on the road you are joining keeps its priority, so vehicles emerging must give way."}
 {"id": "Q165", "hint": "Rule 185: you yield to traffic already circulating, not to vehicles still waiting to enter it."}
 {"id": "Q166", "hint": "Rule 264: it is occupying a lane you do not need while the lane to your left runs clear, not simply speeding."}
-{"id": "Q167", "hint": "Rule 124: where street lamps stand less than 200 metres apart, a default limit applies unless signs say otherwise."}
+{"id": "Q167", "hint": "Street lamps less than 200 yards apart mark a built-up area, where the default limit is 30 mph unless signs say otherwise."}
 {"id": "Q168", "hint": "Rule 170: creep forward to gain a view before committing, and never move on another driver flashing or waving you out."}
 {"id": "Q169", "hint": "Rule 186: for an exit beyond twelve o clock, choose the lane that keeps you on the correct side of the ring."}
 {"id": "Q170", "hint": "Rule 128: a continuous centre line marks a stretch where crossing is banned, however clear the road may look."}
 {"id": "Q171", "hint": "Rule 172: two broken lines across your lane mean give way; you need not stop if the road is clear."}
-{"id": "Q172", "hint": "Rule 262: a red-ringed gantry figure is a mandatory limit enforced by average speed cameras, not advice."}
+{"id": "Q172", "hint": "A red-ringed gantry figure is a mandatory limit enforced by average speed cameras, not advice."}
 {"id": "Q173", "hint": "Rule 263: an oncoming car in your lane is an emergency, so warn with lights and horn and be ready to take the verge."}
 {"id": "Q174", "hint": "Rule 187: every UK roundabout, including the mini ones, runs the same way round, unlike mainland Europe."}
-{"id": "Q175", "hint": "Rule 179: passing driver side to driver side keeps both of you able to see the traffic coming the other way."}
+{"id": "Q175", "hint": "Passing driver side to driver side keeps both of you able to see the traffic coming the other way."}
 {"id": "Q176", "hint": "Rule 124: a dual carriageway carries the higher national figure for cars unless signs show a lower one."}
 {"id": "Q177", "hint": "Rule 261: plan ahead and move left early, letting the countdown markers confirm your exit rather than start it."}
 {"id": "Q178", "hint": "Rule 172: only emerge when you are certain the gap lets you clear the junction completely, not merely enter it."}
@@ -78,10 +78,10 @@
 {"id": "Q180", "hint": "Rule 124: a few mph over shortens your stopping margin and is still an endorsable offence, not a rounding error."}
 {"id": "Q181", "hint": "Rule 130: hatched areas edged with solid white are off limits, because they separate streams of traffic."}
 {"id": "Q182", "hint": "Rule 196: flashing amber means yield to anyone still walking across, then move when it is clear."}
-{"id": "Q183", "hint": "Rule 74: shape carries meaning, circles command, triangles warn and rectangles inform."}
-{"id": "Q184", "hint": "Rule 74: a red ring means restriction, and the symbol inside shows what is banned."}
-{"id": "Q185", "hint": "Rule 74: blue circles give positive orders, so this arrow shows the only direction you may take."}
-{"id": "Q186", "hint": "Rule 74: sign background colour follows the road class, and motorways have a colour of their own."}
+{"id": "Q183", "hint": "Shape carries meaning, circles command, triangles warn and rectangles inform."}
+{"id": "Q184", "hint": "A red ring means restriction, and the symbol inside shows what is banned."}
+{"id": "Q185", "hint": "A blue circle gives a positive instruction, so the arrow shows the only direction you may take at the junction."}
+{"id": "Q186", "hint": "Sign background colour follows the road class, and motorways have a colour of their own."}
 {"id": "Q187", "hint": "Rule 174: the yellow box exists to stop junction blocking, so only commit when the road beyond has room."}
 {"id": "Q188", "hint": "Rule 195: a figure carrying a flag warns of a patrol that can stop traffic, and their sign must be obeyed."}
 {"id": "Q189", "hint": "Think about which prohibition is shown by a red-ringed sign carrying two vehicles side by side."}
@@ -89,13 +89,13 @@
 {"id": "Q191", "hint": "Sign colour is the clue here: brown panels point to leisure and heritage, whatever the symbol shows."}
 {"id": "Q192", "hint": "Rule 291: slow down and be ready to stop at any level crossing, and never cross while the warning shows."}
 {"id": "Q193", "hint": "Rule 124: a number inside a red ring is the most you may do, not a target and not a minimum."}
-{"id": "Q194", "hint": "Rule 247: a single yellow line is a timed restriction, so read the nearby plate for the hours it applies."}
+{"id": "Q194", "hint": "A single yellow line is a timed restriction, so read the nearby plate for the hours it applies."}
 {"id": "Q195", "hint": "Think about why a driver is told the distance to a STOP line well in advance of reaching it."}
-{"id": "Q196", "hint": "Rule 74: opposing arrows warn of traffic running both ways, often just after a one-way stretch."}
-{"id": "Q197", "hint": "Rule 247: double lines are stricter than single, applying at all times without needing a plate."}
-{"id": "Q198", "hint": "Rule 74: a white bar in a red circle means nothing may pass, often the wrong end of a one-way street."}
-{"id": "Q199", "hint": "Rule 74: green panels guide longer distance traffic on the main A-road network, not the motorways."}
+{"id": "Q196", "hint": "Opposing vertical arrows warn of traffic running both ways, often just after a one-way stretch."}
+{"id": "Q197", "hint": "Double lines are stricter than single, applying at all times without needing a plate."}
+{"id": "Q198", "hint": "A white bar in a red circle means nothing may pass, often the wrong end of a one-way street."}
+{"id": "Q199", "hint": "Green panels guide longer distance traffic on the main A-road network, not the motorways."}
 {"id": "Q200", "hint": "Wavy skid marks under a car mean grip may be poor, so ease off the accelerator and steer smoothly."}
 {"id": "Q201", "hint": "Rule 174: entry needs a clear exit, with one narrow exception for right-turning traffic held by oncoming vehicles."}
 {"id": "Q202", "hint": "Rule 140: a blue circle is an instruction, so a cycle symbol here means the route is for bikes alone."}
-{"id": "Q203", "hint": "Rule 247: urban clearways keep traffic flowing by banning stopping in the hours shown, passengers included."}
+{"id": "Q203", "hint": "An urban clearway bans stopping in the hours shown, but picking up and setting down passengers is allowed."}
