@@ -1019,3 +1019,7 @@ main { flex: 1; padding-bottom: 40px; }
 .review-media { max-width: 220px; margin: 10px 0; padding: 10px; }
 .review-media img { width: 180px; }
 .review-hint { margin-bottom: 8px; padding: 8px 12px; border-left: 3px solid #f5c842; background: rgba(245,200,66,.08); border-radius: 0 6px 6px 0; }
+
+/* Mock test: selected option while feedback is withheld */
+.option-btn.selected { border-color: #3b82f6; background: rgba(59,130,246,.14); }
+.option-btn:disabled { cursor: default; opacity: .92; }

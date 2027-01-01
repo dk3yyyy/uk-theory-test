@@ -182,7 +182,7 @@
       renderCurrentQuestion();
 
       // Start timer for mock tests if enabled
-      if (config.mode === 'mock' && settings.timerEnabled) {
+      if (config.mode === 'mock') {
         const timerEl = document.getElementById('timer-display');
         session.startTimer(
           (remaining) => {
@@ -275,6 +275,17 @@
     function handleAnswer(chosenLetter) {
       const area = document.getElementById('quiz-area');
       session.recordAnswer(chosenLetter);
+
+      // Mock test: no feedback until the paper is submitted
+      if (session.mode === 'mock') {
+        area.querySelectorAll('.option-btn').forEach(btn => {
+          btn.disabled = true;
+          if (btn.dataset.letter === chosenLetter) btn.classList.add('selected');
+        });
+        setTimeout(() => { session.advance(); renderCurrentQuestion(); }, 160);
+        return;
+      }
+
       Quiz.showAnswer(session, chosenLetter, area);
 
       // Auto-advance
