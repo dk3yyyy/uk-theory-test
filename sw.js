@@ -1,7 +1,7 @@
 // Clearway UK - Service Worker
 // Cache-first for the app shell, sign images and question data.
 
-const CACHE_NAME = 'clearway-v15';
+const CACHE_NAME = 'clearway-v16';
 const BASE = '/uk-theory-test/';
 const FONT_URL = 'https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap';
 
@@ -95,6 +95,20 @@ self.addEventListener('fetch', event => {
   if (event.request.url.includes('opentdb.com')) {
     event.respondWith(
       fetch(event.request).catch(() => new Response('[]', { headers: { 'Content-Type': 'application/json' } }))
+    );
+    return;
+  }
+
+  // Pages: network first, so a fresh deploy is never hidden behind an old cache.
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      fetch(event.request).then(response => {
+        if (response && response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
+        }
+        return response;
+      }).catch(() => caches.match(event.request).then(r => r || caches.match(BASE + 'index.html')))
     );
     return;
   }
