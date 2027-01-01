@@ -1,7 +1,7 @@
 // Clearway UK - Service Worker
 // Cache-first for the app shell, sign images and question data.
 
-const CACHE_NAME = 'clearway-v24';
+const CACHE_NAME = 'clearway-v25';
 const BASE = '/uk-theory-test/';
 
 const APP_SHELL = [
@@ -32,38 +32,38 @@ const APP_SHELL = [
 
 // Sign images, precached so road-sign questions work offline.
 const SIGN_ASSETS = [
-  'bend-to-left.svg',
-  'bend-to-right.svg',
-  'crossroads.svg',
-  'give-way.svg',
-  'level-crossing-with-barrier.svg',
-  'level-crossing-without-barrier.svg',
-  'motorway-start.svg',
-  'national-speed-limit.svg',
-  'no-entry.svg',
-  'no-left-turn.svg',
-  'no-motor-vehicles.svg',
-  'no-overtaking.svg',
-  'no-right-turn.svg',
-  'no-stopping.svg',
-  'one-way-traffic.svg',
-  'parking.svg',
-  'pedestrian-crossing.svg',
-  'road-works.svg',
-  'roundabout.svg',
-  'school-crossing.svg',
-  'slippery-road.svg',
-  'speed-limit-20.svg',
-  'speed-limit-30.svg',
-  'speed-limit-40.svg',
-  'speed-limit-50.svg',
-  'speed-limit-60.svg',
+  'bend-to-left.webp',
+  'bend-to-right.webp',
+  'crossroads.webp',
+  'give-way.webp',
+  'level-crossing-with-barrier.webp',
+  'level-crossing-without-barrier.webp',
+  'motorway-start.webp',
+  'national-speed-limit.webp',
+  'no-entry.webp',
+  'no-left-turn.webp',
+  'no-motor-vehicles.webp',
+  'no-overtaking.webp',
+  'no-right-turn.webp',
+  'no-stopping.webp',
+  'one-way-traffic.webp',
+  'parking.webp',
+  'pedestrian-crossing.webp',
+  'road-works.webp',
+  'roundabout.webp',
+  'school-crossing.webp',
+  'slippery-road.webp',
+  'speed-limit-20.webp',
+  'speed-limit-30.webp',
+  'speed-limit-40.webp',
+  'speed-limit-50.webp',
+  'speed-limit-60.webp',
+  'stop.webp',
+  't-junction.webp',
+  'traffic-signals.webp',
+  'wild-animals.webp',
   'speed-limit-70.svg',
-  'stop.svg',
-  't-junction.svg',
-  'traffic-signals.svg',
-  'wild-animals.svg',
-].map(name => BASE + 'assets/signs/' + name);
+]].map(name => BASE + 'assets/signs/' + name);
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {

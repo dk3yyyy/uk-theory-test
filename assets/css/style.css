@@ -1160,7 +1160,7 @@ html[data-theme="dark"] .review-option.opt-incorrect .opt-letter { color: #14110
 .toast { background: #0f1b2d; color: #f7f5f0; }
 [data-theme="dark"] .toast { background: var(--yellow); color: #14110a; }
 
-.q-media { background: var(--surface); }
+.q-media { background: #fff; }
 .q-media img { border-radius: 6px; }
 
 /* Old compare snapshot keeps its own palette via inline overrides; everything else follows the tokens above. */

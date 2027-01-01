@@ -5491,7 +5491,7 @@ const QUESTIONS = [
   "explanation": "An inverted triangle means give way. Slow down, be ready to stop and let traffic on the road you are joining or crossing go first.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/give-way.svg",
+  "image": "assets/signs/give-way.webp",
   "imageAlt": "Inverted triangle with a red border and the words Give way",
   "hint": "An upside-down triangle is the only give-way shape on UK roads."
  },
@@ -5511,7 +5511,7 @@ const QUESTIONS = [
   "explanation": "The octagonal STOP sign means stop, even if the road looks clear. Stop at the line, then go when it is safe.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/stop.svg",
+  "image": "assets/signs/stop.webp",
   "imageAlt": "Red octagonal sign with the word STOP in white",
   "hint": "This is the only eight-sided sign on UK roads — and it means a full stop, not slow down."
  },
@@ -5531,7 +5531,7 @@ const QUESTIONS = [
   "explanation": "A red circle with a white horizontal bar means no entry. Do not drive past it in that direction.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/no-entry.svg",
+  "image": "assets/signs/no-entry.webp",
   "imageAlt": "Red circle with a white horizontal bar",
   "hint": "A red disc with a white bar: no vehicle may pass in this direction."
  },
@@ -5551,7 +5551,7 @@ const QUESTIONS = [
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/speed-limit-20.svg",
+  "image": "assets/signs/speed-limit-20.webp",
   "imageAlt": "White circular sign with a red ring and the number 20",
   "hint": "A red ring makes the number a legal maximum; this is the lowest limit used on UK roads."
  },
@@ -5571,7 +5571,7 @@ const QUESTIONS = [
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/speed-limit-30.svg",
+  "image": "assets/signs/speed-limit-30.webp",
   "imageAlt": "White circular sign with a red ring and the number 30",
   "hint": "A red ring around a number sets the maximum in mph; this one is the default urban limit in England and Scotland."
  },
@@ -5591,7 +5591,7 @@ const QUESTIONS = [
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/speed-limit-40.svg",
+  "image": "assets/signs/speed-limit-40.webp",
   "imageAlt": "White circular sign with a red ring and the number 40",
   "hint": "Red-ringed numbers are maximum limits; this one is common on main roads through built-up areas."
  },
@@ -5611,7 +5611,7 @@ const QUESTIONS = [
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/speed-limit-50.svg",
+  "image": "assets/signs/speed-limit-50.webp",
   "imageAlt": "White circular sign with a red ring and the number 50",
   "hint": "A red ring around a number sets the maximum in mph; this one is common on dual carriageways and urban main roads."
  },
@@ -5631,7 +5631,7 @@ const QUESTIONS = [
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/speed-limit-60.svg",
+  "image": "assets/signs/speed-limit-60.webp",
   "imageAlt": "White circular sign with a red ring and the number 60",
   "hint": "A red-ringed number is a legal maximum; think of the highest national limit for a single carriageway."
  },
@@ -5671,7 +5671,7 @@ const QUESTIONS = [
   "explanation": "A white circle with a black diagonal bar means the national speed limit applies: 60 mph on a single carriageway and 70 mph on a dual carriageway for a car.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/national-speed-limit.svg",
+  "image": "assets/signs/national-speed-limit.webp",
   "imageAlt": "White circular sign with a thick black diagonal stripe",
   "hint": "A white circle with a single diagonal bar — not a red ring — marks the national limit."
  },
@@ -5691,7 +5691,7 @@ const QUESTIONS = [
   "explanation": "A white circle with a red border showing two cars side by side means no overtaking on this stretch of road.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/no-overtaking.svg",
+  "image": "assets/signs/no-overtaking.webp",
   "imageAlt": "White circle with a red ring showing a black car and a red car side by side",
   "hint": "Two vehicles side by side inside a red ring: think about the manoeuvre it forbids."
  },
@@ -5711,7 +5711,7 @@ const QUESTIONS = [
   "explanation": "A red-ringed circle with a black arrow and a red diagonal bar prohibits the turn the arrow shows.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/no-left-turn.svg",
+  "image": "assets/signs/no-left-turn.webp",
   "imageAlt": "White circle with a red ring and a black left-turn arrow crossed by a red slash",
   "hint": "The arrow shows the turn; the red diagonal bar cancels it."
  },
@@ -5731,7 +5731,7 @@ const QUESTIONS = [
   "explanation": "A red-ringed circle with a black arrow and a red diagonal bar prohibits the turn the arrow shows.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/no-right-turn.svg",
+  "image": "assets/signs/no-right-turn.webp",
   "imageAlt": "White circle with a red ring and a black right-turn arrow crossed by a red slash",
   "hint": "The arrow shows the turn; the red diagonal bar cancels it."
  },
@@ -5751,7 +5751,7 @@ const QUESTIONS = [
   "explanation": "Three arrows chasing each other in a triangle warn of a roundabout ahead. Be ready to give way to traffic already on it.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/roundabout.svg",
+  "image": "assets/signs/roundabout.webp",
   "imageAlt": "Red-bordered warning triangle with three black arrows in a circle",
   "hint": "Three arrows chasing each other inside a triangle."
  },
@@ -5771,7 +5771,7 @@ const QUESTIONS = [
   "explanation": "A triangular warning sign with a curved arrow warns of the bend shown. Slow down before you reach it.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/bend-to-right.svg",
+  "image": "assets/signs/bend-to-right.webp",
   "imageAlt": "Red-bordered warning triangle with a black arrow bending to the right",
   "hint": "A curved arrow in a triangle warns of the direction the road turns."
  },
@@ -5791,7 +5791,7 @@ const QUESTIONS = [
   "explanation": "A triangular warning sign with a curved arrow warns of the bend shown. Slow down before you reach it.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/bend-to-left.svg",
+  "image": "assets/signs/bend-to-left.webp",
   "imageAlt": "Red-bordered warning triangle with a black arrow bending to the left",
   "hint": "A curved arrow in a triangle warns of the direction the road turns."
  },
@@ -5811,7 +5811,7 @@ const QUESTIONS = [
   "explanation": "A triangle with a cross inside warns of a crossroads ahead. Be ready to give way or stop.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/crossroads.svg",
+  "image": "assets/signs/crossroads.webp",
   "imageAlt": "Red-bordered warning triangle with a black crossroads cross",
   "hint": "A cross inside the triangle marks where two roads meet."
  },
@@ -5831,8 +5831,8 @@ const QUESTIONS = [
   "explanation": "A triangle with a side road joining the top of a stem warns of a T-junction. Watch for vehicles emerging from the side road.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/t-junction.svg",
-  "imageAlt": "Red-bordered warning triangle with a black T-junction symbol",
+  "image": "assets/signs/t-junction.webp",
+  "imageAlt": "Red-bordered warning triangle with a black T-junction symbol, side road to the left",
   "hint": "One road joining the top of another — the triangle shows the shape of the junction."
  },
  {
@@ -5851,7 +5851,7 @@ const QUESTIONS = [
   "explanation": "The triangle with two children warns of a school crossing. Slow down and be ready to stop for children.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/school-crossing.svg",
+  "image": "assets/signs/school-crossing.webp",
   "imageAlt": "Red-bordered warning triangle showing two children walking",
   "hint": "Two small figures walking — think about who may be crossing."
  },
@@ -5871,7 +5871,7 @@ const QUESTIONS = [
   "explanation": "The triangle showing a pedestrian on a crossing warns of a zebra or other crossing ahead. Be ready to stop.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/pedestrian-crossing.svg",
+  "image": "assets/signs/pedestrian-crossing.webp",
   "imageAlt": "Red-bordered warning triangle showing a person on a striped crossing",
   "hint": "A figure on striped crossing lines inside a triangle."
  },
@@ -5891,7 +5891,7 @@ const QUESTIONS = [
   "explanation": "A triangle with a traffic light warns of signals ahead that may be against you or invisible until close.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/traffic-signals.svg",
+  "image": "assets/signs/traffic-signals.webp",
   "imageAlt": "Red-bordered warning triangle showing a traffic light with red, amber and green lights",
   "hint": "The lights shown inside a triangle warn of signals ahead."
  },
@@ -5911,7 +5911,7 @@ const QUESTIONS = [
   "explanation": "The triangle showing a person digging warns of road works ahead. Watch for temporary signs, narrow lanes and workers.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/road-works.svg",
+  "image": "assets/signs/road-works.webp",
   "imageAlt": "Red-bordered warning triangle showing a person digging",
   "hint": "A figure digging inside a triangle."
  },
@@ -5931,7 +5931,7 @@ const QUESTIONS = [
   "explanation": "The gate or fence shown on the sign warns of a level crossing with a barrier or gate ahead. Stop when the lights show and never join the crossing until the way out is clear.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/level-crossing-with-barrier.svg",
+  "image": "assets/signs/level-crossing-with-barrier.webp",
   "imageAlt": "Red-bordered warning triangle with a black gate symbol",
   "hint": "The gate or fence in the triangle is the clue: it marks a crossing with something to keep you out."
  },
@@ -5951,7 +5951,7 @@ const QUESTIONS = [
   "explanation": "A train shown with no fence warns of an unguarded level crossing. Stop, look and listen for trains before crossing.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/level-crossing-without-barrier.svg",
+  "image": "assets/signs/level-crossing-without-barrier.webp",
   "imageAlt": "Red-bordered warning triangle with a black steam train symbol",
   "hint": "A train with no gate or fence around it."
  },
@@ -5971,7 +5971,7 @@ const QUESTIONS = [
   "explanation": "The triangle with a deer warns that wild animals may cross or be in the road. Slow down and watch the verges.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/wild-animals.svg",
+  "image": "assets/signs/wild-animals.webp",
   "imageAlt": "Red-bordered warning triangle showing a leaping deer",
   "hint": "An animal silhouette in a triangle — think of what might cross in the countryside."
  },
@@ -5991,7 +5991,7 @@ const QUESTIONS = [
   "explanation": "The skidding car warns that grip may be poor. Slow down and steer smoothly.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/slippery-road.svg",
+  "image": "assets/signs/slippery-road.webp",
   "imageAlt": "Red-bordered warning triangle showing a car with wavy skid marks",
   "hint": "Skid marks under a car inside a triangle: think about the road surface."
  },
@@ -6011,7 +6011,7 @@ const QUESTIONS = [
   "explanation": "A white circle with a red border showing a car and a motorcycle means no motor vehicles — cars and motorcycles are prohibited.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/no-motor-vehicles.svg",
+  "image": "assets/signs/no-motor-vehicles.webp",
   "imageAlt": "White circle with a red ring and black car and motorcycle symbols",
   "hint": "A red ring with a car and a motorcycle inside: motor vehicles are being told no."
  },
@@ -6031,8 +6031,8 @@ const QUESTIONS = [
   "explanation": "A blue rectangle with a white arrow marks a one-way street. Traffic flows only in the direction shown.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/one-way-traffic.svg",
-  "imageAlt": "Blue rectangular sign with a large white arrow pointing right",
+  "image": "assets/signs/one-way-traffic.webp",
+  "imageAlt": "Blue rectangular panel with a large white arrow pointing straight ahead",
   "hint": "A blue rectangle with a single arrow: all traffic goes that way."
  },
  {
@@ -6051,8 +6051,8 @@ const QUESTIONS = [
   "explanation": "The blue motorway symbol marks the start of a motorway. The motorway rules and speed limits apply from this point.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/motorway-start.svg",
-  "imageAlt": "Blue rectangular sign with a white motorway overpass symbol",
+  "image": "assets/signs/motorway-start.webp",
+  "imageAlt": "Blue rectangular sign with the route number M 62 and a white motorway symbol",
   "hint": "A blue rectangle with the motorway symbol: motorway rules begin here."
  },
  {
@@ -6071,7 +6071,7 @@ const QUESTIONS = [
   "explanation": "A blue circle with a red border and red cross means no stopping at any time on that side of the road, except in an emergency.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/no-stopping.svg",
+  "image": "assets/signs/no-stopping.webp",
   "imageAlt": "Blue circle with a red ring and a red diagonal cross",
   "hint": "A blue circle with a red ring and a red cross — the cross separates it from 'no waiting'."
  },
@@ -6091,7 +6091,7 @@ const QUESTIONS = [
   "explanation": "A blue sign with a white P means parking is allowed. Check any plate below it for time limits or permit conditions.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/parking.svg",
+  "image": "assets/signs/parking.webp",
   "imageAlt": "Blue square sign with a white letter P",
   "hint": "A blue rectangle with a single white letter: read the letter, and check any plate below it."
  }
