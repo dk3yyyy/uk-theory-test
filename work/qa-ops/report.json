@@ -1,0 +1,103 @@
+{
+  "issues": [
+    {
+      "issue": "Every page loads Google Fonts from two third-party origins, contradicting the local-only privacy posture and adding a render-blocking request chain.",
+      "severity": "Medium",
+      "evidence": "CDP audit of all 7 pages (work/qa-ops/page-*.json, summary.json): each makes 1 request to fonts.googleapis.com (1,092 B CSS) via @import at assets/css/style.css:7 and 1-2 requests to fonts.gstatic.com (63,283 B DM Sans + 34,744-35,158 B Syne; ~98 KB on quiz). fontprobe.mjs confirms the gstatic font is fetched. On quiz that is 98 KB of 186 KB total (53%); README.md:15 says 'No server, nothing leaves the device'. No analytics, beacons, cookies or other third-party origins were found.",
+      "fix": "Self-host DM Sans/Syne woff2 (Latin subset) with @font-face + font-display:swap and <link rel=preload>; remove the @import and the FONT_URL fetch in sw.js:6/72; or switch to a system font stack. This removes IP/User-Agent exposure to Google and the style.css -> fonts.googleapis.com -> gstatic.com blocking chain (could not be preloaded because the CSS is only discovered after style.css loads)."
+    },
+    {
+      "issue": "Live pages have no CSP, X-Content-Type-Options, Referrer-Policy or X-Frame-Options; the repo's _headers file is ignored by GitHub Pages.",
+      "severity": "Medium",
+      "evidence": "curl -I (work/qa-ops/headers.txt) on /pages/quiz.html and all assets returns only strict-transport-security; no CSP, nosniff, referrer-policy or frame-options. _headers defines these headers but GitHub Pages does not honour _headers (only Netlify/Cloudflare). GitHub's own 404 response does carry a CSP, app pages do not. _headers' proposed CSP also allows 'unsafe-eval' and https: script sources.",
+      "fix": "Move hosting to Cloudflare Pages/Netlify (or put Cloudflare in front) so _headers is applied. Tighten it to: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self' (drop 'unsafe-eval' and https:). On GitHub Pages at minimum add <meta http-equiv=\"Content-Security-Policy\"> and <meta name=\"referrer\" content=\"strict-origin-when-cross-origin\"> to every page; frame-ancestors cannot be set by meta."
+    },
+    {
+      "issue": "The landing page downloads the entire 335-question bank (and quiz code) just to display one count.",
+      "severity": "Medium",
+      "evidence": "index.html:469 loads data/questions.js and line 495 only does document.getElementById('q-count').textContent = QUESTIONS.length. page-index.json: questions.js is 63,607 B transferred (258,799 B decoded) plus quiz.js 4,631 B out of 149,369 B total - 46% of the landing page's bytes and parse time for a single integer. Unthrottled LCP 592 ms, 63 KB of avoidable JS.",
+      "fix": "Emit '335' statically or from a tiny stats JSON; load data/questions.js only on quiz/dashboard/results. If still needed on index, fetch/defer it after load."
+    },
+    {
+      "issue": "Subpages lack canonical and Open Graph/Twitter metadata, quiz has no h1, and extensionless URLs duplicate .html URLs.",
+      "severity": "Medium",
+      "evidence": "Only index.html has rel=canonical and og:* tags (7 og tags). All six subpages have 0 og tags and canonical=null (page-quiz.json etc.). quiz.html has 0 h1 elements and title 'Quiz - Clearway UK' (18 chars); categories 24 chars, results 21 chars. /pages/quiz and /pages/quiz.html both return 200 with no canonical (headers.txt, curl), creating duplicate URLs. Titles/descriptions do exist on all pages (unique titles, descriptions 72-126 chars).",
+      "fix": "Add per-page canonical (self-referencing .html URL), og:title/og:description/og:url/og:type and twitter:card tags to all six subpages; add one h1 to quiz (e.g. 'UK driving theory test quiz'); lengthen short titles with 'UK driving theory test'; canonicalise extensionless variants to the .html URL."
+    },
+    {
+      "issue": "og:image and twitter:image point at an SVG, which major social platforms do not render.",
+      "severity": "Low",
+      "evidence": "index.html sets og:image and twitter:image to https://dk3yyyy.github.io/uk-theory-test/preview.svg (1280x640, Content-Type image/svg+xml, 200). There is no og:image:type or og:image:alt. X/Twitter, Facebook and LinkedIn require PNG/JPG/WebP previews.",
+      "fix": "Export a 1200x630 preview.png (or use assets/icons/icon-512.png) and point og:image/twitter:image at it; add og:image:type=image/png, og:image:alt and og:site_name. Keep preview.svg for in-page use."
+    },
+    {
+      "issue": "Unescaped innerHTML of localStorage/sessionStorage values allows script execution if stored data is tampered with.",
+      "severity": "Low",
+      "evidence": "work/qa-ops/xss.json: setting localStorage clearway_uk progress key to '\"><img src=x onerror=\"window.__xss=1\">' then loading dashboard.html produced xss=1 and 1 injected img (dashboard.html weak-topic pill interpolates the slug at ~line 288). Setting sessionStorage clearway_last_session mode/category to the payload then loading results.html produced xss=1 and 2 imgs (results.html ~lines 276/304/381). By contrast 21 URL-driven probes (category/mode/count/#rule-/search with <script>, img onerror, svg onload, <h1>, 5,000-char string) executed nothing, opened no dialogs and threw no errors - no reflected XSS found.",
+      "fix": "Add an escapeHtml() helper and apply it to every non-constant value in template literals (or build DOM nodes with textContent); whitelist category slugs against Quiz.CATEGORIES and the mode against known modes; validate the parsed session object. URL params themselves are currently safe because they are only used for equality/lookup."
+    },
+    {
+      "issue": "Corrupt-but-valid localStorage/sessionStorage shapes crash index/dashboard/results rendering (plain garbage JSON is handled correctly).",
+      "severity": "Low",
+      "evidence": "work/qa-ops/storage-corruption.json: clearway_uk='not json at all' loads all 5 pages with 0 errors. But sessions:'oops' causes index TypeError 'sessions.map is not a function' (storage.js:85) and dashboard 'sessions.filter is not a function' (page renders 755 vs 1,539 chars); sessions:[null] causes dashboard partial render with 2 pageerrors; sessionStorage clearway_last_session='garbage{{{' causes uncaught SyntaxError at results.html JSON.parse (ss-test.mjs) and the results shell instead of 'No results'.",
+      "fix": "Coerce/validate in _load: use Array.isArray() for sessions/bookmarks, typeof === 'object' for progress/settings, filter null session entries; wrap getOverallStats/streak calculations defensively; wrap results.html JSON.parse in try/catch and fall back to the no-results state."
+    },
+    {
+      "issue": "With JavaScript disabled the app pages are blank shells showing misleading copy, with no <noscript> notice.",
+      "severity": "Low",
+      "evidence": "work/qa-ops/nojs.json: quiz.html shows only 'Loading questions…' (155 chars of text), highway-code.html says '310 rules' but #hc-list is empty, dashboard has empty progress/bookmarks/sessions containers, categories renders no list; 0 <noscript> elements on any of the 7 pages. The landing page remains fully readable (2,333 chars), so only the app requires JS.",
+      "fix": "Add <noscript> blocks to the six app pages stating that JavaScript is required for the interactive quiz and linking home; optionally include a static note/link to the GOV.UK Highway Code on highway-code.html. This also covers JS load failures."
+    },
+    {
+      "issue": "No site 404 page - GitHub Pages serves its generic 'Page not found · GitHub Pages' page; legacy URLs return 404.",
+      "severity": "Low",
+      "evidence": "curl of /pages/index.html, /index.old.html, /index.compare.html and /favicon.ico all return HTTP 404 with GitHub's default 404 body (no site nav, no link back). Repo has no 404.html. Correctly, no old/build artifacts are exposed (/scripts/merge_data.py, /pages/ 404).",
+      "fix": "Add /404.html with the site header/footer and links to home, quiz and Highway Code; GitHub Pages serves it automatically for unknown paths. If the legacy /pages/index.html URL was ever public, add a meta-refresh/redirect stub to ../index.html."
+    },
+    {
+      "issue": "Favicon is only linked on 2 of 7 pages; browsers fall back to /favicon.ico, which 404s.",
+      "severity": "Low",
+      "evidence": "index.html and highway-code.html declare <link rel=\"icon\" href=\"favicon.svg\">; categories/dashboard/hazard/quiz/results declare only manifest. https://dk3yyyy.github.io/favicon.ico and /uk-theory-test/favicon.ico both return 404. apple-touch-icon is only on index.",
+      "fix": "Add the icon and apple-touch-icon link tags to every page head (or generate heads from one template); optionally add a root-level favicon.ico so browsers that probe it get a hit."
+    },
+    {
+      "issue": "sitemap.xml has no <lastmod> and lists results.html, which is empty without sessionStorage.",
+      "severity": "Low",
+      "evidence": "sitemap.xml parses as valid XML with 7 <url> entries, all returning 200. No <lastmod> elements. It includes pages/results.html, which shows only 'No results to show' unless a quiz was just completed (results.html:229-237), and pages/dashboard.html, which is entirely local-progress dependent.",
+      "fix": "Generate <lastmod> from git commit times in the build; remove results.html (and optionally dashboard) from the sitemap; keep the 5 substantive pages."
+    },
+    {
+      "issue": "Unused api.js bundles a third-party OpenTDB fetch and a decode-then-innerHTML path.",
+      "severity": "Low",
+      "evidence": "quiz.html:103 loads assets/js/api.js (1,980 B) and sw.js precaches it and special-cases opentdb.com (sw.js:89). No app code calls Api.fetchDynamicQuestions/getEnrichedQuestions (grep) and no opentdb request appeared in any page audit. If enabled, it would fetch https://opentdb.com/api.php and decode HTML into a textarea then render it unescaped via quiz.js renderQuestion.",
+      "fix": "Remove api.js from quiz.html and the SW precache/opentdb branch, or gate it behind explicit opt-in. If retained, sanitise/escape decoded question text and avoid the textarea-innerHTML decode."
+    },
+    {
+      "issue": "Static assets are cached for only 10 minutes and filenames are not fingerprinted.",
+      "severity": "Low",
+      "evidence": "All live responses (HTML, CSS, JS, data, manifest) carry cache-control: max-age=600 with etag and gzip/brotli (headers.txt). GitHub Pages enforces this 10-minute max; there are no content hashes in asset names, so repeat visitors must revalidate after 10 minutes and changed CSS/JS cannot be cached long-term.",
+      "fix": "Fingerprint build outputs (style.<hash>.css, quiz.<hash>.js) and front the site with Cloudflare/Netlify to serve Cache-Control: public, max-age=31536000, immutable for hashed assets; keep HTML at seconds/low max-age. Include the SW CACHE_NAME bump in the same build step."
+    },
+    {
+      "issue": "Highway Code page builds all 310 rules synchronously and is the slowest page under throttling.",
+      "severity": "Low",
+      "evidence": "page-highway-code.json: 7 requests, 171,496 B; data/highway-code.js 226,331 B raw / 57,587 B br; 310 rules / 181,201 chars in the DOM on first paint. Throttled (1.6 Mbps, 150 ms RTT, 4x CPU; throttled.json): DCL 1,991 ms, LCP 1,476 ms, CLS 0.081, versus index LCP 912 ms.",
+      "fix": "Render only the visible section (or search matches) initially and lazily append sections on scroll/hash; or fetch the existing highway-code.json on demand instead of shipping/executing a 226 KB JS object. Keep the deep-link scroll logic working from the filtered set."
+    }
+  ],
+  "passed": [
+    "No analytics, trackers, beacons or cookies: the 7-page CDP audit found only fonts.googleapis.com and fonts.gstatic.com as third-party origins; no advertising/analytics domains, no Set-Cookie, and the local Analytics module performs no network calls.",
+    "No injected XSS from URL inputs: 21 probes across ?category=, ?mode=, ?count=, #rule- and the Highway Code search input with <script>, quoted img/svg onerror payloads, HTML and 5,000-char strings - 0 executed, 0 dialogs, 0 page errors.",
+    "No eval(), new Function(), document.write or inline event-handler attributes; one inline <script> per page; no innerHTML sink receives URL/search input.",
+    "All target=\"_blank\" links (4) include rel=\"noopener\"; external links are only to GOV.UK / Google search.",
+    "Normal storage footprint is only localStorage 'clearway_uk' plus sessionStorage 'clearway_last_session' (and 'clearway_review_ids' in review flow); contents are progress/bookmarks/settings/sessions, no tokens, credentials or PII; question count 335 is consistent across data/questions.js, data/questions.json and the UI.",
+    "Plainly corrupt localStorage (clearway_uk='not json at all') is handled by all five tested pages with zero console/page errors.",
+    "HTTPS with HSTS max-age=31556952 on every response; no mixed content; no authentication, forms or password fields.",
+    "sitemap.xml is valid XML, all 7 URLs return 200; robots.txt is valid and references the sitemap; manifest.json is valid JSON, icons return 200 and are genuine 192x192 and 512x512 PNGs.",
+    "All 7 pages return 200 with a unique title, meta description (72-126 chars), viewport and lang attribute; index has canonical and Open Graph tags; h1 present on 6 of 7 pages.",
+    "Legacy/broken paths /pages/index.html, /index.old.html and /index.compare.html correctly return 404; no source or build files are exposed (/scripts/merge_data.py 404).",
+    "Performance budget: 5-10 requests and 111-186 KB transferred per page; no asset exceeds 500 KB (largest raw file questions.js 258,799 B, highway-code.js 226,331 B); 0 console/page errors on all pages; cache-control and gzip/brotli present on assets; HTTP/2 and HSTS.",
+    "Response headers include access-control-allow-origin: * and HSTS; 404 responses do not leak stack traces or environment details.",
+    "Weekly-looking data files are versioned by SW CACHE_NAME ('clearway-v17') and the service worker uses network-first for navigations."
+  ]
+}

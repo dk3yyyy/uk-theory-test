@@ -1,0 +1,431 @@
+{
+  "slugs": 31,
+  "390x844": {
+    "hero": {
+      "src": "speed-limit-70.svg",
+      "complete": true,
+      "nw": 150,
+      "nh": 150,
+      "r": {
+        "w": 104,
+        "h": 104,
+        "right": 247
+      },
+      "inView": true
+    },
+    "signs": [
+      {
+        "f": "bend-to-left.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "bend-to-right.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "crossroads.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "give-way.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "level-crossing-with-barrier.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "level-crossing-without-barrier.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "motorway-start.svg",
+        "ok": true,
+        "nw": 188,
+        "nh": 150
+      },
+      {
+        "f": "national-speed-limit.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-entry.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-left-turn.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-motor-vehicles.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-overtaking.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-right-turn.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-stopping.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "one-way-traffic.svg",
+        "ok": true,
+        "nw": 188,
+        "nh": 150
+      },
+      {
+        "f": "parking.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "pedestrian-crossing.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "road-works.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "roundabout.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "school-crossing.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "slippery-road.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-20.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-30.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-40.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-50.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-60.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-70.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "stop.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "t-junction.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "traffic-signals.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "wild-animals.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      }
+    ],
+    "okCount": 31,
+    "bad": [],
+    "iw": 390,
+    "overflow": 0,
+    "quiz": {
+      "hasImg": true,
+      "src": "../assets/signs/bend-to-right.svg",
+      "nw": 167,
+      "nh": 150,
+      "w": 200,
+      "h": 180,
+      "right": 295,
+      "iw": 390,
+      "overflow": 0,
+      "qText": "🚦 Road Signs\nQuestion 1 of 31\n\nWhat does this sign warn of?\n\n💡 Need a hint?\nA\nA junction to the right\nB\nA bend to the right ahead\nC\nA bend to the left ahead\nD"
+    }
+  },
+  "1280x900": {
+    "hero": {
+      "src": "speed-limit-70.svg",
+      "complete": true,
+      "nw": 150,
+      "nh": 150,
+      "r": {
+        "w": 104,
+        "h": 104,
+        "right": 974.3
+      },
+      "inView": true
+    },
+    "signs": [
+      {
+        "f": "bend-to-left.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "bend-to-right.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "crossroads.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "give-way.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "level-crossing-with-barrier.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "level-crossing-without-barrier.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "motorway-start.svg",
+        "ok": true,
+        "nw": 188,
+        "nh": 150
+      },
+      {
+        "f": "national-speed-limit.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-entry.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-left-turn.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-motor-vehicles.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-overtaking.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-right-turn.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "no-stopping.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "one-way-traffic.svg",
+        "ok": true,
+        "nw": 188,
+        "nh": 150
+      },
+      {
+        "f": "parking.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "pedestrian-crossing.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "road-works.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "roundabout.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "school-crossing.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "slippery-road.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-20.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-30.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-40.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-50.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-60.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "speed-limit-70.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "stop.svg",
+        "ok": true,
+        "nw": 150,
+        "nh": 150
+      },
+      {
+        "f": "t-junction.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "traffic-signals.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      },
+      {
+        "f": "wild-animals.svg",
+        "ok": true,
+        "nw": 167,
+        "nh": 150
+      }
+    ],
+    "okCount": 31,
+    "bad": [],
+    "iw": 1280,
+    "overflow": 0,
+    "quiz": {
+      "hasImg": false,
+      "text": "🚦 Road Signs\nQuestion 1 of 31\n\nWhat colour are motorway information signs?\n\n💡 Need a hint?\nA\nGreen\nB\nWhite\nC\nBlue\nD\nYe"
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "summary": {
+    "home": {
+      "total": 17,
+      "bad": []
+    },
+    "pages/categories.html": {
+      "total": 25,
+      "bad": []
+    },
+    "pages/quiz.html?category=alertness&count=5": {
+      "total": 9,
+      "bad": []
+    },
+    "pages/quiz.html?mode=mock": {
+      "total": 9,
+      "bad": []
+    },
+    "pages/results.html": {
+      "total": 6,
+      "bad": []
+    },
+    "pages/dashboard.html": {
+      "total": 25,
+      "bad": []
+    },
+    "pages/hazard.html": {
+      "total": 6,
+      "bad": []
+    },
+    "pages/highway-code.html": {
+      "total": 9,
+      "bad": []
+    }
+  },
+  "all": [
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/",
+      "from": [
+        "home"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/sitemap.xml",
+      "from": [
+        "home"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/css/style.css",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/quiz.html?category=alertness&count=5",
+        "pages/quiz.html?mode=mock",
+        "pages/results.html",
+        "pages/dashboard.html",
+        "pages/hazard.html",
+        "pages/highway-code.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/manifest.json",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/quiz.html?category=alertness&count=5",
+        "pages/quiz.html?mode=mock",
+        "pages/results.html",
+        "pages/dashboard.html",
+        "pages/hazard.html",
+        "pages/highway-code.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/favicon.svg",
+      "from": [
+        "home",
+        "pages/highway-code.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/icons/icon-192.png",
+      "from": [
+        "home"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/index.html",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/quiz.html?category=alertness&count=5",
+        "pages/quiz.html?mode=mock",
+        "pages/results.html",
+        "pages/dashboard.html",
+        "pages/hazard.html",
+        "pages/highway-code.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/categories.html",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/dashboard.html",
+        "pages/hazard.html",
+        "pages/highway-code.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/hazard.html",
+      "from": [
+        "home"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/dashboard.html",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/dashboard.html",
+        "pages/hazard.html",
+        "pages/highway-code.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/hazard.html",
+        "pages/highway-code.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=mock",
+      "from": [
+        "home",
+        "pages/categories.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/signs/speed-limit-70.svg",
+      "from": [
+        "home"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=weak",
+      "from": [
+        "home"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/questions.js",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/quiz.html?category=alertness&count=5",
+        "pages/quiz.html?mode=mock",
+        "pages/results.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/storage.js",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/quiz.html?category=alertness&count=5",
+        "pages/quiz.html?mode=mock",
+        "pages/results.html",
+        "pages/dashboard.html",
+        "pages/highway-code.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/quiz.js",
+      "from": [
+        "home",
+        "pages/categories.html",
+        "pages/quiz.html?category=alertness&count=5",
+        "pages/quiz.html?mode=mock",
+        "pages/results.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=alertness",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=attitude",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=safety-margins",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=hazard-awareness",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=vulnerable-road-users",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=other-types-of-vehicle",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=vehicle-safety",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=safety-first",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=rules-of-the-road",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=road-signs",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=documents",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=accidents",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=vehicle-loading",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=motorway-rules",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=category&category=environmental-issues",
+      "from": [
+        "pages/categories.html",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html#rule-115",
+      "from": [
+        "pages/quiz.html?category=alertness&count=5"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/analytics.js",
+      "from": [
+        "pages/quiz.html?category=alertness&count=5",
+        "pages/quiz.html?mode=mock",
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/api.js",
+      "from": [
+        "pages/quiz.html?category=alertness&count=5",
+        "pages/quiz.html?mode=mock"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html#rule-211",
+      "from": [
+        "pages/quiz.html?mode=mock"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=bookmarks",
+      "from": [
+        "pages/dashboard.html"
+      ]
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/highway-code.js",
+      "from": [
+        "pages/highway-code.html"
+      ]
+    }
+  ]
+}

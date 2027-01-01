@@ -1,0 +1,46 @@
+{
+  "clicks": [
+    {
+      "label": "motorcyclists",
+      "active": true,
+      "title": "Rules for motorcyclists (83 to 88)",
+      "sectionTop": 0,
+      "h2Top": 0,
+      "h2Bottom": 29,
+      "navBottom": 57,
+      "searchBottom": 164,
+      "headingHidden": true,
+      "scrollY": 22732
+    },
+    {
+      "label": "Using the road",
+      "active": true,
+      "title": "Using the road (159 to 203)",
+      "sectionTop": 0,
+      "h2Top": 0,
+      "h2Bottom": 30,
+      "navBottom": 57,
+      "searchBottom": 164,
+      "headingHidden": true,
+      "scrollY": 45396
+    },
+    {
+      "label": "Motorways",
+      "active": true,
+      "title": "Motorways (253 to 274)",
+      "sectionTop": 0,
+      "h2Top": 0,
+      "h2Bottom": 29,
+      "navBottom": 57,
+      "searchBottom": 164,
+      "headingHidden": true,
+      "scrollY": 72939
+    }
+  ],
+  "errors": {
+    "console": [],
+    "pageerrors": [],
+    "failed": [],
+    "httpErrors": []
+  }
+}

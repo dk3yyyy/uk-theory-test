@@ -1,9 +1,8 @@
 // Clearway UK - Service Worker
 // Cache-first for the app shell, sign images and question data.
 
-const CACHE_NAME = 'clearway-v17';
+const CACHE_NAME = 'clearway-v18';
 const BASE = '/uk-theory-test/';
-const FONT_URL = 'https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap';
 
 const APP_SHELL = [
   BASE,
@@ -16,9 +15,11 @@ const APP_SHELL = [
   BASE + 'pages/highway-code.html',
   BASE + 'data/highway-code.js',
   BASE + 'assets/css/style.css',
+  BASE + 'assets/fonts/dmsans-normal-latin.woff2',
+  BASE + 'assets/fonts/dmsans-italic-latin.woff2',
+  BASE + 'assets/fonts/syne-normal-latin.woff2',
   BASE + 'assets/js/quiz.js',
   BASE + 'assets/js/storage.js',
-  BASE + 'assets/js/api.js',
   BASE + 'assets/js/analytics.js',
   BASE + 'data/questions.js',
   BASE + 'data/questions.json',
@@ -73,9 +74,6 @@ self.addEventListener('install', event => {
         try { await cache.add(url); } catch (e) { /* skip a missing asset */ }
       }));
     }
-    try {
-      await cache.add(new Request(FONT_URL, { mode: 'no-cors' }));
-    } catch (e) { /* fonts are optional */ }
     await self.skipWaiting();
   })());
 });
@@ -91,13 +89,6 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   if (!event.request.url.startsWith('http')) return;
-
-  if (event.request.url.includes('opentdb.com')) {
-    event.respondWith(
-      fetch(event.request).catch(() => new Response('[]', { headers: { 'Content-Type': 'application/json' } }))
-    );
-    return;
-  }
 
   // Pages: network first, so a fresh deploy is never hidden behind an old cache.
   if (event.request.mode === 'navigate') {

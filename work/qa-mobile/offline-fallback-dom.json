@@ -1,0 +1,92 @@
+{
+  "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=mock",
+  "title": "Clearway UK — Free Theory Test Practice",
+  "home": true,
+  "stylesheetHref": "https://dk3yyyy.github.io/uk-theory-test/pages/assets/css/style.css",
+  "stylesheetStatus": "ERR",
+  "sheets": [
+    {
+      "href": "https://dk3yyyy.github.io/uk-theory-test/pages/assets/css/style.css",
+      "rules": "x"
+    },
+    {
+      "href": null,
+      "rules": 101
+    }
+  ],
+  "bodyBg": "rgb(247, 245, 240)",
+  "bodyFont": "\"Times New Roman\"",
+  "h1Font": "\"DM Sans\", system-ui, sans-serif",
+  "navLinkHrefs": [
+    {
+      "t": "Clearway UK",
+      "href": "index.html",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/index.html"
+    },
+    {
+      "t": "Start a mock test",
+      "href": "pages/quiz.html?mode=mock",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/quiz.html?mode=mock"
+    },
+    {
+      "t": "Practise by topic",
+      "href": "pages/categories.html",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/categories.html"
+    },
+    {
+      "t": "Try hazard perception pra",
+      "href": "pages/hazard.html",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/hazard.html"
+    },
+    {
+      "t": "Mock exam\n          50 qu",
+      "href": "pages/quiz.html?mode=mock",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/quiz.html?mode=mock"
+    },
+    {
+      "t": "Practice\n          By top",
+      "href": "pages/categories.html",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/categories.html"
+    },
+    {
+      "t": "Weak areas\n          What",
+      "href": "pages/quiz.html?mode=weak",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/quiz.html?mode=weak"
+    },
+    {
+      "t": "Hazard perception\n       ",
+      "href": "pages/hazard.html",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/hazard.html"
+    },
+    {
+      "t": "Progress\n          See wh",
+      "href": "pages/dashboard.html",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/dashboard.html"
+    },
+    {
+      "t": "Highway Code",
+      "href": "pages/highway-code.html",
+      "resolved": "https://dk3yyyy.github.io/uk-theory-test/pages/pages/highway-code.html"
+    },
+    {
+      "t": "DVSA theory test",
+      "href": "https://www.gov.uk/theory-test",
+      "resolved": "https://www.gov.uk/theory-test"
+    }
+  ],
+  "scriptSrcs": [
+    "data/questions.js",
+    "assets/js/storage.js",
+    "assets/js/quiz.js",
+    null
+  ],
+  "imgs": [
+    {
+      "src": "assets/signs/speed-limit-70.svg",
+      "nat": 0,
+      "complete": true
+    }
+  ],
+  "themeToggle": true,
+  "bodyText": "Clearway UK\nDVSA SYLLABUS · 15 TOPICS\nPractise the theory test\nthe way it is asked.\n\nClearway UK is a free set of original questions written against the Highway Code, with a hint on every question, re"
+}

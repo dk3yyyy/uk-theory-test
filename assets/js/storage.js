@@ -11,20 +11,41 @@ const DEFAULT_STATE = {
 };
 
 function _load() {
+  const fresh = () => JSON.parse(JSON.stringify(DEFAULT_STATE));
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    if (!raw) return fresh();
     const data = JSON.parse(raw);
-    // Merge with defaults to handle missing keys from older versions
-    return {
-      progress: data.progress || {},
-      bookmarks: data.bookmarks || [],
-      settings: Object.assign({}, DEFAULT_STATE.settings, data.settings || {}),
-      sessions: data.sessions || []
-    };
+    if (!data || typeof data !== 'object' || Array.isArray(data)) return fresh();
+
+    const progress = (data.progress && typeof data.progress === 'object' && !Array.isArray(data.progress))
+      ? data.progress : {};
+    for (const key of Object.keys(progress)) {
+      const p = progress[key];
+      if (!p || typeof p !== 'object' || Array.isArray(p)) { delete progress[key]; continue; }
+      p.attempted = Number(p.attempted) || 0;
+      p.correct = Number(p.correct) || 0;
+      if (typeof p.lastAttempted !== 'string') p.lastAttempted = null;
+    }
+
+    const bookmarks = Array.isArray(data.bookmarks)
+      ? data.bookmarks.filter(b => typeof b === 'string') : [];
+    const sessions = Array.isArray(data.sessions)
+      ? data.sessions.filter(x => x && typeof x === 'object' && !Array.isArray(x)) : [];
+    const settings = Object.assign({}, DEFAULT_STATE.settings,
+      (data.settings && typeof data.settings === 'object' && !Array.isArray(data.settings)) ? data.settings : {});
+
+    return { progress, bookmarks, settings, sessions };
   } catch {
-    return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    return fresh();
   }
+}
+
+// Escape anything that came from storage before it goes into innerHTML.
+function escHtml(value) {
+  return String(value == null ? '' : value).replace(/[&<>"']/g, ch => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
+  ));
 }
 
 function _save(state) {
@@ -82,6 +103,7 @@ function getOverallStats() {
 function _calculateStreak(sessions) {
   if (!sessions.length) return 0;
   const dates = sessions
+    .filter(s => s && typeof s.date === 'string' && !isNaN(new Date(s.date)))
     .map(s => new Date(s.date).toDateString())
     .filter((v, i, a) => a.indexOf(v) === i) // unique days
     .sort((a, b) => new Date(b) - new Date(a));

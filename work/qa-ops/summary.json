@@ -1,0 +1,184 @@
+[
+  {
+    "name": "index",
+    "status": 200,
+    "requests": 8,
+    "totalBytes": 149369,
+    "dcl": 558,
+    "load": 558,
+    "ttfb": 215,
+    "lcp": 592,
+    "thirdParty": {
+      "https://fonts.googleapis.com": 1,
+      "https://fonts.gstatic.com": 1
+    },
+    "biggest": {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/questions.js",
+      "type": "Script",
+      "bytes": 63607,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    "errors": 0,
+    "failed": 0,
+    "canonical": "https://dk3yyyy.github.io/uk-theory-test/",
+    "ogTitle": "Clearway UK — Free Driving Theory Test Practice",
+    "description": true
+  },
+  {
+    "name": "quiz",
+    "status": 200,
+    "requests": 10,
+    "totalBytes": 186067,
+    "dcl": 193,
+    "load": 194,
+    "ttfb": 59,
+    "lcp": 236,
+    "thirdParty": {
+      "https://fonts.googleapis.com": 1,
+      "https://fonts.gstatic.com": 2
+    },
+    "biggest": {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/questions.js",
+      "type": "Script",
+      "bytes": 63570,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    "errors": 0,
+    "failed": 0,
+    "canonical": null,
+    "ogTitle": null,
+    "description": true
+  },
+  {
+    "name": "highway-code",
+    "status": 200,
+    "requests": 7,
+    "totalBytes": 171496,
+    "dcl": 357,
+    "load": 357,
+    "ttfb": 100,
+    "lcp": 380,
+    "thirdParty": {
+      "https://fonts.googleapis.com": 1,
+      "https://fonts.gstatic.com": 2
+    },
+    "biggest": {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "type": "Font",
+      "bytes": 63283,
+      "status": 200,
+      "cc": "public, max-age=31536000"
+    },
+    "errors": 0,
+    "failed": 0,
+    "canonical": null,
+    "ogTitle": null,
+    "description": true
+  },
+  {
+    "name": "hazard",
+    "status": 200,
+    "requests": 5,
+    "totalBytes": 113798,
+    "dcl": 456,
+    "load": 457,
+    "ttfb": 154,
+    "lcp": 508,
+    "thirdParty": {
+      "https://fonts.googleapis.com": 1,
+      "https://fonts.gstatic.com": 2
+    },
+    "biggest": {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "type": "Font",
+      "bytes": 63283,
+      "status": 200,
+      "cc": "public, max-age=31536000"
+    },
+    "errors": 0,
+    "failed": 0,
+    "canonical": null,
+    "ogTitle": null,
+    "description": true
+  },
+  {
+    "name": "dashboard",
+    "status": 200,
+    "requests": 9,
+    "totalBytes": 184290,
+    "dcl": 221,
+    "load": 222,
+    "ttfb": 59,
+    "lcp": 252,
+    "thirdParty": {
+      "https://fonts.googleapis.com": 1,
+      "https://fonts.gstatic.com": 2
+    },
+    "biggest": {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/questions.js",
+      "type": "Script",
+      "bytes": 63580,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    "errors": 0,
+    "failed": 0,
+    "canonical": null,
+    "ogTitle": null,
+    "description": true
+  },
+  {
+    "name": "results",
+    "status": 200,
+    "requests": 8,
+    "totalBytes": 182688,
+    "dcl": 271,
+    "load": 272,
+    "ttfb": 85,
+    "lcp": 248,
+    "thirdParty": {
+      "https://fonts.googleapis.com": 1,
+      "https://fonts.gstatic.com": 2
+    },
+    "biggest": {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/questions.js",
+      "type": "Script",
+      "bytes": 63546,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    "errors": 0,
+    "failed": 0,
+    "canonical": null,
+    "ogTitle": null,
+    "description": true
+  },
+  {
+    "name": "categories",
+    "status": 200,
+    "requests": 8,
+    "totalBytes": 179662,
+    "dcl": 239,
+    "load": 240,
+    "ttfb": 55,
+    "lcp": 232,
+    "thirdParty": {
+      "https://fonts.googleapis.com": 1,
+      "https://fonts.gstatic.com": 2
+    },
+    "biggest": {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/questions.js",
+      "type": "Script",
+      "bytes": 63607,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    "errors": 0,
+    "failed": 0,
+    "canonical": null,
+    "ogTitle": null,
+    "description": true
+  }
+]

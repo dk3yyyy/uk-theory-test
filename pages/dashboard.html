@@ -3,9 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Your Clearway UK progress dashboard - overall stats, category breakdown, bookmarks, and session history.">
-  <meta name="theme-color" content="#0b1f3a">
-  <title>Progress Dashboard - Clearway UK</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1724" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://dk3yyyy.github.io/uk-theory-test/pages/dashboard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Clearway UK">
+  <meta property="og:title" content="Progress dashboard — UK driving theory practice — Clearway UK">
+  <meta property="og:description" content="Your progress: overall accuracy, category breakdown, bookmarks and session history.">
+  <meta property="og:url" content="https://dk3yyyy.github.io/uk-theory-test/pages/dashboard.html">
+  <meta property="og:image" content="https://dk3yyyy.github.io/uk-theory-test/preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Clearway UK — free UK driving theory test practice">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Progress dashboard — UK driving theory practice — Clearway UK">
+  <meta name="twitter:description" content="Your progress: overall accuracy, category breakdown, bookmarks and session history.">
+  <meta name="twitter:image" content="https://dk3yyyy.github.io/uk-theory-test/preview.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="apple-touch-icon" href="../assets/icons/icon-192.png">
+  <meta name="description" content="Your progress: overall accuracy, category breakdown, bookmarks and session history.">
+  <title>Progress dashboard — UK driving theory practice — Clearway UK</title>
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="manifest" href="../manifest.json">
   <style>
@@ -87,6 +107,8 @@
   </style>
 </head>
 <body>
+  <noscript><div style="max-width:720px;margin:0 auto;padding:12px 16px;background:#f0e6d5;color:#0f1b2d;font-family:system-ui,sans-serif">This page needs JavaScript for the interactive quiz and Highway Code search. <a href="../index.html">Go to the home page</a> or read the <a href="https://www.gov.uk/guidance/the-highway-code">Highway Code on GOV.UK</a>.</div></noscript>
+
 
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="nav-inner">
@@ -284,7 +306,7 @@
       const pills = weakCats.slice(0, 5).map(slug => {
         const cat = Quiz.CATEGORIES.find(c => c.slug === slug) || { label: slug, icon: '📝' };
         const acc = Storage.getCategoryAccuracy(slug);
-        return `<span class="weak-topic-pill">${cat.icon} ${cat.label} ${acc}%</span>`;
+        return `<span class="weak-topic-pill">${cat.icon} ${escHtml(cat.label)} ${acc}%</span>`;
       }).join('');
       weakBox.innerHTML = `
         <h3 style="margin-bottom:6px;">Weak-topic revision ready</h3>

@@ -37,34 +37,7 @@ try {
   suiteResults.push({ name: 'test-scoring.js', passed: 0, failed: 1, failures: [{ label: 'Module load error', detail: err.message }] });
 }
 
-// ── Run test-api.js (async) ───────────────────────────────────
-const apiPromise = new Promise((resolve) => {
-  // test-api.js sets module.exports asynchronously inside .then()
-  // We need a small trick: delay reading exports until the event loop settles
-  try {
-    require('./tests/test-api.js');
-    // Give the async test time to finish before we read the module exports
-    setTimeout(() => {
-      try {
-        const r = require('./tests/test-api.js');
-        resolve(r);
-      } catch (err) {
-        resolve({ passed: 0, failed: 1, failures: [{ label: 'Module read error', detail: err.message }] });
-      }
-    }, 2000);
-  } catch (err) {
-    console.error('\n💥 test-api.js threw an uncaught error:', err.message);
-    resolve({ passed: 0, failed: 1, failures: [{ label: 'Module load error', detail: err.message }] });
-  }
-});
-
-apiPromise.then((r) => {
-  totalPassed += r.passed;
-  totalFailed += r.failed;
-  suiteResults.push({ name: 'test-api.js', passed: r.passed, failed: r.failed, failures: r.failures || [] });
-
-  printSummary();
-});
+printSummary();
 
 function printSummary() {
   console.log('\n');

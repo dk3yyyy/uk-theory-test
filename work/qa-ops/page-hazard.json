@@ -1,0 +1,137 @@
+{
+  "name": "hazard",
+  "url": "https://dk3yyyy.github.io/uk-theory-test/pages/hazard.html",
+  "status": 200,
+  "wallMs": 2206,
+  "title": "Hazard perception practice - Clearway UK",
+  "nav": {
+    "ttfb": 154,
+    "dcl": 456,
+    "load": 457
+  },
+  "lcp": 508,
+  "paints": [
+    {
+      "name": "first-paint",
+      "start": 508
+    },
+    {
+      "name": "first-contentful-paint",
+      "start": 508
+    }
+  ],
+  "meta": {
+    "description": "Hazard perception practice for the UK driving theory test: spot the developing hazard in the scoring window, 5 marks per clip.",
+    "canonical": null,
+    "ogTitle": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "lang": "en",
+    "theme": null
+  },
+  "h1": [
+    "Hazard perception"
+  ],
+  "textLen": 711,
+  "requestCount": 5,
+  "totalBytes": 113798,
+  "thirdParty": {
+    "https://fonts.googleapis.com": 1,
+    "https://fonts.gstatic.com": 2
+  },
+  "requests": [
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/hazard.html",
+      "type": "Document",
+      "order": 0,
+      "bytes": 7303,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "text/html; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/css/style.css",
+      "type": "Stylesheet",
+      "order": 1,
+      "bytes": 7376,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "text/css; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap",
+      "type": "Stylesheet",
+      "order": 2,
+      "bytes": 1092,
+      "status": 200,
+      "cc": "private, max-age=86400, stale-while-revalidate=604800",
+      "ct": "text/css; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "type": "Font",
+      "order": 3,
+      "bytes": 63283,
+      "status": 200,
+      "cc": "public, max-age=31536000",
+      "ct": "font/woff2",
+      "enc": null,
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm2BL9A.woff2",
+      "type": "Font",
+      "order": 4,
+      "bytes": 34744,
+      "status": 200,
+      "cc": "public, max-age=31536000",
+      "ct": "font/woff2",
+      "enc": null,
+      "protocol": "h2"
+    }
+  ],
+  "biggest": [
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "type": "Font",
+      "bytes": 63283,
+      "status": 200,
+      "cc": "public, max-age=31536000"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm2BL9A.woff2",
+      "type": "Font",
+      "bytes": 34744,
+      "status": 200,
+      "cc": "public, max-age=31536000"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/css/style.css",
+      "type": "Stylesheet",
+      "bytes": 7376,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/hazard.html",
+      "type": "Document",
+      "bytes": 7303,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap",
+      "type": "Stylesheet",
+      "bytes": 1092,
+      "status": 200,
+      "cc": "private, max-age=86400, stale-while-revalidate=604800"
+    }
+  ],
+  "errors": [],
+  "failed": []
+}

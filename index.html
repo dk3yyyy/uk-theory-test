@@ -3,25 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta property="og:image" content="https://dk3yyyy.github.io/uk-theory-test/preview.svg">
-  <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="640">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://dk3yyyy.github.io/uk-theory-test/preview.svg">
-  <meta name="description" content="Free UK driving theory test practice with instant answers, hints and road-sign pictures.">
-  <meta property="og:title" content="Clearway UK — Free Driving Theory Test Practice">
-  <meta property="og:description" content="Free UK theory test practice: original questions across the 15 DVSA topics, hints, road-sign pictures, a 50-question timed mock exam and hazard perception practice. No sign-up.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://dk3yyyy.github.io/uk-theory-test/">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1724" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://dk3yyyy.github.io/uk-theory-test/">
-  <link rel="sitemap" type="application/xml" href="sitemap.xml">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0f1b2d">
-  <title>Clearway UK — Free Theory Test Practice</title>
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="manifest" href="manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Clearway UK">
+  <meta property="og:title" content="Clearway UK — Free UK Driving Theory Test Practice">
+  <meta property="og:description" content="Free UK theory test practice: 335 original questions across the 15 DVSA topics, hints, road-sign pictures, a 50-question timed mock exam and hazard perception practice. No sign-up.">
+  <meta property="og:url" content="https://dk3yyyy.github.io/uk-theory-test/">
+  <meta property="og:image" content="https://dk3yyyy.github.io/uk-theory-test/preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Clearway UK — free UK driving theory test practice">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Clearway UK — Free UK Driving Theory Test Practice">
+  <meta name="twitter:description" content="Free UK theory test practice: 335 original questions across the 15 DVSA topics, hints, road-sign pictures, a 50-question timed mock exam and hazard perception practice. No sign-up.">
+  <meta name="twitter:image" content="https://dk3yyyy.github.io/uk-theory-test/preview.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <meta name="description" content="Free UK theory test practice: 335 original questions across the 15 DVSA topics, hints, road-sign pictures, a 50-question timed mock exam and hazard perception practice. No sign-up.">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+  <meta name="robots" content="index, follow">
+  <title>Clearway UK — Free UK Driving Theory Test Practice</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="manifest" href="manifest.json">
   <style>
     /* Landing-page-only theme: a quieter palette layered over the app styles. */
     html {
@@ -466,9 +474,7 @@
     </div>
   </footer>
 
-  <script src="data/questions.js" defer></script>
   <script src="assets/js/storage.js"></script>
-  <script src="assets/js/quiz.js"></script>
   <script>
     // Theme
     const btnTheme = document.getElementById('btn-theme');
@@ -488,11 +494,6 @@
       const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
       applyTheme(!isDark);
       Storage.saveSetting('darkMode', !isDark);
-    });
-
-    // Question count
-    window.addEventListener('load', () => {
-      if (typeof QUESTIONS !== 'undefined') document.getElementById('q-count').textContent = QUESTIONS.length;
     });
 
     // Personal stats, shown only when there is history

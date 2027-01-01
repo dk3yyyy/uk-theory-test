@@ -1,0 +1,166 @@
+{
+  "name": "highway-code",
+  "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html",
+  "status": 200,
+  "wallMs": 2324,
+  "title": "The Highway Code - Clearway UK",
+  "nav": {
+    "ttfb": 100,
+    "dcl": 357,
+    "load": 357
+  },
+  "lcp": 380,
+  "paints": [
+    {
+      "name": "first-paint",
+      "start": 380
+    },
+    {
+      "name": "first-contentful-paint",
+      "start": 380
+    }
+  ],
+  "meta": {
+    "description": "Search the full Highway Code on Clearway UK: every rule from 1 to 307, with links to the official GOV.UK text.",
+    "canonical": null,
+    "ogTitle": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "lang": "en",
+    "theme": "#0b1f3a"
+  },
+  "h1": [
+    "The Highway Code"
+  ],
+  "textLen": 181201,
+  "requestCount": 7,
+  "totalBytes": 171496,
+  "thirdParty": {
+    "https://fonts.googleapis.com": 1,
+    "https://fonts.gstatic.com": 2
+  },
+  "requests": [
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html",
+      "type": "Document",
+      "order": 0,
+      "bytes": 5265,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "text/html; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/css/style.css",
+      "type": "Stylesheet",
+      "order": 1,
+      "bytes": 7397,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "text/css; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/highway-code.js",
+      "type": "Script",
+      "order": 2,
+      "bytes": 57587,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "application/javascript; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/storage.js",
+      "type": "Script",
+      "order": 3,
+      "bytes": 2128,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "application/javascript; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap",
+      "type": "Stylesheet",
+      "order": 4,
+      "bytes": 1092,
+      "status": 200,
+      "cc": "private, max-age=86400, stale-while-revalidate=604800",
+      "ct": "text/css; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm2BL9A.woff2",
+      "type": "Font",
+      "order": 5,
+      "bytes": 34744,
+      "status": 200,
+      "cc": "public, max-age=31536000",
+      "ct": "font/woff2",
+      "enc": null,
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "type": "Font",
+      "order": 6,
+      "bytes": 63283,
+      "status": 200,
+      "cc": "public, max-age=31536000",
+      "ct": "font/woff2",
+      "enc": null,
+      "protocol": "h2"
+    }
+  ],
+  "biggest": [
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "type": "Font",
+      "bytes": 63283,
+      "status": 200,
+      "cc": "public, max-age=31536000"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/highway-code.js",
+      "type": "Script",
+      "bytes": 57587,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm2BL9A.woff2",
+      "type": "Font",
+      "bytes": 34744,
+      "status": 200,
+      "cc": "public, max-age=31536000"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/css/style.css",
+      "type": "Stylesheet",
+      "bytes": 7397,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html",
+      "type": "Document",
+      "bytes": 5265,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/storage.js",
+      "type": "Script",
+      "bytes": 2128,
+      "status": 200,
+      "cc": "max-age=600"
+    }
+  ],
+  "errors": [],
+  "failed": []
+}

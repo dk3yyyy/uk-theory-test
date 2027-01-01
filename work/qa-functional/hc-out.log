@@ -1,0 +1,501 @@
+{
+  "load": {
+    "rules": 310,
+    "uniqueIds": 310,
+    "countLabel": "310 rules",
+    "sections": 15,
+    "sectionTitles": [
+      "Introduction",
+      "Rules for pedestrians (1 to 35)",
+      "Rules for users of powered wheelchairs and mobility scooters (36 to 46)",
+      "Rules about animals (47 to 58)",
+      "Rules for cyclists (59 to 82)",
+      "Rules for motorcyclists (83 to 88)",
+      "Rules for drivers and motorcyclists (89 to 102)",
+      "General rules, techniques and advice for all drivers and riders (103 to 158)",
+      "Using the road (159 to 203)",
+      "Road users requiring extra care (204 to 225)",
+      "Driving in adverse weather conditions (226 to 237)",
+      "Waiting and parking (238 to 252)",
+      "Motorways (253 to 274)",
+      "Breakdowns and incidents (275 to 287)",
+      "Road works, level crossings and tramways (288 to 307)"
+    ],
+    "chips": [
+      "Introduction",
+      "pedestrians",
+      "users of powered wheelchairs and mobility scooters",
+      "animals",
+      "cyclists",
+      "motorcyclists",
+      "drivers and motorcyclists",
+      "General rules, techniques and advice for all drivers and riders",
+      "Using the road",
+      "Road users requiring extra care",
+      "Driving in adverse weather conditions",
+      "Waiting and parking",
+      "Motorways",
+      "Breakdowns and incidents",
+      "Road works, level crossings and tramways"
+    ],
+    "h1": true,
+    "h2": true,
+    "h3": true,
+    "ruleNums": [
+      "Rule H1",
+      "Rule 307"
+    ],
+    "visibleRule": {
+      "top": 604,
+      "bottom": 1040
+    }
+  },
+  "search211": {
+    "count": "4 rules",
+    "empty": false,
+    "nums": [
+      "Rule 163",
+      "Rule 211",
+      "Rule 212",
+      "Rule 213"
+    ],
+    "total": 4,
+    "sections": [
+      "Using the road (159 to 203)",
+      "Road users requiring extra care (204 to 225)"
+    ],
+    "firstText": "Rule 163 Overtaking (rules 162 to 169) Overtake only when it is safe and legal to do so. You should "
+  },
+  "searchZebra": {
+    "count": "8 rules",
+    "empty": false,
+    "nums": [
+      "Rule H2",
+      "Rule 7",
+      "Rule 18",
+      "Rule 19",
+      "Rule 20",
+      "Rule 81",
+      "Rule 195",
+      "Rule 206"
+    ],
+    "total": 8,
+    "sections": [
+      "Introduction",
+      "Rules for pedestrians (1 to 35)",
+      "Rules for cyclists (59 to 82)",
+      "Using the road (159 to 203)",
+      "Road users requiring extra care (204 to 225)"
+    ],
+    "firstText": "Rule H2 Hierarchy of Road Users At a junction you should give way to pedestrians crossing or waiting"
+  },
+  "searchZebraAllHaveWord": {
+    "total": 8,
+    "without": 0
+  },
+  "search269": {
+    "count": "3 rules",
+    "empty": false,
+    "nums": [
+      "Rule 269",
+      "Rule 270",
+      "Rule 275"
+    ],
+    "total": 3,
+    "sections": [
+      "Motorways (253 to 274)",
+      "Breakdowns and incidents (275 to 287)"
+    ],
+    "firstText": "Rule 269 Hard shoulder (rule 269) Hard shoulder (where present). You MUST NOT use a hard shoulder ex"
+  },
+  "searchNone": {
+    "count": "0 rules",
+    "empty": true,
+    "nums": [],
+    "total": 0,
+    "sections": []
+  },
+  "searchCleared": {
+    "count": "310 rules",
+    "total": 310,
+    "emptyHidden": true
+  },
+  "chips": [
+    {
+      "i": 0,
+      "label": "Introduction",
+      "sectionTitle": "Introduction"
+    },
+    {
+      "i": 1,
+      "label": "pedestrians",
+      "sectionTitle": "Rules for pedestrians (1 to 35)"
+    },
+    {
+      "i": 2,
+      "label": "users of powered wheelchairs and mobility scooters",
+      "sectionTitle": "Rules for users of powered wheelchairs and mobility scooters (36 to 46)"
+    },
+    {
+      "i": 3,
+      "label": "animals",
+      "sectionTitle": "Rules about animals (47 to 58)"
+    },
+    {
+      "i": 4,
+      "label": "cyclists",
+      "sectionTitle": "Rules for cyclists (59 to 82)"
+    },
+    {
+      "i": 5,
+      "label": "motorcyclists",
+      "sectionTitle": "Rules for motorcyclists (83 to 88)"
+    },
+    {
+      "i": 6,
+      "label": "drivers and motorcyclists",
+      "sectionTitle": "Rules for drivers and motorcyclists (89 to 102)"
+    },
+    {
+      "i": 7,
+      "label": "General rules, techniques and advice for all drivers and riders",
+      "sectionTitle": "General rules, techniques and advice for all drivers and riders (103 to 158)"
+    },
+    {
+      "i": 8,
+      "label": "Using the road",
+      "sectionTitle": "Using the road (159 to 203)"
+    },
+    {
+      "i": 9,
+      "label": "Road users requiring extra care",
+      "sectionTitle": "Road users requiring extra care (204 to 225)"
+    },
+    {
+      "i": 10,
+      "label": "Driving in adverse weather conditions",
+      "sectionTitle": "Driving in adverse weather conditions (226 to 237)"
+    },
+    {
+      "i": 11,
+      "label": "Waiting and parking",
+      "sectionTitle": "Waiting and parking (238 to 252)"
+    },
+    {
+      "i": 12,
+      "label": "Motorways",
+      "sectionTitle": "Motorways (253 to 274)"
+    },
+    {
+      "i": 13,
+      "label": "Breakdowns and incidents",
+      "sectionTitle": "Breakdowns and incidents (275 to 287)"
+    },
+    {
+      "i": 14,
+      "label": "Road works, level crossings and tramways",
+      "sectionTitle": "Road works, level crossings and tramways (288 to 307)"
+    }
+  ],
+  "chipClicks": [
+    {
+      "label": "motorcyclists",
+      "active": true,
+      "sectionTitle": "Rules for motorcyclists (83 to 88)",
+      "top": 1754,
+      "navBottom": 57,
+      "searchBottom": 164,
+      "scrollY": 20978,
+      "firstRuleTop": 1795,
+      "q": ""
+    },
+    {
+      "label": "Driving in adverse weather conditions",
+      "active": true,
+      "sectionTitle": "Driving in adverse weather conditions (226 to 237)",
+      "top": 3872,
+      "navBottom": 57,
+      "searchBottom": 164,
+      "scrollY": 61009,
+      "firstRuleTop": 3913,
+      "q": ""
+    },
+    {
+      "label": "Road works, level crossings and tramways",
+      "active": true,
+      "sectionTitle": "Road works, level crossings and tramways (288 to 307)",
+      "top": 1982,
+      "navBottom": 57,
+      "searchBottom": 164,
+      "scrollY": 83265,
+      "firstRuleTop": 2023,
+      "q": ""
+    }
+  ],
+  "chipAfterSearch": {
+    "q": "",
+    "count": "310 rules",
+    "activeChip": "General rules, techniques and advice for all drivers and riders",
+    "scrollY": 34421
+  },
+  "errors": {
+    "console": [],
+    "pageerrors": [],
+    "failed": [],
+    "httpErrors": []
+  },
+  "deep211": {
+    "hash": "#rule-211",
+    "found": true,
+    "ruleText": "Rule 211",
+    "ruleTop": 178,
+    "ruleBottom": 558,
+    "navBottom": 57,
+    "searchBottom": 164,
+    "headerOverlap": false,
+    "visible": true,
+    "scrollY": 60907,
+    "maxScroll": 90034,
+    "targetStyled": true,
+    "viewportH": 900,
+    "afterReload": {
+      "hash": "#rule-211",
+      "ruleTop": 178,
+      "searchBottom": 164,
+      "visible": true,
+      "scrollY": 60907
+    },
+    "h100": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "h200": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "back": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "fwd": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "errors": {
+      "console": [],
+      "pageerrors": [],
+      "failed": [],
+      "httpErrors": []
+    }
+  },
+  "deep307": {
+    "hash": "#rule-307",
+    "found": true,
+    "ruleText": "Rule 307",
+    "ruleTop": 390,
+    "ruleBottom": 699,
+    "navBottom": 57,
+    "searchBottom": 164,
+    "headerOverlap": false,
+    "visible": true,
+    "scrollY": 90034,
+    "maxScroll": 90034,
+    "targetStyled": true,
+    "viewportH": 900,
+    "afterReload": {
+      "hash": "#rule-307",
+      "ruleTop": 390,
+      "searchBottom": 164,
+      "visible": true,
+      "scrollY": 90034
+    },
+    "h100": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "h200": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "back": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "fwd": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "errors": {
+      "console": [],
+      "pageerrors": [],
+      "failed": [],
+      "httpErrors": []
+    }
+  },
+  "deepH1": {
+    "hash": "#rule-H1",
+    "found": true,
+    "ruleText": "Rule H1",
+    "ruleTop": 178,
+    "ruleBottom": 614,
+    "navBottom": 57,
+    "searchBottom": 164,
+    "headerOverlap": false,
+    "visible": true,
+    "scrollY": 426,
+    "maxScroll": 90034,
+    "targetStyled": true,
+    "viewportH": 900,
+    "afterReload": {
+      "hash": "#rule-H1",
+      "ruleTop": 178,
+      "searchBottom": 164,
+      "visible": true,
+      "scrollY": 426
+    },
+    "h100": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "h200": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "back": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "fwd": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "errors": {
+      "console": [],
+      "pageerrors": [],
+      "failed": [],
+      "httpErrors": []
+    }
+  },
+  "deepH3": {
+    "hash": "#rule-H3",
+    "found": true,
+    "ruleText": "Rule H3",
+    "ruleTop": 178,
+    "ruleBottom": 619,
+    "navBottom": 57,
+    "searchBottom": 164,
+    "headerOverlap": false,
+    "visible": true,
+    "scrollY": 1500,
+    "maxScroll": 90034,
+    "targetStyled": true,
+    "viewportH": 900,
+    "afterReload": {
+      "hash": "#rule-H3",
+      "ruleTop": 178,
+      "searchBottom": 164,
+      "visible": true,
+      "scrollY": 1500
+    },
+    "h100": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "h200": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "back": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "fwd": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "errors": {
+      "console": [],
+      "pageerrors": [],
+      "failed": [],
+      "httpErrors": []
+    }
+  },
+  "deep269": {
+    "hash": "#rule-269",
+    "found": true,
+    "ruleText": "Rule 269",
+    "ruleTop": 178,
+    "ruleBottom": 542,
+    "navBottom": 57,
+    "searchBottom": 164,
+    "headerOverlap": false,
+    "visible": true,
+    "scrollY": 77567,
+    "maxScroll": 90034,
+    "targetStyled": true,
+    "viewportH": 900,
+    "afterReload": {
+      "hash": "#rule-269",
+      "ruleTop": 178,
+      "searchBottom": 164,
+      "visible": true,
+      "scrollY": 77567
+    },
+    "h100": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "h200": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "back": {
+      "hash": "#rule-100",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "fwd": {
+      "hash": "#rule-200",
+      "top": 178
+    },
+    "errors": {
+      "console": [],
+      "pageerrors": [],
+      "failed": [],
+      "httpErrors": []
+    }
+  },
+  "citationBack": {
+    "landed": {
+      "hash": "#rule-211",
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html#rule-211"
+    },
+    "back": {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=bookmarks",
+      "title": "Quiz - Clearway UK",
+      "hasQuestion": true,
+      "count": "Question 1 of 1"
+    },
+    "fwd": {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/highway-code.html#rule-211",
+      "hash": "#rule-211",
+      "top": 178,
+      "searchBottom": 164
+    },
+    "errors": {
+      "console": [],
+      "pageerrors": [],
+      "failed": [],
+      "httpErrors": []
+    }
+  }
+}

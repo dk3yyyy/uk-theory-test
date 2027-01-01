@@ -1,0 +1,197 @@
+{
+  "name": "quiz",
+  "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html",
+  "status": 200,
+  "wallMs": 1932,
+  "title": "Quiz - Clearway UK",
+  "nav": {
+    "ttfb": 59,
+    "dcl": 193,
+    "load": 194
+  },
+  "lcp": 236,
+  "paints": [
+    {
+      "name": "first-paint",
+      "start": 236
+    },
+    {
+      "name": "first-contentful-paint",
+      "start": 236
+    }
+  ],
+  "meta": {
+    "description": "Theory test practice quiz - answer questions, get instant feedback and explanations.",
+    "canonical": null,
+    "ogTitle": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "lang": "en",
+    "theme": "#0b1f3a"
+  },
+  "h1": [],
+  "textLen": 414,
+  "requestCount": 10,
+  "totalBytes": 186067,
+  "thirdParty": {
+    "https://fonts.googleapis.com": 1,
+    "https://fonts.gstatic.com": 2
+  },
+  "requests": [
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html",
+      "type": "Document",
+      "order": 0,
+      "bytes": 5684,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "text/html; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/css/style.css",
+      "type": "Stylesheet",
+      "order": 1,
+      "bytes": 7547,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "text/css; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/questions.js",
+      "type": "Script",
+      "order": 2,
+      "bytes": 63570,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "application/javascript; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/storage.js",
+      "type": "Script",
+      "order": 3,
+      "bytes": 1952,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "application/javascript; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/analytics.js",
+      "type": "Script",
+      "order": 4,
+      "bytes": 1688,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "application/javascript; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/api.js",
+      "type": "Script",
+      "order": 5,
+      "bytes": 1980,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "application/javascript; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/quiz.js",
+      "type": "Script",
+      "order": 6,
+      "bytes": 4528,
+      "status": 200,
+      "cc": "max-age=600",
+      "ct": "application/javascript; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap",
+      "type": "Stylesheet",
+      "order": 7,
+      "bytes": 1092,
+      "status": 200,
+      "cc": "private, max-age=86400, stale-while-revalidate=604800",
+      "ct": "text/css; charset=utf-8",
+      "enc": "gzip",
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm2BL9A.woff2",
+      "type": "Font",
+      "order": 8,
+      "bytes": 35158,
+      "status": 200,
+      "cc": "public, max-age=31536000",
+      "ct": "font/woff2",
+      "enc": null,
+      "protocol": "h2"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "type": "Font",
+      "order": 9,
+      "bytes": 62868,
+      "status": 200,
+      "cc": "public, max-age=31536000",
+      "ct": "font/woff2",
+      "enc": null,
+      "protocol": "h2"
+    }
+  ],
+  "biggest": [
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/data/questions.js",
+      "type": "Script",
+      "bytes": 63570,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "type": "Font",
+      "bytes": 62868,
+      "status": 200,
+      "cc": "public, max-age=31536000"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm2BL9A.woff2",
+      "type": "Font",
+      "bytes": 35158,
+      "status": 200,
+      "cc": "public, max-age=31536000"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/css/style.css",
+      "type": "Stylesheet",
+      "bytes": 7547,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html",
+      "type": "Document",
+      "bytes": 5684,
+      "status": 200,
+      "cc": "max-age=600"
+    },
+    {
+      "url": "https://dk3yyyy.github.io/uk-theory-test/assets/js/quiz.js",
+      "type": "Script",
+      "bytes": 4528,
+      "status": 200,
+      "cc": "max-age=600"
+    }
+  ],
+  "errors": [],
+  "failed": []
+}

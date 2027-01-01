@@ -1,0 +1,902 @@
+{
+  "390x844": {
+    "quizTop0": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 53,
+        "h": 53,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": {
+        "top": 96,
+        "bottom": 102,
+        "h": 6,
+        "position": "sticky",
+        "zIndex": "90",
+        "topCss": "96px",
+        "display": "block"
+      },
+      "progressFill": {
+        "top": 96,
+        "bottom": 102,
+        "h": 6,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "search": null,
+      "quizTop": {
+        "top": 83,
+        "bottom": 143,
+        "h": 60,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "flex"
+      },
+      "qcard": null,
+      "hcList": null,
+      "rule": null,
+      "firstRule": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "text": "📖 Highway Code: Rule 237 read the rule"
+      },
+      "rule211": null,
+      "iw": 390,
+      "ih": 844
+    },
+    "quizScroll700": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 53,
+        "h": 53,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": {
+        "top": 96,
+        "bottom": 102,
+        "h": 6,
+        "position": "sticky",
+        "zIndex": "90",
+        "topCss": "96px",
+        "display": "block"
+      },
+      "progressFill": {
+        "top": 96,
+        "bottom": 102,
+        "h": 6,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "search": null,
+      "quizTop": {
+        "top": 83,
+        "bottom": 143,
+        "h": 60,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "flex"
+      },
+      "qcard": null,
+      "hcList": null,
+      "rule": null,
+      "firstRule": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "text": "📖 Highway Code: Rule 237 read the rule"
+      },
+      "rule211": null,
+      "iw": 390,
+      "ih": 844
+    },
+    "hcTop0": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 90.59,
+        "h": 90.59,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 279.33,
+        "bottom": 433.42,
+        "h": 154.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "91px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": 936.42,
+        "bottom": 134082.05,
+        "h": 133145.63,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 90643.94,
+        "bottom": 91257.95,
+        "h": 614.02,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": 977.6,
+        "bottom": 1647.2,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 90643.9,
+        "bottom": 91258,
+        "h": 614
+      },
+      "iw": 390,
+      "ih": 844
+    },
+    "hcScroll1200": {
+      "scrollY": 1200,
+      "nav": {
+        "top": 0,
+        "bottom": 90.59,
+        "h": 90.59,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 91,
+        "bottom": 245.09,
+        "h": 154.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "91px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": -263.58,
+        "bottom": 132882.05,
+        "h": 133145.63,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 89443.94,
+        "bottom": 90057.95,
+        "h": 614.02,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": -222.4,
+        "bottom": 447.2,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 89443.9,
+        "bottom": 90058,
+        "h": 614
+      },
+      "iw": 390,
+      "ih": 844
+    },
+    "hcSearchInfo": {
+      "rect": {
+        "w": 358,
+        "h": 53.6,
+        "top": 103
+      },
+      "fontSize": "16px",
+      "padding": "13px 16px",
+      "placeholder": "Search by rule number or words — e.g. 195, zebra, clearway, amber",
+      "clientW": 356,
+      "scrollW": 356,
+      "value": ""
+    },
+    "hcSearchZebra": {
+      "count": "8 rules",
+      "cards": 8
+    },
+    "deepLink211": {
+      "scrollY": 90385,
+      "nav": {
+        "top": 0,
+        "bottom": 90.59,
+        "h": 90.59,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 91,
+        "bottom": 245.09,
+        "h": 154.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "91px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": -89448.58,
+        "bottom": 43697.05,
+        "h": 133145.63,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 258.94,
+        "bottom": 872.95,
+        "h": 614.02,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": -89407.4,
+        "bottom": -88737.8,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 258.9,
+        "bottom": 873,
+        "h": 614
+      },
+      "iw": 390,
+      "ih": 844
+    },
+    "deepLinkFirstVisible": {
+      "count": 3,
+      "first": {
+        "id": "rule-209",
+        "top": -171.8
+      },
+      "hash": "#rule-211",
+      "scrollY": 90385
+    }
+  },
+  "768x1024": {
+    "quizTop0": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": {
+        "top": 57,
+        "bottom": 63,
+        "h": 6,
+        "position": "sticky",
+        "zIndex": "90",
+        "topCss": "56px",
+        "display": "block"
+      },
+      "progressFill": {
+        "top": 57,
+        "bottom": 63,
+        "h": 6,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "search": null,
+      "quizTop": {
+        "top": 95,
+        "bottom": 155,
+        "h": 60,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "flex"
+      },
+      "qcard": null,
+      "hcList": null,
+      "rule": null,
+      "firstRule": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "text": "📖 Highway Code: Rule 170 read the rule"
+      },
+      "rule211": null,
+      "iw": 768,
+      "ih": 1024
+    },
+    "quizScroll700": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": {
+        "top": 57,
+        "bottom": 63,
+        "h": 6,
+        "position": "sticky",
+        "zIndex": "90",
+        "topCss": "56px",
+        "display": "block"
+      },
+      "progressFill": {
+        "top": 57,
+        "bottom": 63,
+        "h": 6,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "search": null,
+      "quizTop": {
+        "top": 95,
+        "bottom": 155,
+        "h": 60,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "flex"
+      },
+      "qcard": null,
+      "hcList": null,
+      "rule": null,
+      "firstRule": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "text": "📖 Highway Code: Rule 170 read the rule"
+      },
+      "rule211": null,
+      "iw": 768,
+      "ih": 1024
+    },
+    "hcTop0": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 198.64,
+        "bottom": 305.73,
+        "h": 107.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "57px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": 562.73,
+        "bottom": 90742.69,
+        "h": 90179.95,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 61085.06,
+        "bottom": 61465.11,
+        "h": 380.05,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": 603.9,
+        "bottom": 1039.5,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 61085.1,
+        "bottom": 61465.1,
+        "h": 380
+      },
+      "iw": 768,
+      "ih": 1024
+    },
+    "hcScroll1200": {
+      "scrollY": 1200,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 57,
+        "bottom": 164.09,
+        "h": 107.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "57px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": -637.27,
+        "bottom": 89542.69,
+        "h": 90179.95,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 59885.06,
+        "bottom": 60265.11,
+        "h": 380.05,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": -596.1,
+        "bottom": -160.5,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 59885.1,
+        "bottom": 60265.1,
+        "h": 380
+      },
+      "iw": 768,
+      "ih": 1024
+    },
+    "hcSearchInfo": {
+      "rect": {
+        "w": 728,
+        "h": 53.6,
+        "top": 69
+      },
+      "fontSize": "16px",
+      "padding": "13px 16px",
+      "placeholder": "Search by rule number or words — e.g. 195, zebra, clearway, amber",
+      "clientW": 726,
+      "scrollW": 726,
+      "value": ""
+    },
+    "hcSearchZebra": {
+      "count": "8 rules",
+      "cards": 8
+    },
+    "deepLink211": {
+      "scrollY": 60907,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 57,
+        "bottom": 164.09,
+        "h": 107.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "57px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": -60344.27,
+        "bottom": 29835.69,
+        "h": 90179.95,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 178.06,
+        "bottom": 558.11,
+        "h": 380.05,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": -60303.1,
+        "bottom": -59867.5,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 178.1,
+        "bottom": 558.1,
+        "h": 380
+      },
+      "iw": 768,
+      "ih": 1024
+    },
+    "deepLinkFirstVisible": {
+      "count": 4,
+      "first": {
+        "id": "rule-210",
+        "top": -5.6
+      },
+      "hash": "#rule-211",
+      "scrollY": 60907
+    }
+  },
+  "1280x900": {
+    "quizTop0": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": {
+        "top": 57,
+        "bottom": 63,
+        "h": 6,
+        "position": "sticky",
+        "zIndex": "90",
+        "topCss": "56px",
+        "display": "block"
+      },
+      "progressFill": {
+        "top": 57,
+        "bottom": 63,
+        "h": 6,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "search": null,
+      "quizTop": {
+        "top": 95,
+        "bottom": 155,
+        "h": 60,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "flex"
+      },
+      "qcard": null,
+      "hcList": null,
+      "rule": null,
+      "firstRule": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "text": "📖 Highway Code: Rule 148 read the rule"
+      },
+      "rule211": null,
+      "iw": 1280,
+      "ih": 900
+    },
+    "quizScroll700": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": {
+        "top": 57,
+        "bottom": 63,
+        "h": 6,
+        "position": "sticky",
+        "zIndex": "90",
+        "topCss": "56px",
+        "display": "block"
+      },
+      "progressFill": {
+        "top": 57,
+        "bottom": 63,
+        "h": 6,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "search": null,
+      "quizTop": {
+        "top": 95,
+        "bottom": 155,
+        "h": 60,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "flex"
+      },
+      "qcard": null,
+      "hcList": null,
+      "rule": null,
+      "firstRule": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "text": "📖 Highway Code: Rule 148 read the rule"
+      },
+      "rule211": null,
+      "iw": 1280,
+      "ih": 900
+    },
+    "hcTop0": {
+      "scrollY": 0,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 198.64,
+        "bottom": 305.73,
+        "h": 107.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "57px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": 562.73,
+        "bottom": 90742.69,
+        "h": 90179.95,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 61085.06,
+        "bottom": 61465.11,
+        "h": 380.05,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": 603.9,
+        "bottom": 1039.5,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 61085.1,
+        "bottom": 61465.1,
+        "h": 380
+      },
+      "iw": 1280,
+      "ih": 900
+    },
+    "hcScroll1200": {
+      "scrollY": 1200,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 57,
+        "bottom": 164.09,
+        "h": 107.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "57px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": -637.27,
+        "bottom": 89542.69,
+        "h": 90179.95,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 59885.06,
+        "bottom": 60265.11,
+        "h": 380.05,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": -596.1,
+        "bottom": -160.5,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 59885.1,
+        "bottom": 60265.1,
+        "h": 380
+      },
+      "iw": 1280,
+      "ih": 900
+    },
+    "hcSearchInfo": {
+      "rect": {
+        "w": 728,
+        "h": 53.6,
+        "top": 69
+      },
+      "fontSize": "16px",
+      "padding": "13px 16px",
+      "placeholder": "Search by rule number or words — e.g. 195, zebra, clearway, amber",
+      "clientW": 726,
+      "scrollW": 726,
+      "value": ""
+    },
+    "hcSearchZebra": {
+      "count": "8 rules",
+      "cards": 8
+    },
+    "deepLink211": {
+      "scrollY": 60907,
+      "nav": {
+        "top": 0,
+        "bottom": 57,
+        "h": 57,
+        "position": "sticky",
+        "zIndex": "100",
+        "topCss": "0px",
+        "display": "block"
+      },
+      "progress": null,
+      "progressFill": null,
+      "search": {
+        "top": 57,
+        "bottom": 164.09,
+        "h": 107.09,
+        "position": "sticky",
+        "zIndex": "20",
+        "topCss": "57px",
+        "display": "block"
+      },
+      "quizTop": null,
+      "qcard": null,
+      "hcList": {
+        "top": -60344.27,
+        "bottom": 29835.69,
+        "h": 90179.95,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "block"
+      },
+      "rule": {
+        "top": 178.06,
+        "bottom": 558.11,
+        "h": 380.05,
+        "position": "static",
+        "zIndex": "auto",
+        "topCss": "auto",
+        "display": "inline-block"
+      },
+      "firstRule": {
+        "id": "rule-H1",
+        "top": -60303.1,
+        "bottom": -59867.5,
+        "text": "Rule H1\n          Hierarchy of Road User"
+      },
+      "rule211": {
+        "top": 178.1,
+        "bottom": 558.1,
+        "h": 380
+      },
+      "iw": 1280,
+      "ih": 900
+    },
+    "deepLinkFirstVisible": {
+      "count": 4,
+      "first": {
+        "id": "rule-210",
+        "top": -5.6
+      },
+      "hash": "#rule-211",
+      "scrollY": 60907
+    }
+  }
+}

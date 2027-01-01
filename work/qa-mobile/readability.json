@@ -1,0 +1,63 @@
+{
+  "placeholder": "Search by rule number or words — e.g. 195, zebra, clearway, amber",
+  "placeholderPx": 485,
+  "inputInnerPx": 322,
+  "placeholderClipped": true,
+  "inputBox": {
+    "w": 358,
+    "h": 53.6,
+    "font": "16px",
+    "lineHeight": "25.6px"
+  },
+  "meta": {
+    "w": 354,
+    "h": 68.5,
+    "scrollW": 354,
+    "clientW": 354,
+    "children": [
+      {
+        "text": "310 rules",
+        "x": 18,
+        "y": 352.9,
+        "w": 56,
+        "h": 21.5,
+        "right": 74
+      },
+      {
+        "text": "Official text: gov.uk/guidance/the-highway-code · OGL v3.0",
+        "x": 18,
+        "y": 378.4,
+        "w": 354,
+        "h": 43,
+        "right": 372
+      }
+    ]
+  },
+  "rulesCount": 310,
+  "overflowRules": [],
+  "worst": {
+    "over": 0
+  },
+  "longRule": [
+    {
+      "id": "rule-277",
+      "h": 2542.4,
+      "textLen": 2975
+    },
+    {
+      "id": "rule-98",
+      "h": 1649,
+      "textLen": 2396
+    },
+    {
+      "id": "rule-163",
+      "h": 1622,
+      "textLen": 2447
+    }
+  ],
+  "sampleCardWidth": 358,
+  "cardPadding": "14px",
+  "cardFont": "14.88px",
+  "lineHeight": "23.808px",
+  "bodyFontSize": "16px"
+}
