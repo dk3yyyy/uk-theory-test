@@ -29,7 +29,7 @@
       --ink-2: #1c2c44;
       --paper: #f7f5f0;
       --paper-2: #ffffff;
-      --brass: #a06f22;
+      --brass: #8a5c17;
       --brass-soft: #f0e6d5;
       --slate: #4d5d72;
       --line: #e2ddd3;
@@ -480,9 +480,10 @@
       themeIcon.innerHTML = dark ? ICON_SUN : ICON_MOON;
       btnTheme.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
     }
-    const savedDark = Storage.getSetting('darkMode');
+    const _rawState = (() => { try { return JSON.parse(localStorage.getItem('clearway_uk') || 'null'); } catch { return null; } })();
+    const _savedDark = (_rawState && _rawState.settings && typeof _rawState.settings.darkMode === 'boolean') ? _rawState.settings.darkMode : null;
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    applyTheme(savedDark !== null ? savedDark : prefersDark);
+    applyTheme(_savedDark !== null ? _savedDark : prefersDark);
     btnTheme.addEventListener('click', () => {
       const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
       applyTheme(!isDark);

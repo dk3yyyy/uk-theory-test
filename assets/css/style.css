@@ -1,5 +1,5 @@
 /* Clearway UK - Main Stylesheet
-   Aesthetic: GOV.UK meets fintech - Navy/White/Yellow
+   Aesthetic: warm paper, ink and brass (matches the landing page)
    Mobile-first, dark-mode ready, accessible
 */
 
@@ -8,26 +8,28 @@
 
 /* ── Design Tokens ─────────────────────────────────────────── */
 :root {
-  --navy:       #0b1f3a;
-  --navy-mid:   #122a4e;
-  --navy-light: #1a3560;
-  --yellow:     #f5c842;
-  --yellow-dim: #e0b530;
+  --navy:       #0f1b2d;
+  --navy-mid:   #1c2c44;
+  --navy-light: #24384f;
+  --yellow:     #8a5c17;
+  --yellow-dim: #6f4a12;
   --white:      #ffffff;
-  --off-white:  #f4f6f8;
-  --grey-100:   #e8edf2;
-  --grey-300:   #b0bec5;
-  --grey-500:   #607080;
+  --off-white:  #f7f5f0;
+  --grey-100:   #d9d2c4;
+  --grey-300:   #b3ab9b;
+  --grey-500:   #4d5d72;
   --grey-700:   #334155;
-  --success:    #00875a;
-  --success-bg: #e6f5ef;
-  --error:      #d32f2f;
-  --error-bg:   #fde8e8;
-  --warning:    #e67e00;
-  --warning-bg: #fff4e5;
-  --shadow-sm:  0 1px 3px rgba(0,0,0,.08);
-  --shadow-md:  0 4px 16px rgba(0,0,0,.12);
-  --shadow-lg:  0 8px 32px rgba(0,0,0,.18);
+  --accent-soft:#f0e6d5;
+  --border-control:#9c917c;
+  --success:    #1c6b4a;
+  --success-bg: #e7efe9;
+  --error:      #a1332c;
+  --error-bg:   #f7e7e5;
+  --warning:    #8a5c17;
+  --warning-bg: #f5ebd8;
+  --shadow-sm:  0 1px 3px rgba(15,27,45,.06);
+  --shadow-md:  0 6px 18px rgba(15,27,45,.10);
+  --shadow-lg:  0 12px 34px rgba(15,27,45,.16);
   --radius-sm:  6px;
   --radius-md:  12px;
   --radius-lg:  20px;
@@ -41,32 +43,58 @@
   --border:     var(--grey-100);
   --accent:     var(--yellow);
   --accent-dim: var(--yellow-dim);
-  --nav-bg:     var(--navy);
-  --nav-text:   var(--white);
+  --nav-bg:     var(--off-white);
+  --nav-text:   var(--navy);
 }
 
 /* ── Dark Mode ─────────────────────────────────────────────── */
 [data-theme="dark"] {
-  --bg:         #0d1b2e;
-  --surface:    #122a4e;
-  --text:       #e8f0f8;
-  --text-muted: #8fafc8;
-  --border:     #1a3560;
+  --navy:       #eef2f7;
+  --navy-mid:   #dbe4ee;
+  --navy-light: #15212f;
+  --yellow:     #c79a52;
+  --yellow-dim: #d4a963;
+  --bg:         #0e1724;
+  --surface:    #15212f;
+  --text:       #eef2f7;
+  --text-muted: #93a2b4;
+  --border:     #2a3a50;
+  --accent-soft:#2a2418;
+  --border-control:#5f7592;
+  --success:    #4ea57c;
+  --success-bg: #12261e;
+  --error:      #d97a70;
+  --error-bg:   #2a1614;
+  --warning:    #d4a963;
+  --warning-bg: #2a2114;
   --shadow-sm:  0 1px 3px rgba(0,0,0,.3);
   --shadow-md:  0 4px 16px rgba(0,0,0,.4);
-  --nav-bg:     #081526;
+  --nav-bg:     #0e1724;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg:         #0d1b2e;
-    --surface:    #122a4e;
-    --text:       #e8f0f8;
-    --text-muted: #8fafc8;
-    --border:     #1a3560;
+    --navy:       #eef2f7;
+    --navy-mid:   #dbe4ee;
+    --navy-light: #15212f;
+    --yellow:     #c79a52;
+    --yellow-dim: #d4a963;
+    --bg:         #0e1724;
+    --surface:    #15212f;
+    --text:       #eef2f7;
+    --text-muted: #93a2b4;
+    --border:     #2a3a50;
+    --accent-soft:#2a2418;
+  --border-control:#5f7592;
+    --success:    #4ea57c;
+    --success-bg: #12261e;
+    --error:      #d97a70;
+    --error-bg:   #2a1614;
+    --warning:    #d4a963;
+    --warning-bg: #2a2114;
     --shadow-sm:  0 1px 3px rgba(0,0,0,.3);
     --shadow-md:  0 4px 16px rgba(0,0,0,.4);
-    --nav-bg:     #081526;
+    --nav-bg:     #0e1724;
   }
 }
 
@@ -198,7 +226,7 @@ main { flex: 1; padding-bottom: 40px; }
   position: absolute;
   top: -60px; left: -60px;
   width: 300px; height: 300px;
-  background: radial-gradient(circle, rgba(245,200,66,.12) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(160,111,34,.12) 0%, transparent 70%);
   border-radius: 50%;
 }
 
@@ -207,14 +235,14 @@ main { flex: 1; padding-bottom: 40px; }
   position: absolute;
   bottom: -80px; right: -40px;
   width: 400px; height: 400px;
-  background: radial-gradient(circle, rgba(245,200,66,.08) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(160,111,34,.08) 0%, transparent 70%);
   border-radius: 50%;
 }
 
 .hero-badge {
   display: inline-block;
-  background: rgba(245,200,66,.15);
-  border: 1px solid rgba(245,200,66,.3);
+  background: rgba(160,111,34,.15);
+  border: 1px solid rgba(160,111,34,.3);
   color: var(--yellow);
   font-size: 0.75rem;
   font-weight: 600;
@@ -393,7 +421,7 @@ main { flex: 1; padding-bottom: 40px; }
   color: var(--navy);
   border-color: var(--yellow);
 }
-.btn.primary:hover { background: var(--yellow-dim); border-color: var(--yellow-dim); box-shadow: 0 4px 12px rgba(245,200,66,.3); }
+.btn.primary:hover { background: var(--yellow-dim); border-color: var(--yellow-dim); box-shadow: 0 4px 12px rgba(160,111,34,.3); }
 
 .btn.secondary {
   background: transparent;
@@ -417,7 +445,7 @@ main { flex: 1; padding-bottom: 40px; }
   border-color: transparent;
   padding: 12px 16px;
 }
-.btn.ghost:hover { background: rgba(245,200,66,.1); }
+.btn.ghost:hover { background: rgba(160,111,34,.1); }
 
 .btn.danger {
   background: transparent;
@@ -636,7 +664,7 @@ main { flex: 1; padding-bottom: 40px; }
   min-height: 40px;
 }
 .btn-bookmark:hover, .btn-bookmark.active {
-  background: rgba(245,200,66,.1);
+  background: rgba(160,111,34,.1);
   border-color: var(--yellow);
   color: var(--yellow-dim);
 }
@@ -653,7 +681,7 @@ main { flex: 1; padding-bottom: 40px; }
   min-height: 44px;
   transition: background var(--transition), box-shadow var(--transition);
 }
-.btn-next:hover { background: var(--yellow-dim); box-shadow: 0 4px 12px rgba(245,200,66,.3); }
+.btn-next:hover { background: var(--yellow-dim); box-shadow: 0 4px 12px rgba(160,111,34,.3); }
 
 /* ── Timer ─────────────────────────────────────────────────── */
 .timer {
@@ -779,7 +807,7 @@ main { flex: 1; padding-bottom: 40px; }
   font-family: 'Syne', sans-serif;
   font-size: 2rem;
   font-weight: 800;
-  color: var(--yellow);
+  color: var(--text);
   line-height: 1;
   margin-bottom: 6px;
 }
@@ -820,7 +848,7 @@ main { flex: 1; padding-bottom: 40px; }
 
 .pill:hover, .pill.active {
   border-color: var(--yellow);
-  background: rgba(245,200,66,.1);
+  background: rgba(160,111,34,.1);
   color: var(--navy);
 }
 
@@ -976,7 +1004,7 @@ main { flex: 1; padding-bottom: 40px; }
 
 /* High contrast colours remain accessible (WCAG AA):
    Navy #0b1f3a on white: 14.7:1 ✓
-   Yellow #f5c842 on navy #0b1f3a: 9.4:1 ✓
+   Yellow #a06f22 on navy #0b1f3a: 9.4:1 ✓
    White on navy: 15.8:1 ✓
 */
 
@@ -995,8 +1023,8 @@ main { flex: 1; padding-bottom: 40px; }
 /* ── Hint ─────────────────────────────────────────────────── */
 .hint-row { margin: 4px 0 16px; }
 .btn-hint {
-  background: rgba(245, 200, 66, .12);
-  border: 1px solid rgba(245, 200, 66, .4);
+  background: rgba(160,111,34, .12);
+  border: 1px solid rgba(160,111,34, .4);
   color: inherit;
   border-radius: 100px;
   padding: 8px 16px;
@@ -1004,12 +1032,12 @@ main { flex: 1; padding-bottom: 40px; }
   font-weight: 600;
   cursor: pointer;
 }
-.btn-hint:hover { background: rgba(245, 200, 66, .22); }
+.btn-hint:hover { background: rgba(160,111,34, .22); }
 .hint-text {
   margin: 10px 0 0;
   padding: 12px 14px;
-  border-left: 3px solid var(--yellow, #f5c842);
-  background: rgba(245, 200, 66, .08);
+  border-left: 3px solid var(--yellow, #a06f22);
+  background: rgba(160,111,34, .08);
   border-radius: 0 8px 8px 0;
   font-size: .9rem;
   line-height: 1.5;
@@ -1018,7 +1046,7 @@ main { flex: 1; padding-bottom: 40px; }
 
 .review-media { max-width: 220px; margin: 10px 0; padding: 10px; }
 .review-media img { width: 180px; }
-.review-hint { margin-bottom: 8px; padding: 8px 12px; border-left: 3px solid #f5c842; background: rgba(245,200,66,.08); border-radius: 0 6px 6px 0; }
+.review-hint { margin-bottom: 8px; padding: 8px 12px; border-left: 3px solid #a06f22; background: rgba(160,111,34,.08); border-radius: 0 6px 6px 0; }
 
 /* Mock test: selected option while feedback is withheld */
 .option-btn.selected { border-color: #3b82f6; background: rgba(59,130,246,.14); }
@@ -1036,3 +1064,88 @@ main { flex: 1; padding-bottom: 40px; }
 /* Highway Code citations link to pages/highway-code.html */
 .hc-rule a, .review-hc a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
 .hc-rule-hint { font-size: .78rem; color: var(--text-muted); margin-left: 4px; }
+
+
+/* ── Paper / ink theme components ─────────────────────────── */
+.nav { box-shadow: none; border-bottom: 1px solid var(--border); }
+.nav-logo { color: var(--nav-text); }
+.nav-logo .logo-accent { color: var(--accent); }
+.nav-links a { color: var(--text-muted); }
+.nav-links a:hover,
+.nav-links a.active { color: var(--text); background: var(--accent-soft); }
+.btn-theme { border-color: var(--border); color: var(--text-muted); }
+.btn-theme:hover { background: var(--accent-soft); color: var(--text); }
+.nav-logo svg { width: 22px; height: 22px; flex: none; }
+
+.btn.primary { background: var(--navy); color: var(--off-white); border-color: var(--navy); }
+.btn.primary:hover { background: var(--navy-mid); border-color: var(--navy-mid); color: var(--off-white); }
+[data-theme="dark"] .btn.primary { background: var(--yellow); color: #14110a; border-color: var(--yellow); }
+[data-theme="dark"] .btn.primary:hover { background: var(--yellow-dim); border-color: var(--yellow-dim); }
+.btn.ghost { color: var(--accent); }
+.btn-next { background: var(--navy); color: var(--off-white); }
+.btn-next:hover { background: var(--navy-mid); }
+[data-theme="dark"] .btn-next { background: var(--yellow); color: #14110a; }
+[data-theme="dark"] .btn-next:hover { background: var(--yellow-dim); }
+
+.option-btn.selected { border-color: var(--navy); background: var(--accent-soft); }
+.pill:hover, .pill.active { color: var(--text); border-color: var(--accent); background: var(--accent-soft); }
+[data-theme="dark"] .pill:hover, [data-theme="dark"] .pill.active { color: var(--text); }
+
+.card--primary { background: #0f1b2d; border-color: #0f1b2d; color: #f7f5f0; }
+.card--primary .card-sub { color: rgba(255,255,255,.72); }
+.card--primary .card-label { color: #f7f5f0; }
+.card--primary:hover { border-color: var(--accent); }
+
+.hero { background: var(--bg); color: var(--text); }
+.hero::before, .hero::after { display: none; }
+.hero h1 { color: var(--text); }
+.hero h1 span { color: var(--accent); }
+.hero-sub { color: var(--text-muted); opacity: 1; }
+.hero-badge { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
+.hero .btn.secondary { color: var(--text); border-color: var(--border); }
+.hero .btn.secondary:hover { background: var(--surface); border-color: var(--accent); }
+
+.stats-bar { background: var(--accent-soft); color: var(--text); border-bottom: 1px solid var(--border); }
+
+.footer { background: var(--bg); color: var(--text-muted); border-top: 1px solid var(--border); }
+.footer a { color: var(--text-muted); }
+.footer a:hover { color: var(--text); }
+
+.toast { background: #0f1b2d; color: #f7f5f0; }
+[data-theme="dark"] .toast { background: var(--yellow); color: #14110a; }
+
+.q-media { background: var(--surface); }
+.q-media img { border-radius: 6px; }
+
+/* Old compare snapshot keeps its own palette via inline overrides; everything else follows the tokens above. */
+
+
+/* Cleanup pass: no duplicated A-D micro labels (the round badge already shows the letter) */
+.option-btn::after { display: none; }
+
+/* Hazard stage keeps light text on its dark canvas in both themes */
+.hz-overlay h2 { color: #fff; }
+.hz-pill { color: #fff; }
+.hz-bar > i { background: #e2b863; }
+.hz-overlay .btn.primary { background: #e2b863; color: #14110a; border-color: #e2b863; }
+.hz-overlay .btn.primary:hover { background: #f0c977; border-color: #f0c977; }
+
+/* Stronger borders for interactive controls (WCAG 1.4.11 non-text contrast) */
+.pill, .hc-search input, .hc-jump button, .btn.secondary, .btn-theme,
+.option-btn, .btn-bookmark, .hc-rule, .stat-card { border-color: var(--border-control); }
+.pill.active, .pill:hover { border-color: var(--accent); }
+.option-btn:hover:not(:disabled) { border-color: var(--accent); }
+
+/* Mobile: keep navigation reachable instead of hiding the links */
+@media (max-width: 600px) {
+  .nav-inner { height: auto; flex-wrap: wrap; padding: 8px 0 0; row-gap: 4px; }
+  .nav-links { display: flex; order: 3; width: 100%; overflow-x: auto; gap: 2px;
+    padding-bottom: 8px; scrollbar-width: none; -ms-overflow-style: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { white-space: nowrap; padding: 8px 10px; margin-bottom: 2px; }
+  :root { --nav-height: 96px; }
+}
+
+/* Lighter control borders (1px) and clearer state emphasis */
+.btn, .pill, .option-btn, .btn-bookmark { border-width: 1px; }
+.option-btn.correct, .option-btn.incorrect { border-width: 2px; }

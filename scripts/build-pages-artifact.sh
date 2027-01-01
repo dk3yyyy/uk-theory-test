@@ -12,8 +12,8 @@ esac
 rm -rf "$output"
 mkdir -p "$output/data"
 
-cp index.html index.compare.html manifest.json sw.js favicon.svg preview.svg robots.txt sitemap.xml _headers "$output/"
-cp -R assets pages compare "$output/"
+cp index.html manifest.json sw.js favicon.svg preview.svg robots.txt sitemap.xml _headers "$output/"
+cp -R assets pages "$output/"
 cp data/questions.js data/questions.json data/highway-code.js data/highway-code.json "$output/data/"
 printf '' > "$output/.nojekyll"
 

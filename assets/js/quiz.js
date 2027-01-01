@@ -113,7 +113,7 @@ class QuizSession {
     return {
       current: this.currentIndex + 1,
       total: this.questions.length,
-      pct: Math.round(((this.currentIndex) / this.questions.length) * 100)
+      pct: Math.round(((this.currentIndex + 1) / this.questions.length) * 100)
     };
   }
 
