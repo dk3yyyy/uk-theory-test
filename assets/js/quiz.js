@@ -246,7 +246,7 @@ function renderQuestion(session, container) {
     </div>
     <div class="question-card">
       ${q.image ? `<figure class="q-media"><img src="../${q.image}" alt="${q.imageAlt || 'Road sign or road marking'}"></figure>` : ''}
-      <p class="question-text">${q.question}</p>
+      <h2 class="question-text" tabindex="-1">${q.question}</h2>
       ${(q.hint && session.mode !== 'mock') ? `
       <div class="hint-row">
         <button class="btn-hint" id="btn-hint" type="button" aria-expanded="false">💡 Need a hint?</button>
@@ -254,16 +254,16 @@ function renderQuestion(session, container) {
       </div>` : ''}
       <div class="options-grid" id="options-grid">
         ${q.options.map((opt, i) => `
-          <button class="option-btn" data-letter="${['A','B','C','D'][i]}" aria-label="Option ${['A','B','C','D'][i]}">
+          <button class="option-btn" type="button" data-letter="${['A','B','C','D'][i]}">
             <span class="option-letter">${['A','B','C','D'][i]}</span>
             <span class="option-text">${opt.replace(/^[A-D]\.\s*/, '')}</span>
           </button>
         `).join('')}
       </div>
     </div>
-    <div class="explanation-panel hidden" id="explanation-panel">
+    <div class="explanation-panel hidden" id="explanation-panel" tabindex="-1">
       <div class="explanation-inner">
-        <div class="explanation-result" id="explanation-result"></div>
+        <div class="explanation-result" id="explanation-result" role="status" aria-live="polite"></div>
         <p class="explanation-text">${q.explanation}</p>
         ${q.hcRule ? hcRuleNote(q.hcRule) : ''}
         <div class="explanation-actions">
@@ -291,10 +291,8 @@ function showAnswer(session, chosen, container) {
     const letter = btn.dataset.letter;
     if (letter === q.correct) {
       btn.classList.add('correct');
-      btn.setAttribute('aria-label', `${letter} - Correct answer`);
     } else if (letter === chosen && !isCorrect) {
       btn.classList.add('incorrect');
-      btn.setAttribute('aria-label', `${letter} - Incorrect`);
     }
   });
 
@@ -313,8 +311,11 @@ function showAnswer(session, chosen, container) {
     updateBookmarkButton(bookmarkBtn, q.id);
   });
 
-  // Slide up panel
-  requestAnimationFrame(() => panel.classList.add('visible'));
+  // Slide up panel, then move focus so screen readers read the feedback
+  requestAnimationFrame(() => {
+    panel.classList.add('visible');
+    panel.focus({ preventScroll: false });
+  });
 }
 
 function updateBookmarkButton(btn, questionId) {

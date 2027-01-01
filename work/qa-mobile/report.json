@@ -1,0 +1,91 @@
+{
+  "passed": [
+    "Horizontal overflow: documentElement.scrollWidth - innerWidth = 0 for all 8 pages at 390x844, 768x1024 and 1280x900 in both light and dark (layout.json; 48 measurements), plus the fully rendered results page at all three widths (results-live.json). Dashboard's 407.6px table is clipped inside an overflow-x:auto wrapper and does not widen the document (390/390 at 390).",
+    "Mobile two-row nav at 390: categories, hazard and highway-code render all four links in the second row (nav height 90.6px; links 59x34, 93x34, 77x34, 115x34; .nav-links scrollWidth=clientWidth=358, all within the viewport, nothing clipped). Dashboard has 3 links and results none (see bugs).",
+    "Landing at 390: .lp-links is display:none (0 visible) as permitted; navigation remains available through hero links 'Start a mock test' (202x52), 'Practise by topic' (174x52), 'Try hazard perception practice' and cards/footer (Progress, Highway Code). Brand + 40x40 theme toggle fit; no overflow.",
+    "Quiz/hazard nav sanity: quiz nav is 53px with logo + timer + theme toggle (no wrap/overlap, 0 overflow); hazard has the four nav links fitting in one row with 0 overflow; neither clips at 390.",
+    "Highway Code sticky search: measured at scrollY 1200, nav bottom 90.59 vs .hc-search top 91 at 390 (0.41px), and 57/57 at 768 and 1280; no page text is visible between them while scrolling (sticky.json).",
+    "Deep link #rule-211: at 390 Rule 211 top is 258.7 with sticky search bottom 245.1 (first rule below the header), scrollY 90,888; at 768/1280 top 178.5 vs search bottom 164.09. It remains correct after back/forward and offline (sticky.json, history.json, sw2.json offlineDeepLink211).",
+    "Sign images: all 31 SVGs loaded with naturalWidth>0 at both 390x844 and 1280x900; landing hero speed-limit-70.svg displayed at 104x104 (natural 150x150) fully in view (right 247 at 390, 974.3 at 1280) with 0 overflow; all 31 sign files are in the SW cache (images.json).",
+    "Highway Code readability at 390: 310 rule cards, zero card/paragraph horizontal overflow; longest rule-277 is 2542.4px tall and wraps; body text 14.88px / 23.8px line-height; cards 358px wide with 14px padding; meta line (68.5px high) wraps to 2 lines within 354px; search input font-size 16px (readability.json).",
+    "Search/section jump behaviour: typing 'zebra' returns 8 rules; count updates; empty query restores 310 (sticky.json hcSearchZebra). Search field is 358x53.6 and option buttons 356x66 (pass 44x44).",
+    "Service worker install: fresh profile, page load -> navigator.serviceWorker.ready resolves, controller=true, one cache 'clearway-v18' with 54 entries (6 pages + index/base, style.css, 3 self-hosted fonts, data files, 31 sign SVGs, icons/manifest, preview/favicon). Offline fetch probe returns '503 Offline' (sw2.json).",
+    "Offline home reload: cached landing page renders with styles and hero sign (naturalWidth 150); offline bare pages/quiz.html loads a real quiz question; never-visited pages/highway-code.html loads all 310 rules and #rule-211 works at top 258.7 (sw2.json).",
+    "Offline method: offline was enforced by reusing the cached profile in a browser launched behind a dead proxy (fetch probe 503 Offline); CDP Network.emulateNetworkConditions did not actually block requests in this headless_shell build (fetch still returned 200), so proxy blocking was used.",
+    "Back/forward: home -> categories -> quiz, back/back/forward/forward all restore the correct URL, title and page; back from results restores the quiz; back to highway-code#rule-211 restores hash, scrollY 90,888 and Rule 211 at 258.7 (history.json). The quiz restarts with a fresh question on history restore; no broken page.",
+    "Manifest basics: /manifest.json returns 200 and parses; name 'Clearway UK', short_name 'Clearway', start_url /uk-theory-test/, scope /uk-theory-test/, display standalone; icon-192.png (192x192, 810 B) and icon-512.png (512x512, 4106 B) return 200; preview.svg returns 200. Page theme-color metas are correct paper/dark on all pages (manifest-live.json).",
+    "Theme toggle: toggles on every page at all viewports and persists across navigation; light and dark both have 0 horizontal overflow and the dark landing renders legibly (layout.json; shots/390-home-dark.png)."
+  ],
+  "bugs": [
+    {
+      "page": "pages/quiz.html?mode=mock (offline)",
+      "viewport": "390x844 (viewport-independent)",
+      "severity": "High",
+      "issue": "Offline navigation to the primary Mock Test URL (also the manifest 'Mock Test' shortcut) misses the precache and serves the cached landing page at the quiz URL; the mock test never starts. The service worker's exact-match caches.match(request) fails on ?mode=mock, then falls back to index.html.",
+      "evidence": "work/qa-mobile/sw2.json -> offlineQuizMock: URL https://dk3yyyy.github.io/uk-theory-test/pages/quiz.html?mode=mock, title 'Clearway UK - Free UK Driving Theory Test Practice', .lp-hero=true, #quiz-area=false. Cache clearway-v18 has 54 entries but hasQuizQuery=false. Offline fetch probe returned '503 Offline'. Control: pages/quiz.html without a query loads the real quiz offline (offlineQuizBare, quiz=true). Screenshot shots/offline-proxy-quiz-mock-390.png."
+    },
+    {
+      "page": "pages/quiz.html?mode=mock (offline fallback document)",
+      "viewport": "390x844",
+      "severity": "High",
+      "issue": "The offline fallback index.html is served at the requested nested URL, so every relative asset and link resolves under /pages/: style.css fails to load, the hero sign is broken, and every site link points to /pages/pages/... (dead). Unknown URLs also return this broken landing page with HTTP 200 instead of a 404/offline page.",
+      "evidence": "work/qa-mobile/offline-fallback-dom.json: URL .../pages/quiz.html?mode=mock; resolved stylesheet .../pages/assets/css/style.css -> 'ERR'; computed body font-family 'Times New Roman'; .lp-sample-sign img naturalWidth=0; anchors resolve to .../pages/pages/categories.html etc. work/qa-mobile/sw2.json offline404 shows the same landing page at /pages/does-not-exist.html. Screenshot shots/offline-fallback-home-at-quiz-url-390.png."
+    },
+    {
+      "page": "pages/quiz.html (quiz shell, light/dark)",
+      "viewport": "390x844",
+      "severity": "Medium",
+      "issue": "Quiz sticky progress bar is detached from the sticky nav by 43px on mobile: quiz.html hardcodes --nav-height:96px at <=600px while the quiz nav (no nav links) is 53px tall. Measured .sticky-progress top is 96px vs nav bottom 53px; scrolled quiz content is visible in that band (elementFromPoint at y=85 returns question content).",
+      "evidence": "work/qa-mobile/sticky.json 390x844 quizTop0 and quizScroll700: nav bottom=53, .sticky-progress top=96 (topCss 96px, height 6). At 768x1024 and 1280x900 nav bottom=57 and progress top=57. Screenshot shots/quiz-gap-scrolled-390.png; same 43px gap exists at scrollY 0 (shots/390-quiz-practice-light.png)."
+    },
+    {
+      "page": "pages/dashboard.html",
+      "viewport": "390x844 (also 768x1024, 1280x900)",
+      "severity": "Low",
+      "issue": "Dashboard two-row nav is incomplete: it shows only Home, Categories and Progress. The Highway Code link is missing, unlike the other older pages which have all four links.",
+      "evidence": "work/qa-mobile/layout.json 390x844 dashboard nav links = Home 59x34, Categories 93x34, Progress 77x34 (no Highway Code); categories, hazard and highway-code each have 4 links. pages/dashboard.html .nav-links contains three <li> items."
+    },
+    {
+      "page": "pages/results.html",
+      "viewport": "390x844 (also 768x1024, 1280x900)",
+      "severity": "Low",
+      "issue": "Results page has no second-row nav links at all: its nav is brand logo + theme toggle only (nav height 53px), so the required Home/Categories/Progress/Highway Code row is absent. Navigation off the page is limited to the Home/Retry action buttons and logo.",
+      "evidence": "work/qa-mobile/results-live.json: fully rendered results page (h1 \"Don't give up!\") navH=53 and navLinks=[] at 390, 768 and 1280; layout.json agrees. Screenshot shots/390-results-live-390.png."
+    },
+    {
+      "page": "site-wide controls (home, categories, quiz, highway-code, results, dashboard)",
+      "viewport": "390x844, 768x1024, 1280x900",
+      "severity": "Low",
+      "issue": "Many touch targets miss the requested 44x44: inner-page nav links are 34px tall (e.g. Home 59x34), filter pills 36px, Highway Code jump chips 37px, landing theme toggle 40x40, quiz Quit 36px and Need a hint? 40px; landing .lp-links are only 20px tall at 768/1280. All requested controls clear the 24px floor except landing .lp-links (20px); 310 'Read this rule on GOV.UK' links are ~156x17 and dashboard category links 18px high.",
+      "evidence": "work/qa-mobile/layout.json 390x844: categories nav links 59x34, 93x34, 77x34, 115x34; pills 51x36 to 164x36; .hc-jump button 104x37; home .lp-theme 40x40; quiz btn-quit 64x36, btn-hint 139x40; 768/1280 home .lp-links 59x20 to 129x20; highway-code .hc-official 155.5x17 (x310), dashboard table links 18px. Controls that pass: option buttons 356x66, search input 358x53.6."
+    },
+    {
+      "page": "pages/highway-code.html",
+      "viewport": "390x844",
+      "severity": "Low",
+      "issue": "Search placeholder is clipped at 390: the full hint 'Search by rule number or words — e.g. 195, zebra, clearway, amber' measures 484px but the input offers 322px of inner width, so it renders only through 'e.g. 195' (no ellipsis); the example terms zebra/clearway/amber are hidden.",
+      "evidence": "work/qa-mobile/readability.json: placeholderPx=484, inputInnerPx=322, placeholderClipped=true, inputBox 358x53.6 at 16px. Screenshots shots/390-highway-code-light.png and shots/sticky-hc-390x844.png show text ending at '195'. At 768 inner width is 694px so the full placeholder fits."
+    },
+    {
+      "page": "pages/highway-code.html (sticky header)",
+      "viewport": "390x844",
+      "severity": "Low",
+      "issue": "The sticky search block also pins the count/meta line: .hc-search is 154px tall at 390, so together with the 90.6px nav it occupies about 245px (29% of the 844px viewport) for the whole scroll. The search input itself is only 53.6px tall.",
+      "evidence": "work/qa-mobile/sticky.json hcScroll1200.search height=154.09, nav bottom=90.59; work/qa-mobile/readability.json .hc-meta height=68.5 and wraps to 2 lines at 390. Sticky positioning itself is flush (nav bottom 90.59 vs search top 91; 57/57 at 768 and 1280). Screenshot shots/sticky-hc-390x844.png."
+    },
+    {
+      "page": "manifest.json",
+      "viewport": "all",
+      "severity": "Low",
+      "issue": "Manifest carries stale PWA theming and an invalid-size maskable icon: theme_color is #10B981 (emerald) and background_color #0f172a, while the page theme-color metas are now #f7f5f0 / #0e1724; preview.svg is declared 512x512 'any maskable' but its actual viewBox is 1280x640 (non-square).",
+      "evidence": "work/qa-mobile/manifest-live.json: name Clearway UK, short_name Clearway, start_url /uk-theory-test/, display standalone; preview.svg declared sizes 512x512 / type image/svg+xml / purpose 'any maskable', actual viewBox '0 0 1280 640'; icon-192.png is 192x192 and icon-512.png 512x512 (both HTTP 200). All pages' meta theme-color = #f7f5f0 (light) / #0e1724 (dark)."
+    },
+    {
+      "page": "pages/highway-code.html (direct first load)",
+      "viewport": "390x844",
+      "severity": "Low",
+      "issue": "The service worker is registered only by index.html. A first visit that lands directly on a subpage (tested pages/highway-code.html) leaves 0 service-worker registrations, 0 caches and no controller, so offline support is unavailable until the user visits the landing page.",
+      "evidence": "work/qa-mobile/deeplink-first-sw.json: URL .../pages/highway-code.html, regs=0, caches=[], controller=false after load. Source: only index.html calls navigator.serviceWorker.register('./sw.js') (index.html:510)."
+    }
+  ]
+}

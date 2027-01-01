@@ -1,6 +1,6 @@
 {
   "placeholder": "Search by rule number or words — e.g. 195, zebra, clearway, amber",
-  "placeholderPx": 484,
+  "placeholderPx": 489,
   "inputInnerPx": 322,
   "placeholderClipped": true,
   "inputBox": {
@@ -19,9 +19,9 @@
         "text": "310 rules",
         "x": 18,
         "y": 352.9,
-        "w": 57,
+        "w": 55,
         "h": 21.5,
-        "right": 75
+        "right": 73
       },
       {
         "text": "Official text: gov.uk/guidance/the-highway-code · OGL v3.0",
@@ -46,12 +46,12 @@
     },
     {
       "id": "rule-98",
-      "h": 1649,
+      "h": 1602.1,
       "textLen": 2396
     },
     {
       "id": "rule-163",
-      "h": 1622,
+      "h": 1598.9,
       "textLen": 2447
     }
   ],

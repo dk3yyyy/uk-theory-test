@@ -99,7 +99,7 @@
     }
     .lp-theme:hover { color: var(--ink); border-color: var(--brass); }
     .lp-theme svg { width: 19px; height: 19px; }
-    .lp-theme { border-color: #cfc8ba; }
+    .lp-theme { border-color: var(--border-control); }
 
     /* Hero: split */
     .lp-hero {
@@ -136,7 +136,7 @@
     .lp-btn--primary:hover { background: #1b2d47; }
     html[data-theme="dark"] .lp-btn--primary { background: var(--brass); color: #14110a; }
     html[data-theme="dark"] .lp-btn--primary:hover { background: #d4a963; }
-    .lp-btn--quiet { color: var(--ink); border-color: #bfb8aa; }
+    .lp-btn--quiet { color: var(--ink); border-color: var(--border-control); }
     .lp-btn--quiet:hover { border-color: var(--brass); }
     .lp-btn svg { width: 16px; height: 16px; }
     .lp-tertiary {
@@ -230,12 +230,13 @@
     @media (min-width: 960px) {
       .lp-card--wide { grid-column: 1 / -1; }
     }
-    .lp-card--mock { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-    .lp-card--mock h3 { color: var(--paper); }
-    .lp-card--mock:hover { border-color: var(--brass); }
+    .lp-card--mock { background: #0f1b2d; border-color: #0f1b2d; color: #f7f5f0; }
+    .lp-card--mock h3 { color: #f7f5f0; }
+    .lp-card--mock:hover { border-color: #c79a52; }
+    .lp-card--mock:hover .go { color: #f7f5f0; }
     .lp-card--mock p { color: #c2cddb; }
-    .lp-card--mock .k { color: var(--mark); }
-    .lp-card--mock .go { color: var(--mark); font-weight: 600; }
+    .lp-card--mock .k { color: #e2b863; }
+    .lp-card--mock .go { color: #e2b863; font-weight: 600; }
     .lp-card--mock .go svg { width: 16px; height: 16px; }
 
     .lp-rules { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
@@ -294,14 +295,14 @@
         </svg>
         <span>Clear<em>way</em> UK</span>
       </a>
-      <ul class="lp-links">
+      <nav aria-label="Main"><ul class="lp-links">
         <li><a href="pages/categories.html">Practice</a></li>
         <li><a href="pages/hazard.html">Hazard perception</a></li>
         <li><a href="pages/dashboard.html">Progress</a></li>
         <li><a href="pages/highway-code.html">Highway Code</a></li>
-      </ul>
+      </ul></nav>
       <div class="lp-actions">
-        <button class="lp-theme" id="btn-theme" aria-label="Switch colour theme" title="Switch colour theme">
+        <button type="button" class="lp-theme" id="btn-theme" aria-label="Switch colour theme" title="Switch colour theme">
           <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
             <path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>
           </svg>

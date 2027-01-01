@@ -1,0 +1,182 @@
+{
+ "total": 335,
+ "emptyHcRule": [
+  "Q061",
+  "Q074",
+  "Q076",
+  "Q080",
+  "Q117",
+  "Q128",
+  "Q208",
+  "Q224"
+ ],
+ "emptyCount": 8,
+ "nonNumericLabels": [
+  {
+   "id": "Q185",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q189",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q196",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q205",
+   "hcRule": "Annex 3"
+  },
+  {
+   "id": "Q211",
+   "hcRule": "Annex 5"
+  },
+  {
+   "id": "Q212",
+   "hcRule": "Annex 3"
+  },
+  {
+   "id": "Q216",
+   "hcRule": "Annex 3"
+  },
+  {
+   "id": "Q220",
+   "hcRule": "Annex 5"
+  },
+  {
+   "id": "Q221",
+   "hcRule": "Annex 3"
+  },
+  {
+   "id": "Q223",
+   "hcRule": "Annex 3"
+  },
+  {
+   "id": "Q305",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q306",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q307",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q308",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q309",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q310",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q311",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q312",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q313",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q314",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q315",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q316",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q317",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q318",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q319",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q320",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q321",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q322",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q323",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q324",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q325",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q326",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q327",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q328",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q329",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q330",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q331",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q332",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q333",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q334",
+   "hcRule": "Traffic signs"
+  },
+  {
+   "id": "Q335",
+   "hcRule": "Traffic signs"
+  }
+ ],
+ "nonNumericCount": 41,
+ "linkable": 286
+}

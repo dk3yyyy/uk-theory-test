@@ -2,7 +2,7 @@
 {"id": "Q104", "hint": "Rule 221: a long vehicle follows a tighter curve than its cab, so do not nip alongside as it turns."}
 {"id": "Q105", "hint": "Rule 219: never cross a red light to make way, the law still applies while you wait for green."}
 {"id": "Q106", "hint": "Rule 222: think about keeping back so you can see past a large vehicle and its driver can see you."}
-{"id": "Q107", "hint": "Rule 220: amber beacons mark vehicles that move slowly or stop often."}
+{"id": "Q107", "hint": "Rule 225: flashing amber beacons warn of a slow-moving or stationary vehicle, so approach with caution."}
 {"id": "Q108", "hint": "Rule 163: an overtake is only finished when you have cleared the whole vehicle, not just its cab."}
 {"id": "Q109", "hint": "Rule 219: blue beacons on their own mark an emergency vehicle, so assume it is responding and give it room."}
 {"id": "Q110", "hint": "Think about kinetic energy: braking distance grows with mass, so a loaded lorry needs far more road to stop."}
@@ -43,7 +43,7 @@
 {"id": "Q145", "hint": "Rule 100: there is a narrow exemption for repeated short-hop delivery stops, and only for those hops."}
 {"id": "Q146", "hint": "Rule 97: side bags fire from the door or seat edge, so avoid sitting hard against that side panel."}
 {"id": "Q147", "hint": "Rule 97: check the buckle latches, the webbing is sound and the belt retracts freely before setting off."}
-{"id": "Q148", "hint": "Rule 102: taxis have a limited exemption when a suitable seat is not on board, with age and seating conditions."}
+{"id": "Q148", "hint": "Rule 99: taxis have a limited exemption when a suitable seat is not on board - the child must sit in the rear and an adult belt may be used from age 3."}
 {"id": "Q149", "hint": "Rule 97: a restraint set too low pivots at the neck instead of supporting the skull, so raise it to suit."}
 {"id": "Q150", "hint": "From 14 upward the person belting up carries the offence themselves, not the person behind the wheel."}
 {"id": "Q151", "hint": "Rule 97: bags inflate explosively in milliseconds, so sitting near the wheel or slumped sideways can cause injury."}
@@ -72,7 +72,7 @@
 {"id": "Q174", "hint": "Rule 187: every UK roundabout, including the mini ones, runs the same way round, unlike mainland Europe."}
 {"id": "Q175", "hint": "Passing driver side to driver side keeps both of you able to see the traffic coming the other way."}
 {"id": "Q176", "hint": "Rule 124: a dual carriageway carries the higher national figure for cars unless signs show a lower one."}
-{"id": "Q177", "hint": "Rule 261: plan ahead and move left early, letting the countdown markers confirm your exit rather than start it."}
+{"id": "Q177", "hint": "Rule 273: plan ahead and move into the left lane well before your exit - the countdown markers confirm it, they don't start it."}
 {"id": "Q178", "hint": "Rule 172: only emerge when you are certain the gap lets you clear the junction completely, not merely enter it."}
 {"id": "Q179", "hint": "Rule 186: going straight on normally uses the left-hand lane unless signs or markings direct otherwise."}
 {"id": "Q180", "hint": "Rule 124: a few mph over shortens your stopping margin and is still an endorsable offence, not a rounding error."}
@@ -83,7 +83,7 @@
 {"id": "Q185", "hint": "A blue circle gives a positive instruction, so the arrow shows the only direction you may take at the junction."}
 {"id": "Q186", "hint": "Sign background colour follows the road class, and motorways have a colour of their own."}
 {"id": "Q187", "hint": "Rule 174: the yellow box exists to stop junction blocking, so only commit when the road beyond has room."}
-{"id": "Q188", "hint": "Rule 195: a figure carrying a flag warns of a patrol that can stop traffic, and their sign must be obeyed."}
+{"id": "Q188", "hint": "Rule 210: you MUST stop when a school crossing patrol shows a 'Stop for children' sign."}
 {"id": "Q189", "hint": "Think about which prohibition is shown by a red-ringed sign carrying two vehicles side by side."}
 {"id": "Q190", "hint": "Rule 191: keep the zigzag markings clear of parked cars so drivers and pedestrians can see each other."}
 {"id": "Q191", "hint": "Sign colour is the clue here: brown panels point to leisure and heritage, whatever the symbol shows."}

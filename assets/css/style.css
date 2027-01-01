@@ -52,7 +52,7 @@
   --grey-500:   #4d5d72;
   --grey-700:   #334155;
   --accent-soft:#f0e6d5;
-  --border-control:#9c917c;
+  --border-control:#857a66;
   --success:    #1c6b4a;
   --success-bg: #e7efe9;
   --error:      #a1332c;
@@ -579,8 +579,9 @@ main { flex: 1; padding-bottom: 40px; }
   font-size: 0.875rem;
   flex-shrink: 0;
   transition: background var(--transition), color var(--transition);
-  color: var(--text-muted);
+  color: #354254;
 }
+html[data-theme="dark"] .option-letter { color: #d3dce8; }
 
 .option-btn.correct {
   border-color: var(--success);
@@ -892,6 +893,7 @@ main { flex: 1; padding-bottom: 40px; }
 /* ── Modal ─────────────────────────────────────────────────── */
 .modal-overlay {
   position: fixed;
+  visibility: hidden;
   inset: 0;
   background: rgba(0,0,0,.5);
   display: flex;
@@ -904,7 +906,7 @@ main { flex: 1; padding-bottom: 40px; }
   transition: opacity var(--transition);
 }
 
-.modal-overlay.show { opacity: 1; pointer-events: all; }
+.modal-overlay.show { opacity: 1; pointer-events: all; visibility: visible; }
 
 .modal {
   background: var(--surface);
@@ -1027,8 +1029,20 @@ main { flex: 1; padding-bottom: 40px; }
 :focus-visible {
   outline: 3px solid var(--yellow);
   outline-offset: 2px;
-  border-radius: 2px;
 }
+
+/* Native controls follow the theme (scrollbars, form chrome) */
+html { color-scheme: light; }
+html[data-theme="dark"] { color-scheme: dark; }
+
+/* Programmatic focus targets (question heading, feedback panel) */
+.question-text:focus, .explanation-panel:focus { outline: none; }
+
+/* Dark theme: tinted status badges need ink text for 4.5:1 */
+html[data-theme="dark"] .option-btn.correct .option-letter,
+html[data-theme="dark"] .option-btn.incorrect .option-letter,
+html[data-theme="dark"] .review-option.opt-correct .opt-letter,
+html[data-theme="dark"] .review-option.opt-incorrect .opt-letter { color: #14110a; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
@@ -1163,8 +1177,12 @@ main { flex: 1; padding-bottom: 40px; }
 .hz-overlay .btn.primary:hover { background: #f0c977; border-color: #f0c977; }
 
 /* Stronger borders for interactive controls (WCAG 1.4.11 non-text contrast) */
-.pill, .hc-search input, .hc-jump button, .btn.secondary, .btn-theme,
-.option-btn, .btn-bookmark, .hc-rule, .stat-card { border-color: var(--border-control); }
+.pill, .btn.secondary, .btn-theme, .option-btn, .btn-bookmark, .hc-rule, .stat-card {
+  border-color: var(--border-control);
+}
+.hc-search input, .hc-jump button { border-color: var(--border-control); }
+.hc-search input::placeholder { color: var(--text-muted); opacity: 1; }
+input::placeholder, textarea::placeholder { opacity: 1; }
 .pill.active, .pill:hover { border-color: var(--accent); }
 .option-btn:hover:not(:disabled) { border-color: var(--accent); }
 

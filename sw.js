@@ -1,7 +1,7 @@
 // Clearway UK - Service Worker
 // Cache-first for the app shell, sign images and question data.
 
-const CACHE_NAME = 'clearway-v19';
+const CACHE_NAME = 'clearway-v20';
 const BASE = '/uk-theory-test/';
 
 const APP_SHELL = [

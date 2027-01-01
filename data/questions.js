@@ -9,12 +9,12 @@ const QUESTIONS = [
   "subcategory": "observation",
   "question": "You are driving on a busy road and your mobile phone rings. What should you do?",
   "options": [
-   "A. Answer it quickly and keep driving",
-   "B. Pull over safely before answering",
+   "A. Pull over safely before answering",
+   "B. Answer it quickly and keep driving",
    "C. Use loudspeaker so both hands stay on wheel",
    "D. Slow down and answer if it's urgent"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "You must not use a hand-held phone while driving. Pull over in a safe place before using your phone. Hands-free is legal but can still be a distraction.",
   "hcRule": "Rule 149",
@@ -47,10 +47,10 @@ const QUESTIONS = [
   "options": [
    "A. Open a window and continue",
    "B. Turn up the radio",
-   "C. Stop at the next services and rest",
-   "D. Drink a can of energy drink and continue"
+   "C. Drink a can of energy drink and continue",
+   "D. Stop at the next services and rest"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "If you feel tired, you should stop at a safe place and rest. Opening a window or loud music offer only very brief relief and are not safe solutions.",
   "hcRule": "Rule 91",
@@ -65,10 +65,10 @@ const QUESTIONS = [
   "options": [
    "A. Sound your horn",
    "B. Brake sharply",
-   "C. Check your mirrors",
-   "D. Indicate and move to the side"
+   "C. Indicate and move to the side",
+   "D. Check your mirrors"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "The Mirror-Signal-Manoeuvre routine requires you to check mirrors before braking or changing course, so you know what is happening behind you before reacting.",
   "hcRule": "Rule 161",
@@ -82,11 +82,11 @@ const QUESTIONS = [
   "question": "Which of the following is the MOST dangerous distraction while driving?",
   "options": [
    "A. Listening to the radio",
-   "B. Reading a text message on a hand-held phone",
-   "C. Having a passenger in the car",
+   "B. Having a passenger in the car",
+   "C. Reading a text message on a hand-held phone",
    "D. Eating a snack at a red light"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Using a hand-held phone to read or send messages is illegal and one of the most dangerous distractions as it takes your eyes, hands, and concentration off the road.",
   "hcRule": "Rule 149",
@@ -100,11 +100,11 @@ const QUESTIONS = [
   "question": "You are following a bus that has stopped. A passenger gets off. What should you anticipate?",
   "options": [
    "A. The bus will pull away immediately",
-   "B. The passenger may cross the road in front of the bus",
-   "C. Other buses may stop behind you",
-   "D. You should overtake the bus immediately"
+   "B. Other buses may stop behind you",
+   "C. You should overtake the bus immediately",
+   "D. The passenger may cross the road in front of the bus"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Passengers who have just left a bus may cross the road without checking traffic. Be prepared to stop, particularly if the bus blocks your view of pedestrians.",
   "hcRule": "Rule 223",
@@ -136,11 +136,11 @@ const QUESTIONS = [
   "question": "A ball rolls into the road ahead. What should you expect?",
   "options": [
    "A. Nothing — balls rarely cause accidents",
-   "B. A child may run into the road to fetch it",
-   "C. Another vehicle may swerve to avoid it",
+   "B. Another vehicle may swerve to avoid it",
+   "C. A child may run into the road to fetch it",
    "D. The ball will stop rolling quickly"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "A ball in the road often means a child is nearby and may run into the road without checking for traffic. Slow down and be prepared to stop.",
   "hcRule": "Rule 206",
@@ -153,12 +153,12 @@ const QUESTIONS = [
   "subcategory": "observation",
   "question": "What does a good driving position help you achieve?",
   "options": [
-   "A. Faster acceleration",
-   "B. Better all-round visibility and control",
+   "A. Better all-round visibility and control",
+   "B. Faster acceleration",
    "C. Lower insurance premiums",
    "D. Reduced tyre wear"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A correct driving position — seat adjusted, mirrors set, hands at 10-and-2 or 9-and-3 — gives you full control of the vehicle and good visibility in all directions.",
   "hcRule": "Rule 97",
@@ -171,12 +171,12 @@ const QUESTIONS = [
   "subcategory": "distractions",
   "question": "Why is it dangerous to drive while under the influence of some prescription medicines?",
   "options": [
-   "A. Prescription medicines are always safe to drive on",
-   "B. Some medicines can cause drowsiness, blurred vision, or impaired reactions",
+   "A. Some medicines can cause drowsiness, blurred vision, or impaired reactions",
+   "B. Prescription medicines are always safe to drive on",
    "C. Medicines only affect cyclists",
    "D. Only illegal drugs affect driving ability"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Certain prescribed medications — including antihistamines, strong painkillers, and sedatives — can impair your ability to drive. Always check the label or ask your doctor.",
   "hcRule": "Rule 96",
@@ -190,11 +190,11 @@ const QUESTIONS = [
   "question": "You are approaching a junction with parked vehicles on your left that obstruct your view. What should you do?",
   "options": [
    "A. Sound your horn and proceed",
-   "B. Flash your lights and speed up",
-   "C. Slow down and edge forward until you can see clearly",
+   "B. Slow down and edge forward until you can see clearly",
+   "C. Flash your lights and speed up",
    "D. Assume the road is clear and proceed normally"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "medium",
   "explanation": "Where your view is blocked, slow right down and creep forward until you can see safely into the junction. Never assume the road is clear.",
   "hcRule": "Rule 170",
@@ -225,12 +225,12 @@ const QUESTIONS = [
   "subcategory": "observation",
   "question": "What is a 'blind spot' on a vehicle?",
   "options": [
-   "A. The area directly in front of the bonnet",
-   "B. An area not visible in any mirror",
+   "A. An area not visible in any mirror",
+   "B. The area directly in front of the bonnet",
    "C. The area illuminated by headlights at night",
    "D. A fault with the windscreen"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Blind spots are areas around your vehicle not visible via mirrors. You should turn your head to check blind spots before changing lanes or pulling out.",
   "hcRule": "Rule 161",
@@ -262,11 +262,11 @@ const QUESTIONS = [
   "question": "You are driving and your sat-nav loses signal. What should you do?",
   "options": [
    "A. Look at your phone to re-route while driving",
-   "B. Pull over safely to check your route before continuing",
-   "C. Speed up to reach your destination before getting lost",
+   "B. Speed up to reach your destination before getting lost",
+   "C. Pull over safely to check your route before continuing",
    "D. Ask a passenger to hold the phone in front of your face"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Looking at a phone or screen while driving is extremely dangerous. Pull over in a safe place to sort navigation issues before continuing your journey.",
   "hcRule": "Rule 149",
@@ -298,11 +298,11 @@ const QUESTIONS = [
   "question": "What does a 'lifesaver' check involve?",
   "options": [
    "A. Checking your seatbelt before moving",
-   "B. A final glance over your shoulder in your blind spot before a manoeuvre",
-   "C. Checking all doors are closed",
+   "B. Checking all doors are closed",
+   "C. A final glance over your shoulder in your blind spot before a manoeuvre",
    "D. Checking your brakes at the start of a journey"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "A lifesaver is a final over-the-shoulder blind spot check done before a manoeuvre such as changing lanes, especially on motorcycles. It can prevent collisions with vehicles in your blind spot.",
   "hcRule": "Rule 161",
@@ -316,11 +316,11 @@ const QUESTIONS = [
   "question": "How does loud music in a car affect driving safety?",
   "options": [
    "A. It has no effect",
-   "B. It can mask important sounds such as horns or emergency sirens",
-   "C. It helps the driver stay awake on long journeys",
+   "B. It helps the driver stay awake on long journeys",
+   "C. It can mask important sounds such as horns or emergency sirens",
    "D. It only affects new drivers"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Very loud music can prevent you from hearing emergency sirens, horns from other drivers, or sounds indicating a problem with your vehicle.",
   "hcRule": "Rule 148",
@@ -333,12 +333,12 @@ const QUESTIONS = [
   "subcategory": "anticipation",
   "question": "You are driving in fog. Ahead, a vehicle's rear lights disappear suddenly. What should this tell you?",
   "options": [
-   "A. The vehicle has entered a tunnel",
-   "B. The vehicle may have stopped or turned; reduce speed immediately",
+   "A. The vehicle may have stopped or turned; reduce speed immediately",
+   "B. The vehicle has entered a tunnel",
    "C. You are now clear of the fog",
    "D. The vehicle ahead has turned its lights off"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "In fog, disappearing tail lights could mean the vehicle has stopped suddenly or turned sharply. React by slowing down immediately as your stopping distance may be insufficient.",
   "hcRule": "Rule 235",
@@ -352,11 +352,11 @@ const QUESTIONS = [
   "question": "What effect can strong sunlight have on driving?",
   "options": [
    "A. No effect — sunlight improves visibility",
-   "B. It can dazzle drivers and obscure hazards, especially when low on the horizon",
-   "C. It makes road markings brighter and easier to see",
+   "B. It makes road markings brighter and easier to see",
+   "C. It can dazzle drivers and obscure hazards, especially when low on the horizon",
    "D. It reduces stopping distances"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Low sun can be very dangerous, particularly at sunrise and sunset. Use your sun visor and sunglasses. Slow down if sun is directly in your eyes and you cannot see clearly.",
   "hcRule": "Rule 237",
@@ -371,10 +371,10 @@ const QUESTIONS = [
   "options": [
    "A. Brake check them to teach them a lesson",
    "B. Speed up to get out of their way",
-   "C. Stay calm, keep to the speed limit, and do not react aggressively",
-   "D. Slow down and wave them past on a bend"
+   "C. Slow down and wave them past on a bend",
+   "D. Stay calm, keep to the speed limit, and do not react aggressively"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Aggressive behaviour from other drivers should never be responded to in kind. Stay calm, maintain safe speed and distance, and let them pass when it is safe to do so.",
   "hcRule": "Rule 147",
@@ -387,12 +387,12 @@ const QUESTIONS = [
   "subcategory": "road-rage",
   "question": "What is 'road rage'?",
   "options": [
-   "A. Anger caused by road works",
-   "B. Violent or aggressive behaviour by drivers towards each other",
+   "A. Violent or aggressive behaviour by drivers towards each other",
+   "B. Anger caused by road works",
    "C. Racing on public roads",
    "D. Dangerous overtaking"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Road rage refers to aggressive or violent behaviour arising from driving disputes. It is dangerous, illegal, and can lead to accidents or criminal charges.",
   "hcRule": "Rule 147",
@@ -406,11 +406,11 @@ const QUESTIONS = [
   "question": "You are waiting to emerge from a side road and a driver slows to let you out. What should you do?",
   "options": [
    "A. Emerge quickly without acknowledging them",
-   "B. Thank them with a smile or a wave",
-   "C. Honk your horn to thank them",
-   "D. Flash your headlights"
+   "B. Honk your horn to thank them",
+   "C. Flash your headlights",
+   "D. Thank them with a smile or a wave"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "A simple wave acknowledges courtesy and encourages positive driving behaviour. It costs nothing and improves road relationships.",
   "hcRule": "Rule 147",
@@ -442,11 +442,11 @@ const QUESTIONS = [
   "question": "When should you use your vehicle's horn?",
   "options": [
    "A. To greet friends",
-   "B. To warn other road users of your presence",
-   "C. To express frustration at slow drivers",
-   "D. To signal your approach to a junction"
+   "B. To express frustration at slow drivers",
+   "C. To signal your approach to a junction",
+   "D. To warn other road users of your presence"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "The horn should only be used to warn other road users of your presence. It must not be used between 11:30pm and 7:00am in built-up areas, or when stationary (unless in danger).",
   "hcRule": "Rule 112",
@@ -478,11 +478,11 @@ const QUESTIONS = [
   "question": "You are driving behind a learner driver who is going slowly. What should you do?",
   "options": [
    "A. Sit very close behind them to encourage them to speed up",
-   "B. Overtake at the first opportunity, even on a bend",
-   "C. Be patient — learning to drive takes time and slow speeds are normal",
+   "B. Be patient — learning to drive takes time and slow speeds are normal",
+   "C. Overtake at the first opportunity, even on a bend",
    "D. Sound your horn repeatedly"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "Learner drivers are still developing their skills and may drive slowly or hesitantly. Be patient and give them space — tailgating them increases their anxiety and the risk of an accident.",
   "hcRule": "Rule 147",
@@ -496,11 +496,11 @@ const QUESTIONS = [
   "question": "A driver joins the motorway from a slip road and needs to merge into your lane. What should you do?",
   "options": [
    "A. Speed up to prevent them merging",
-   "B. Move to the right lane if safe to do so, or adjust your speed to create a gap",
-   "C. Sound your horn and maintain your position",
-   "D. Brake sharply to let them in"
+   "B. Sound your horn and maintain your position",
+   "C. Brake sharply to let them in",
+   "D. Move to the right lane if safe to do so, or adjust your speed to create a gap"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Vehicles on a slip road must give way to traffic already on the motorway, but courteous drivers should help by moving over or adjusting speed to create a safe gap.",
   "hcRule": "Rule 259",
@@ -532,11 +532,11 @@ const QUESTIONS = [
   "question": "Why should you avoid making eye contact with an aggressive driver?",
   "options": [
    "A. It might blind you",
-   "B. It can be interpreted as a challenge and escalate aggression",
-   "C. It is illegal",
+   "B. It is illegal",
+   "C. It can be interpreted as a challenge and escalate aggression",
    "D. It distracts you from the road"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Sustained eye contact with an aggressive driver can be seen as a challenge and escalate the situation. Stay calm, look ahead, and drive away if possible.",
   "hcRule": "Rule 147",
@@ -550,11 +550,11 @@ const QUESTIONS = [
   "question": "You feel you have been cut up by another driver. What is the correct response?",
   "options": [
    "A. Overtake them and slam on your brakes",
-   "B. Follow them and confront them at the next stop",
-   "C. Stay calm and maintain a safe following distance",
+   "B. Stay calm and maintain a safe following distance",
+   "C. Follow them and confront them at the next stop",
    "D. Sound your horn continuously for at least 30 seconds"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "Reacting aggressively to other drivers' mistakes dramatically increases crash risk. Letting it go and driving calmly is always the right choice.",
   "hcRule": "Rule 147",
@@ -568,11 +568,11 @@ const QUESTIONS = [
   "question": "When parking on a residential street, why should you consider your neighbours?",
   "options": [
    "A. To avoid parking fines",
-   "B. To avoid blocking driveways, dropped kerbs, and access routes",
-   "C. To ensure your vehicle is safe from theft",
+   "B. To ensure your vehicle is safe from theft",
+   "C. To avoid blocking driveways, dropped kerbs, and access routes",
    "D. There is no need to consider neighbours when parking"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Parking inconsiderately — blocking dropped kerbs, driveways, or bus stops — is inconsiderate and often illegal. Think about how your parking affects others.",
   "hcRule": "Rule 243",
@@ -585,12 +585,12 @@ const QUESTIONS = [
   "subcategory": "courtesy",
   "question": "A cyclist is in the middle of a narrow lane in front of you. What should you do?",
   "options": [
-   "A. Rev your engine to get them to move over",
-   "B. Overtake immediately regardless of space",
-   "C. Be patient and wait until there is sufficient space to overtake safely",
+   "A. Be patient and wait until there is sufficient space to overtake safely",
+   "B. Rev your engine to get them to move over",
+   "C. Overtake immediately regardless of space",
    "D. Sound your horn repeatedly"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Cyclists may position themselves in the centre of a narrow lane for safety. Be patient and only overtake when there is enough room to pass at a safe distance.",
   "hcRule": "Rule 212",
@@ -604,11 +604,11 @@ const QUESTIONS = [
   "question": "Why is tailgating dangerous and inconsiderate?",
   "options": [
    "A. It uses more fuel",
-   "B. It reduces your following distance, giving less time to react and pressuring the driver ahead",
-   "C. It dazzles the driver ahead",
+   "B. It dazzles the driver ahead",
+   "C. It reduces your following distance, giving less time to react and pressuring the driver ahead",
    "D. It causes tyre wear"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Tailgating reduces your braking distance to dangerous levels and intimidates the driver in front, who may panic-brake. Always maintain the two-second rule (four seconds in wet conditions).",
   "hcRule": "Rule 126",
@@ -639,12 +639,12 @@ const QUESTIONS = [
   "subcategory": "consideration",
   "question": "You are driving in slow-moving traffic. A driver signals to change into your lane. What should you do?",
   "options": [
-   "A. Speed up to prevent them from entering",
-   "B. Flash your lights aggressively",
-   "C. Allow them space to merge if it is safe",
+   "A. Allow them space to merge if it is safe",
+   "B. Speed up to prevent them from entering",
+   "C. Flash your lights aggressively",
    "D. Sound your horn"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Cooperative lane-merging in slow traffic keeps traffic flowing and reduces conflict. Allow vehicles to merge when it is safe and does not create danger.",
   "hcRule": "Rule 133",
@@ -658,11 +658,11 @@ const QUESTIONS = [
   "question": "Why should you avoid using your headlights to flash at other drivers when they are behind a slow vehicle?",
   "options": [
    "A. It is illegal in all circumstances",
-   "B. It could be misread as aggression or signal to overtake when it is unsafe",
-   "C. Headlights are only for night use",
-   "D. It uses too much battery power"
+   "B. Headlights are only for night use",
+   "C. It uses too much battery power",
+   "D. It could be misread as aggression or signal to overtake when it is unsafe"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Flashing headlights is officially only for warning of your presence. Other uses can be misinterpreted — you should never signal to another driver that it is safe to overtake.",
   "hcRule": "Rule 110",
@@ -676,11 +676,11 @@ const QUESTIONS = [
   "question": "You are driving in a queue at traffic lights. The lights turn green but the vehicle ahead has not moved. What should you do?",
   "options": [
    "A. Sound your horn immediately",
-   "B. Wait for a few moments — the driver may not have seen the lights yet",
-   "C. Overtake them",
-   "D. Flash your headlights"
+   "B. Overtake them",
+   "C. Flash your headlights",
+   "D. Wait for a few moments — the driver may not have seen the lights yet"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Give drivers a moment before sounding your horn. Aggressive responses to minor delays are unnecessary and increase stress for everyone.",
   "hcRule": "Rule 147",
@@ -730,11 +730,11 @@ const QUESTIONS = [
   "question": "In good conditions, what is the overall stopping distance at 30 mph?",
   "options": [
    "A. 12 metres",
-   "B. 23 metres",
-   "C. 36 metres",
-   "D. 53 metres"
+   "B. 36 metres",
+   "C. 53 metres",
+   "D. 23 metres"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "At 30 mph, the thinking distance is 9 m and braking distance is 14 m, giving an overall stopping distance of 23 metres (about six car lengths).",
   "hcRule": "Rule 126",
@@ -749,10 +749,10 @@ const QUESTIONS = [
   "options": [
    "A. 53 metres",
    "B. 75 metres",
-   "C. 96 metres",
-   "D. 120 metres"
+   "C. 120 metres",
+   "D. 96 metres"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "At 70 mph the thinking distance is 21m and braking distance 75m, giving 96 metres overall — equivalent to 24 car lengths.",
   "hcRule": "Rule 126",
@@ -765,12 +765,12 @@ const QUESTIONS = [
   "subcategory": "following-distance",
   "question": "The 'two-second rule' helps you maintain a safe following distance. In wet weather, how should you adjust it?",
   "options": [
-   "A. Keep the same two-second gap",
-   "B. Reduce to one second",
-   "C. Double it to at least four seconds",
+   "A. Double it to at least four seconds",
+   "B. Keep the same two-second gap",
+   "C. Reduce to one second",
    "D. Only use it on motorways"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "In wet conditions braking distances roughly double, so the gap should be at least four seconds. In ice or snow, it may need to be ten times longer.",
   "hcRule": "Rule 126",
@@ -801,12 +801,12 @@ const QUESTIONS = [
   "subcategory": "stopping-distances",
   "question": "What is the thinking distance at 50 mph?",
   "options": [
-   "A. 9 metres",
-   "B. 12 metres",
-   "C. 15 metres",
+   "A. 15 metres",
+   "B. 9 metres",
+   "C. 12 metres",
    "D. 18 metres"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Thinking distance increases by 3 metres for every 10 mph. At 50 mph, thinking distance = 15 metres. Total stopping distance at 50 mph is 53 metres.",
   "hcRule": "Rule 126",
@@ -820,11 +820,11 @@ const QUESTIONS = [
   "question": "What effect does carrying a heavy load have on your vehicle's stopping distance?",
   "options": [
    "A. Shorter stopping distance",
-   "B. No effect",
-   "C. Longer stopping distance",
+   "B. Longer stopping distance",
+   "C. No effect",
    "D. Only affects acceleration"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "Extra weight increases momentum, which means your vehicle needs more distance to stop. Adjust your following distance and speed accordingly when carrying heavy loads.",
   "hcRule": "Rule 126",
@@ -837,12 +837,12 @@ const QUESTIONS = [
   "subcategory": "stopping-distances",
   "question": "How does driving on a road with a loose gravel surface affect braking?",
   "options": [
-   "A. Braking is more effective on gravel",
-   "B. Braking distance increases as tyres have less grip",
+   "A. Braking distance increases as tyres have less grip",
+   "B. Braking is more effective on gravel",
    "C. There is no difference compared to tarmac",
    "D. The ABS system makes it safe"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Loose or gravel surfaces reduce tyre grip dramatically, increasing braking distances. Drive slowly and brake gently on such surfaces.",
   "hcRule": "Rule 126",
@@ -856,11 +856,11 @@ const QUESTIONS = [
   "question": "You are driving behind a large lorry. Why should you increase your following distance?",
   "options": [
    "A. Lorries brake faster than cars",
-   "B. Lorries obscure your view ahead and require longer stopping distances",
-   "C. Lorry drivers have priority",
-   "D. The law requires 10 car lengths behind lorries"
+   "B. Lorry drivers have priority",
+   "C. The law requires 10 car lengths behind lorries",
+   "D. Lorries obscure your view ahead and require longer stopping distances"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Large vehicles block your forward view — you cannot see hazards ahead. They also take longer to stop, so you need more space. Increase your following distance significantly.",
   "hcRule": "Rule 126",
@@ -891,12 +891,12 @@ const QUESTIONS = [
   "subcategory": "stopping-distances",
   "question": "Tyres with worn tread affect braking distance most in which conditions?",
   "options": [
-   "A. Dry conditions",
-   "B. Cold conditions",
-   "C. Wet conditions",
+   "A. Wet conditions",
+   "B. Dry conditions",
+   "C. Cold conditions",
    "D. All conditions equally"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Tyre tread channels water away from the contact patch. Worn tyres cannot disperse water effectively, dramatically increasing braking distances in wet conditions.",
   "hcRule": "Rule 227",
@@ -910,11 +910,11 @@ const QUESTIONS = [
   "question": "Your brakes feel 'spongy' when you press the pedal. What does this suggest?",
   "options": [
    "A. The brakes are fine — just the brake pads settling",
-   "B. There may be air in the brake fluid or a fluid leak — get them checked immediately",
-   "C. You need to press harder",
+   "B. You need to press harder",
+   "C. There may be air in the brake fluid or a fluid leak — get them checked immediately",
    "D. The handbrake is partially on"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Spongy brakes often indicate air in the hydraulic system or a fluid leak. This is a serious safety issue and the vehicle should not be driven until inspected by a mechanic.",
   "hcRule": "Rule 89",
@@ -927,12 +927,12 @@ const QUESTIONS = [
   "subcategory": "following-distance",
   "question": "What is the minimum following distance recommended on a motorway in dry conditions?",
   "options": [
-   "A. One second",
-   "B. Two seconds",
+   "A. Two seconds",
+   "B. One second",
    "C. Five seconds",
    "D. Ten seconds"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "The two-second rule applies on motorways too. In poor weather or when following large vehicles, double this gap. The gap should be visible past the vehicle in front.",
   "hcRule": "Rule 126",
@@ -945,12 +945,12 @@ const QUESTIONS = [
   "subcategory": "stopping-distances",
   "question": "How much does braking distance increase if your speed doubles from 30 mph to 60 mph?",
   "options": [
-   "A. It doubles",
-   "B. It triples",
-   "C. It quadruples",
+   "A. It quadruples",
+   "B. It doubles",
+   "C. It triples",
    "D. It stays the same"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "Braking distance increases with the SQUARE of speed. Doubling your speed from 30 to 60 mph quadruples your braking distance — from 14m to 55m.",
   "hcRule": "Rule 126",
@@ -965,10 +965,10 @@ const QUESTIONS = [
   "options": [
    "A. 2 times",
    "B. 5 times",
-   "C. 10 times",
-   "D. 15 times"
+   "C. 15 times",
+   "D. 10 times"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "On ice, stopping distances can be up to 10 times greater than on dry roads. Reduce speed significantly and allow enormous gaps when driving in icy conditions.",
   "hcRule": "Rule 227",
@@ -982,11 +982,11 @@ const QUESTIONS = [
   "question": "You are driving at 60 mph and the car in front brakes suddenly. What is the key factor in whether you stop in time?",
   "options": [
    "A. The power of your engine",
-   "B. Your following distance and reaction time",
-   "C. The colour of your car",
+   "B. The colour of your car",
+   "C. Your following distance and reaction time",
    "D. Whether your hazard lights work"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Maintaining a sufficient following distance gives you the space and time to react and stop. Even with good brakes, too small a gap at speed makes a crash inevitable.",
   "hcRule": "Rule 126",
@@ -1000,11 +1000,11 @@ const QUESTIONS = [
   "question": "A driver's reaction time is typically around 0.7 seconds. What most increases reaction time?",
   "options": [
    "A. Listening to the radio",
-   "B. Alcohol, drugs, tiredness, or distractions",
-   "C. Driving a manual vs automatic",
+   "B. Driving a manual vs automatic",
+   "C. Alcohol, drugs, tiredness, or distractions",
    "D. Cold weather"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Alcohol, drugs, extreme fatigue, and distractions such as mobile phones all increase reaction time significantly, adding metres to thinking distance.",
   "hcRule": "Rule 90",
@@ -1036,11 +1036,11 @@ const QUESTIONS = [
   "question": "Which of these is the BEST way to check the two-second gap to the vehicle in front?",
   "options": [
    "A. Count the car lengths visually",
-   "B. When the vehicle ahead passes a fixed point, say 'only a fool breaks the two-second rule'",
-   "C. Use your odometer",
+   "B. Use your odometer",
+   "C. When the vehicle ahead passes a fixed point, say 'only a fool breaks the two-second rule'",
    "D. Keep one car length per 10 mph"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Pick a fixed point (bridge, lamp post, road marking). When the car in front passes it, count two seconds. If you reach that point before finishing, you are too close.",
   "hcRule": "Rule 126",
@@ -1054,11 +1054,11 @@ const QUESTIONS = [
   "question": "Overall stopping distance at 20 mph in dry conditions is approximately:",
   "options": [
    "A. 6 metres",
-   "B. 12 metres",
-   "C. 18 metres",
-   "D. 24 metres"
+   "B. 18 metres",
+   "C. 24 metres",
+   "D. 12 metres"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "At 20 mph: thinking distance 6m + braking distance 6m = 12m total. This is why 20 mph zones are used near schools and residential areas.",
   "hcRule": "Rule 126",
@@ -1072,11 +1072,11 @@ const QUESTIONS = [
   "question": "How should you brake on a vehicle NOT fitted with ABS (anti-lock braking system) if you need to stop urgently?",
   "options": [
    "A. Press the brake as hard as possible and hold",
-   "B. Pump the brake pedal rapidly to avoid wheel lock",
-   "C. Apply the handbrake only",
+   "B. Apply the handbrake only",
+   "C. Pump the brake pedal rapidly to avoid wheel lock",
    "D. Use engine braking only"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "hard",
   "explanation": "Without ABS, holding the brake too hard locks the wheels, causing loss of steering. Cadence braking (rapid pumping) prevents lock-up. With ABS, press firmly and hold.",
   "hcRule": "Rule 120",
@@ -1089,12 +1089,12 @@ const QUESTIONS = [
   "subcategory": "developing-hazards",
   "question": "What is a 'developing hazard'?",
   "options": [
-   "A. A permanent hazard such as a sharp bend",
-   "B. A situation that is changing and may require you to take action",
+   "A. A situation that is changing and may require you to take action",
+   "B. A permanent hazard such as a sharp bend",
    "C. A hazard marked by road signs",
    "D. A hazard that only affects motorcyclists"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A developing hazard is one that is unfolding — such as a pedestrian stepping off the kerb, or a car pulling out of a junction. It requires active monitoring and a response.",
   "hcRule": "",
@@ -1108,11 +1108,11 @@ const QUESTIONS = [
   "question": "You approach a parked ice cream van on the left with children nearby. What hazard should you anticipate?",
   "options": [
    "A. The van may move off suddenly",
-   "B. Children may run into the road without looking",
-   "C. The van may cause congestion",
-   "D. Other drivers may stop to buy ice cream"
+   "B. The van may cause congestion",
+   "C. Other drivers may stop to buy ice cream",
+   "D. Children may run into the road without looking"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Children near parked vehicles — especially an ice cream van — may dash into the road impulsively. Slow down significantly and be ready to stop.",
   "hcRule": "Rule 206",
@@ -1125,12 +1125,12 @@ const QUESTIONS = [
   "subcategory": "developing-hazards",
   "question": "You see a motorcyclist ahead check their mirror repeatedly. What should you anticipate?",
   "options": [
-   "A. They are about to stop for fuel",
-   "B. They may be about to change lane or turn",
+   "A. They may be about to change lane or turn",
+   "B. They are about to stop for fuel",
    "C. Their mirror is faulty",
    "D. They are checking your speed"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "A motorcyclist repeatedly checking mirrors is likely preparing to manoeuvre. Ease off and give them space to do so safely.",
   "hcRule": "Rule 211",
@@ -1144,14 +1144,14 @@ const QUESTIONS = [
   "question": "What is the hazard of driving near a row of parked cars?",
   "options": [
    "A. You may get caught by a parking restriction",
-   "B. Car doors may open suddenly into your path",
-   "C. Parked cars may roll forwards",
+   "B. Parked cars may roll forwards",
+   "C. Car doors may open suddenly into your path",
    "D. Drivers may be texting and distracted"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Car doors can open without warning. Leave a 1-metre gap when passing parked cars to avoid being hit by an opening door — this is sometimes called the 'door zone'.",
-  "hcRule": "Rule 211",
+  "hcRule": "Rule 206",
   "imageUrl": null,
   "hint": "The door zone means parked cars hide both people and opening doors, so leave a wide berth."
  },
@@ -1180,11 +1180,11 @@ const QUESTIONS = [
   "question": "What hazard does a road with surface water present?",
   "options": [
    "A. Bright reflection may dazzle you",
-   "B. Risk of aquaplaning and significantly increased stopping distances",
-   "C. Damaged road markings",
+   "B. Damaged road markings",
+   "C. Risk of aquaplaning and significantly increased stopping distances",
    "D. Flooded drains may cause mud on the road"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Surface water can cause aquaplaning (loss of tyre contact) and greatly increases braking distances. Reduce speed and increase following distance.",
   "hcRule": "Rule 227",
@@ -1197,12 +1197,12 @@ const QUESTIONS = [
   "subcategory": "developing-hazards",
   "question": "You are driving on a country road and a tractor pulls out of a field ahead. What should you do?",
   "options": [
-   "A. Sound your horn and flash your lights",
-   "B. Overtake immediately while you have space",
-   "C. Slow down and be prepared to stop — tractors can be slow and may make wide turns",
+   "A. Slow down and be prepared to stop — tractors can be slow and may make wide turns",
+   "B. Sound your horn and flash your lights",
+   "C. Overtake immediately while you have space",
    "D. Drive around the tractor onto the verge"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Tractors are large, slow, and may turn very wide or stop unexpectedly. Slow down, stay back, and only overtake when there is clear visibility and sufficient space.",
   "hcRule": "Rule 169",
@@ -1215,12 +1215,12 @@ const QUESTIONS = [
   "subcategory": "static-hazards",
   "question": "You are driving past a building site. What hazard should you look for?",
   "options": [
-   "A. Workers may be on their lunch break",
-   "B. Mud or debris on the road and vehicles entering/exiting without warning",
+   "A. Mud or debris on the road and vehicles entering/exiting without warning",
+   "B. Workers may be on their lunch break",
    "C. Cranes may fall onto the road",
    "D. Noise from the site may distract you"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Building sites produce mud and debris tracked onto roads, which reduces tyre grip. Vehicles may emerge suddenly from site entrances. Reduce speed and stay alert.",
   "hcRule": "Rule 288",
@@ -1252,11 +1252,11 @@ const QUESTIONS = [
   "question": "What is the main danger of driving on a road where leaves have fallen?",
   "options": [
    "A. Reduced visibility",
-   "B. Wet leaves are as slippery as ice and dramatically reduce grip",
-   "C. Leaves block road drains and cause flooding",
-   "D. Leaves are only a problem at night"
+   "B. Leaves block road drains and cause flooding",
+   "C. Leaves are only a problem at night",
+   "D. Wet leaves are as slippery as ice and dramatically reduce grip"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Wet autumn leaves are extremely slippery and can reduce grip to near-zero. Treat them with as much caution as ice — reduce speed and brake gently.",
   "hcRule": "Rule 227",
@@ -1288,11 +1288,11 @@ const QUESTIONS = [
   "question": "What risk does a ford (a water crossing over a road) present?",
   "options": [
    "A. Only high vehicles are at risk",
-   "B. Your brakes may become wet and less effective after crossing",
-   "C. Water reflects headlights and dazzles drivers",
-   "D. Fords are always clearly signposted"
+   "B. Water reflects headlights and dazzles drivers",
+   "C. Fords are always clearly signposted",
+   "D. Your brakes may become wet and less effective after crossing"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "After driving through water, your brakes may be temporarily less effective as water affects brake pads. After a ford, dry your brakes by applying light pressure gently.",
   "hcRule": "Rule 121",
@@ -1324,11 +1324,11 @@ const QUESTIONS = [
   "question": "What hazard do humpback bridges present?",
   "options": [
    "A. Reduced speed limit",
-   "B. Your view is restricted and oncoming vehicles may be hidden until very close",
-   "C. The road surface is always slippery",
-   "D. Only relevant for large vehicles"
+   "B. The road surface is always slippery",
+   "C. Only relevant for large vehicles",
+   "D. Your view is restricted and oncoming vehicles may be hidden until very close"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Humpback bridges restrict your view beyond the crest. Slow right down and be prepared for oncoming vehicles. Give way to oncoming traffic if the bridge is narrow.",
   "hcRule": "",
@@ -1342,11 +1342,11 @@ const QUESTIONS = [
   "question": "You are following a lorry that is indicating left at a junction. Why should you not overtake on the left?",
   "options": [
    "A. Lorries always have priority at junctions",
-   "B. The lorry may swing right before turning left — you could be trapped on the inside",
-   "C. It is always illegal to overtake at junctions",
-   "D. Lorries indicate incorrectly by law"
+   "B. It is always illegal to overtake at junctions",
+   "C. Lorries indicate incorrectly by law",
+   "D. The lorry may swing right before turning left — you could be trapped on the inside"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "Long vehicles often swing wide to the right before making a tight left turn. If you attempt to pass on the left, you could be trapped between the lorry and the kerb.",
   "hcRule": "Rule 167",
@@ -1360,11 +1360,11 @@ const QUESTIONS = [
   "question": "What does a triangular warning sign with a picture of a skidding car mean?",
   "options": [
    "A. No overtaking zone",
-   "B. Slippery road ahead",
-   "C. Sharp bend ahead",
-   "D. Road narrows ahead"
+   "B. Sharp bend ahead",
+   "C. Road narrows ahead",
+   "D. Slippery road ahead"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "This sign warns of a slippery road surface, often used near areas prone to ice, mud, or other low-grip surfaces. Reduce speed and drive with extra care.",
   "hcRule": "",
@@ -1378,11 +1378,11 @@ const QUESTIONS = [
   "question": "You see an elderly person at a zebra crossing who is moving slowly. What should you do?",
   "options": [
    "A. Edge forwards to encourage them to hurry",
-   "B. Be patient and allow them to cross at their own pace",
-   "C. Sound your horn once to alert them to hurry",
-   "D. Proceed once you feel they have nearly finished crossing"
+   "B. Sound your horn once to alert them to hurry",
+   "C. Proceed once you feel they have nearly finished crossing",
+   "D. Be patient and allow them to cross at their own pace"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Drivers should give way to pedestrians waiting to cross and must give way once they have stepped onto a zebra crossing (Rule 195, Rule H2). Be patient and let them cross at their own pace.",
   "hcRule": "Rule 195",
@@ -1414,11 +1414,11 @@ const QUESTIONS = [
   "question": "A pedestrian steps off the pavement into the road ahead without looking. You are 30 metres away at 30 mph. What should you do?",
   "options": [
    "A. Swerve to avoid and sound horn",
-   "B. Brake firmly — your stopping distance at 30 mph is 23 metres",
-   "C. Flash lights only",
-   "D. Accelerate to get past before they step further"
+   "B. Flash lights only",
+   "C. Accelerate to get past before they step further",
+   "D. Brake firmly — your stopping distance at 30 mph is 23 metres"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "At 30 mph your stopping distance is ~23 metres. With 30 metres, you should be able to stop if you react immediately. Brake firmly — do not swerve unless braking is impossible.",
   "hcRule": "Rule 126",
@@ -1432,11 +1432,11 @@ const QUESTIONS = [
   "question": "What is the danger of a dip in the road (a low point between two hills)?",
   "options": [
    "A. It looks like there is nothing ahead",
-   "B. Water collects in dips and vehicles — including pedestrians or cyclists — may be hidden",
-   "C. The road always narrows in dips",
+   "B. The road always narrows in dips",
+   "C. Water collects in dips and vehicles — including pedestrians or cyclists — may be hidden",
    "D. Dips are only dangerous to motorcycles"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "A dip in the road can conceal hazards — a stopped vehicle, flooding, or a cyclist at the bottom. Always reduce speed and be ready to stop when approaching a dip.",
   "hcRule": "",
@@ -1450,11 +1450,11 @@ const QUESTIONS = [
   "question": "When overtaking a cyclist, how much space should you leave?",
   "options": [
    "A. At least 0.5 metres",
-   "B. At least 1.0 metre",
-   "C. At least 1.5 metres",
+   "B. At least 1.5 metres",
+   "C. At least 1.0 metre",
    "D. At least 2.0 metres"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "medium",
   "explanation": "The Highway Code recommends leaving at least 1.5 metres when passing a cyclist at lower speeds, and more at higher speeds. Give them the same space you'd give a car.",
   "hcRule": "Rule 212",
@@ -1465,7 +1465,7 @@ const QUESTIONS = [
   "id": "Q082",
   "category": "vulnerable-road-users",
   "subcategory": "pedestrians",
-  "question": "You are driving towards a zebra crossing where a person is waiting to cross. What must you do?",
+  "question": "You are driving towards a zebra crossing where a person is waiting to cross. What should you do?",
   "options": [
    "A. Sound your horn to acknowledge them and drive through",
    "B. Flash your lights to tell them to wait",
@@ -1477,7 +1477,7 @@ const QUESTIONS = [
   "explanation": "The Highway Code (Rule 195 and Rule H2) says you should give way to pedestrians waiting to cross at a zebra crossing, and you MUST give way once they have stepped onto it. Never wave or flash someone across.",
   "hcRule": "Rule 195",
   "imageUrl": null,
-  "hint": "Rule 195: since 2022 the duty starts before the pedestrian steps off the kerb."
+  "hint": "Rule 195: you should give way to pedestrians waiting to cross, and MUST once they have stepped onto the crossing."
  },
  {
   "id": "Q083",
@@ -1486,11 +1486,11 @@ const QUESTIONS = [
   "question": "Why are motorcyclists particularly vulnerable at junctions?",
   "options": [
    "A. Motorcycles have no brakes",
-   "B. Motorcycles are harder to see and may be travelling faster than expected",
-   "C. Motorcyclists always break speed limits",
-   "D. Junctions have no speed limit for motorcycles"
+   "B. Motorcyclists always break speed limits",
+   "C. Junctions have no speed limit for motorcycles",
+   "D. Motorcycles are harder to see and may be travelling faster than expected"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Motorcycles are narrow and can be hidden behind other vehicles or missed due to their size. Always look specifically for motorcycles — 'SMIDSY' (Sorry Mate I Didn't See You) is a common collision cause.",
   "hcRule": "Rule 211",
@@ -1503,12 +1503,12 @@ const QUESTIONS = [
   "subcategory": "horse-riders",
   "question": "You are approaching a horse and rider on a narrow lane. What should you do?",
   "options": [
-   "A. Sound your horn to warn them you are approaching",
-   "B. Pass slowly and wide, as horses can be frightened by vehicles",
+   "A. Pass slowly and wide, as horses can be frightened by vehicles",
+   "B. Sound your horn to warn them you are approaching",
    "C. Flash your lights and pass quickly",
    "D. Continue at normal speed — horses are used to traffic"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Horses can be frightened by engine noise and sudden movements. Pass wide and slowly. If the horse appears nervous, stop and switch off your engine.",
   "hcRule": "Rule 215",
@@ -1522,11 +1522,11 @@ const QUESTIONS = [
   "question": "A cyclist is riding in the centre of a narrow lane. What should you do?",
   "options": [
    "A. Sound your horn to make them move over",
-   "B. Overtake immediately — they are breaking the rules",
-   "C. Be patient and wait for a safe opportunity to pass with plenty of room",
+   "B. Be patient and wait for a safe opportunity to pass with plenty of room",
+   "C. Overtake immediately — they are breaking the rules",
    "D. Rev your engine to signal your intention to pass"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "Cyclists may ride in the centre of a narrow lane to discourage unsafe overtaking. This is acceptable behaviour. Be patient and only overtake when you can leave sufficient space.",
   "hcRule": "Rule 213",
@@ -1541,10 +1541,10 @@ const QUESTIONS = [
   "options": [
    "A. Near airports for access vehicles",
    "B. On motorways for emergency services",
-   "C. On roads used by horse riders, including higher push buttons for use from horseback",
-   "D. Near shopping centres for mobility scooters"
+   "C. Near shopping centres for mobility scooters",
+   "D. On roads used by horse riders, including higher push buttons for use from horseback"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "A Pegasus crossing (also called an equestrian crossing) is designed for horse riders. It has higher push buttons so riders can activate the crossing without dismounting.",
   "hcRule": "Rule 199",
@@ -1558,11 +1558,11 @@ const QUESTIONS = [
   "question": "Why do motorcyclists sometimes move within their lane (position slightly left or right)?",
   "options": [
    "A. To show off their bike handling skills",
-   "B. To improve visibility and avoid poor road surfaces or reduce wind turbulence from large vehicles",
-   "C. They are always about to overtake",
-   "D. It is illegal and dangerous"
+   "B. They are always about to overtake",
+   "C. It is illegal and dangerous",
+   "D. To improve visibility and avoid poor road surfaces or reduce wind turbulence from large vehicles"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Motorcyclists adjust position within their lane to improve their view ahead and to avoid hazards such as potholes, drain covers, or turbulence from large vehicles.",
   "hcRule": "Rule 211",
@@ -1575,12 +1575,12 @@ const QUESTIONS = [
   "subcategory": "cyclists",
   "question": "A cyclist signals they are moving into the centre of the road to turn right. What should you do?",
   "options": [
-   "A. Overtake them on the right before they turn",
-   "B. Pass them on the left if there is space",
-   "C. Slow down and let them move to the correct position to turn",
+   "A. Slow down and let them move to the correct position to turn",
+   "B. Overtake them on the right before they turn",
+   "C. Pass them on the left if there is space",
    "D. Flash your lights and wait"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Give cyclists space and time to move to their turning position. Overtaking them while they are manoeuvring is extremely dangerous.",
   "hcRule": "Rule 212",
@@ -1593,12 +1593,12 @@ const QUESTIONS = [
   "subcategory": "pedestrians",
   "question": "What does a toucan crossing allow that a pelican crossing does not?",
   "options": [
-   "A. Cars to cross",
-   "B. Cyclists to cross alongside pedestrians",
+   "A. Cyclists to cross alongside pedestrians",
+   "B. Cars to cross",
    "C. Horses to cross",
    "D. It has no pedestrian phase"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "A toucan (two-can cross) crossing allows both pedestrians and cyclists to cross at the same time. It is often used where cycle paths cross roads.",
   "hcRule": "Rule 199",
@@ -1630,11 +1630,11 @@ const QUESTIONS = [
   "question": "At a junction, a cyclist is waiting ahead of your vehicle in an advanced stop line box (cycle waiting area). What should you do?",
   "options": [
    "A. Move forward into the box so you do not miss the green light",
-   "B. Stop at the first stop line before the cycle box",
-   "C. Sound your horn to move the cyclist out of the way",
+   "B. Sound your horn to move the cyclist out of the way",
+   "C. Stop at the first stop line before the cycle box",
    "D. Wait until the cyclist has cleared the box then proceed"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Vehicles must stop at the first stop line and must not enter the cycle waiting area (ASL box). These zones allow cyclists to position ahead of traffic safely.",
   "hcRule": "Rule 178",
@@ -1647,12 +1647,12 @@ const QUESTIONS = [
   "subcategory": "pedestrians",
   "question": "Why should you take extra care when driving past a bus stop where passengers have just alighted?",
   "options": [
-   "A. Buses always reverse into traffic from stops",
-   "B. Passengers may cross the road from behind the bus without seeing traffic",
+   "A. Passengers may cross the road from behind the bus without seeing traffic",
+   "B. Buses always reverse into traffic from stops",
    "C. Bus stops have no waiting restrictions",
    "D. Buses often break down at stops"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Passengers leaving a bus may cross immediately from behind it, where they cannot see approaching traffic and drivers cannot see them. Slow down when passing a bus stop.",
   "hcRule": "Rule 223",
@@ -1666,11 +1666,11 @@ const QUESTIONS = [
   "question": "What is the MOST common cause of collisions involving motorcycles at junctions?",
   "options": [
    "A. Motorcyclists speeding",
-   "B. Car drivers failing to see the motorcycle",
-   "C. Road surface defects",
-   "D. Motorcycle brake failure"
+   "B. Road surface defects",
+   "C. Motorcycle brake failure",
+   "D. Car drivers failing to see the motorcycle"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "The most common cause is car drivers failing to see motorcycles when pulling out of junctions. Motorcycles are narrow and can be obscured by other vehicles or missed due to inattention.",
   "hcRule": "Rule 211",
@@ -1720,11 +1720,11 @@ const QUESTIONS = [
   "question": "Why should you check your mirror before opening your car door when parked?",
   "options": [
    "A. To look for parking wardens",
-   "B. To check for cyclists who may be approaching and be struck by the opening door",
-   "C. Mirrors are only for use while moving",
-   "D. It is required by the MOT test"
+   "B. Mirrors are only for use while moving",
+   "C. It is required by the MOT test",
+   "D. To check for cyclists who may be approaching and be struck by the opening door"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Opening a car door into the path of a passing cyclist or motorcyclist can cause serious injury or death. Always check mirrors and blind spots before opening your door.",
   "hcRule": "Rule 239",
@@ -1756,11 +1756,11 @@ const QUESTIONS = [
   "question": "You want to turn left at a junction. A cyclist is alongside you. What should you do?",
   "options": [
    "A. Turn left sharply — you have right of way",
-   "B. Let the cyclist go ahead before turning",
-   "C. Sound your horn and turn",
+   "B. Sound your horn and turn",
+   "C. Let the cyclist go ahead before turning",
    "D. Move the cyclist aside with your bumper"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Cyclists travelling alongside you when you turn left are in serious danger of being hit. Check your left mirror and left blind spot before turning and give way to cyclists.",
   "hcRule": "Rule 182",
@@ -1775,13 +1775,13 @@ const QUESTIONS = [
   "options": [
    "A. Continue — it is their fault for walking behind a reversing vehicle",
    "B. Sound horn and continue",
-   "C. Stop immediately and wait until they have cleared the area",
-   "D. Accelerate to clear the manoeuvre faster"
+   "C. Accelerate to clear the manoeuvre faster",
+   "D. Stop immediately and wait until they have cleared the area"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "When reversing, other road users have priority. Stop and wait until the path is clear. Never continue reversing around a pedestrian.",
-  "hcRule": "Rule 206",
+  "hcRule": "Rule 202",
   "imageUrl": null,
   "hint": "Reversing gives you least visibility and least claim on the space; a person behind means the manoeuvre waits."
  },
@@ -1792,11 +1792,11 @@ const QUESTIONS = [
   "question": "Why should you leave extra room when following a motorcyclist over a pothole?",
   "options": [
    "A. Motorcyclists always brake hard at potholes",
-   "B. Motorcyclists may swerve suddenly to avoid the pothole and move into your path",
-   "C. Motorcycles create spray that affects your visibility",
+   "B. Motorcycles create spray that affects your visibility",
+   "C. Motorcyclists may swerve suddenly to avoid the pothole and move into your path",
    "D. Potholes are only dangerous to four-wheeled vehicles"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "A motorcyclist who encounters a pothole may swerve unpredictably to avoid it. Leaving extra space gives you time to react if they change course suddenly.",
   "hcRule": "Rule 211",
@@ -1810,16 +1810,16 @@ const QUESTIONS = [
   "question": "You are driving behind a large lorry in windy conditions. What should you expect?",
   "options": [
    "A. The lorry will slow down significantly",
-   "B. Turbulence from the lorry may affect your steering when you overtake",
-   "C. Wind reduces the lorry's braking distance",
+   "B. Wind reduces the lorry's braking distance",
+   "C. Turbulence from the lorry may affect your steering when you overtake",
    "D. The lorry will use hazard lights"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Large vehicles create turbulence. When overtaking, you may experience a sudden blast of wind as you emerge from the lorry's slipstream. Be prepared with a firm grip on the wheel.",
-  "hcRule": "Rule 163",
+  "hcRule": "Rule 233",
   "imageUrl": null,
-  "hint": "Rule 163: expect disturbed air beside a high-sided vehicle, and hold the wheel firmly as you pass."
+  "hint": "Rule 233: in very windy weather, expect turbulence from large vehicles - hold the wheel firmly as you pass."
  },
  {
   "id": "Q102",
@@ -1828,11 +1828,11 @@ const QUESTIONS = [
   "question": "A bus is indicating to pull out from a bus stop. What should you do?",
   "options": [
    "A. Maintain speed — you have right of way",
-   "B. If it is safe, allow the bus to pull out — buses have priority in some areas",
-   "C. Overtake the bus immediately before it moves",
-   "D. Sound your horn to indicate you are passing"
+   "B. Overtake the bus immediately before it moves",
+   "C. Sound your horn to indicate you are passing",
+   "D. If it is safe, allow the bus to pull out — buses have priority in some areas"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "In many areas buses have priority when pulling out from stops (indicated by a 'Give way to buses' sign). Even where they don't have legal priority, giving way improves traffic flow.",
   "hcRule": "Rule 223",
@@ -1846,11 +1846,11 @@ const QUESTIONS = [
   "question": "You hear an emergency vehicle's siren behind you. What should you do?",
   "options": [
    "A. Brake sharply and stop immediately wherever you are",
-   "B. Pull over safely as soon as possible to let the vehicle pass",
-   "C. Speed up to clear the route faster",
+   "B. Speed up to clear the route faster",
+   "C. Pull over safely as soon as possible to let the vehicle pass",
    "D. Ignore it — it will find another route"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Pull over to the left as soon as it is safe to do so. Do not mount the kerb, block a junction, or stop on a no-stopping area. Act calmly and safely.",
   "hcRule": "Rule 219",
@@ -1864,11 +1864,11 @@ const QUESTIONS = [
   "question": "Why should you be careful when a long lorry is turning at a junction?",
   "options": [
    "A. Lorry drivers always have poor visibility",
-   "B. The rear wheels may cut across the kerb and your lane",
-   "C. Lorries always have priority at junctions",
-   "D. The lorry may stall during the turn"
+   "B. Lorries always have priority at junctions",
+   "C. The lorry may stall during the turn",
+   "D. The rear wheels may cut across the kerb and your lane"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "When a long vehicle turns, its rear wheels take a shorter path than the front (off-tracking). The tail may swing across the lane or kerb. Give lorries wide space at junctions.",
   "hcRule": "Rule 221",
@@ -1882,11 +1882,11 @@ const QUESTIONS = [
   "question": "An ambulance is approaching at speed from behind. You are at a red traffic light. What should you do?",
   "options": [
    "A. Drive through the red light immediately to clear the path",
-   "B. Wait for the light to change, then move if it is safe",
-   "C. Stay put — never cross a red light",
+   "B. Stay put — never cross a red light",
+   "C. Wait for the light to change, then move if it is safe",
    "D. Drive onto the pavement"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "hard",
   "explanation": "You must not break traffic laws to make way for emergency vehicles — you could cause an accident. Wait for the light to change, then move out of the way safely. If there is no safe option, stay where you are.",
   "hcRule": "Rule 219",
@@ -1924,10 +1924,10 @@ const QUESTIONS = [
   ],
   "correct": "B",
   "difficulty": "medium",
-  "explanation": "Amber beacons mark slow-moving or frequently stopping vehicles, such as bin lorries, road works vehicles and some agricultural vehicles. Slow down and be prepared to stop (Rule 220).",
-  "hcRule": "Rule 220",
+  "explanation": "Amber beacons mark slow-moving or frequently stopping vehicles, such as bin lorries, road works vehicles and some agricultural vehicles. Slow down and be prepared to stop (Rule 225).",
+  "hcRule": "Rule 225",
   "imageUrl": null,
-  "hint": "Rule 220: amber beacons mark vehicles that move slowly or stop often."
+  "hint": "Rule 225: flashing amber beacons warn of a slow-moving or stationary vehicle, so approach with caution."
  },
  {
   "id": "Q108",
@@ -1936,7 +1936,7 @@ const QUESTIONS = [
   "question": "You are overtaking a long lorry on a dual carriageway. When is it safe to pull back in?",
   "options": [
    "A. As soon as you have passed the cab",
-   "B. When you can see the entire lorry in your rear-view mirror",
+   "B. When its cab is level with your rear bumper",
    "C. When you can see the front of the lorry in your rear-view mirror",
    "D. After five seconds of passing"
   ],
@@ -1954,11 +1954,11 @@ const QUESTIONS = [
   "question": "An emergency vehicle's blue flashing lights are visible but you cannot hear a siren. What should you do?",
   "options": [
    "A. Do nothing — no siren means they are not on an emergency call",
-   "B. Still give way — the siren may be inaudible due to your vehicle noise or distance",
-   "C. Flash your lights back at them",
-   "D. Slow down and wait for them to pass you"
+   "B. Flash your lights back at them",
+   "C. Slow down and wait for them to pass you",
+   "D. Still give way — the siren may be inaudible due to your vehicle noise or distance"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Emergency vehicles may run with lights but not always sirens, or the siren may not be audible inside your vehicle. Blue lights alone mean an emergency vehicle — give way.",
   "hcRule": "Rule 219",
@@ -1990,11 +1990,11 @@ const QUESTIONS = [
   "question": "What should you do when you see a bus pulling away from a stop on the opposite side of the road?",
   "options": [
    "A. Nothing — it is on the opposite side",
-   "B. Be alert — passengers may cross the road from behind the bus",
-   "C. Speed up before passengers cross",
-   "D. Sound your horn to warn pedestrians"
+   "B. Speed up before passengers cross",
+   "C. Sound your horn to warn pedestrians",
+   "D. Be alert — passengers may cross the road from behind the bus"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Passengers crossing from behind a bus on the opposite carriageway may not be visible until they step into your path. Slow down and be ready to stop.",
   "hcRule": "Rule 206",
@@ -2025,12 +2025,12 @@ const QUESTIONS = [
   "subcategory": "large-vehicles",
   "question": "What does a 'vehicle width restriction' sign mean and which vehicles does it affect most?",
   "options": [
-   "A. Only cars are restricted",
-   "B. No vehicle wider than the stated width may pass — primarily affects large vehicles and lorries",
+   "A. No vehicle wider than the stated width may pass — primarily affects large vehicles and lorries",
+   "B. Only cars are restricted",
    "C. The road is closed to all traffic",
    "D. Only motorcycles may pass"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Width restriction signs show the maximum width allowed — stated in metres. Wide vehicles including lorries, vans with wing mirrors, and some cars towing wide trailers may be unable to proceed.",
   "hcRule": "Rule 109",
@@ -2044,11 +2044,11 @@ const QUESTIONS = [
   "question": "You see a bus with a 'Not in service' sign. What does this mean for how you should drive near it?",
   "options": [
    "A. Treat it exactly as you would a normal bus in service",
-   "B. It may stop unexpectedly at any point to pick up staff or turn round",
-   "C. It has no passengers so it is safe to overtake immediately",
+   "B. It has no passengers so it is safe to overtake immediately",
+   "C. It may stop unexpectedly at any point to pick up staff or turn round",
    "D. Out of service buses have right of way over all traffic"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Even out-of-service buses can stop unpredictably at depots or turning points. Always treat large vehicles with care, regardless of their service status.",
   "hcRule": "Rule 163",
@@ -2062,11 +2062,11 @@ const QUESTIONS = [
   "question": "A police car is following you with lights on but no siren. What should you do?",
   "options": [
    "A. Continue driving — the siren was not sounding",
-   "B. Pull over and stop safely — the police are signalling you to stop",
-   "C. Speed up and look for a safe place to stop several miles ahead",
+   "B. Speed up and look for a safe place to stop several miles ahead",
+   "C. Pull over and stop safely — the police are signalling you to stop",
    "D. Flash your hazard lights in acknowledgement and continue"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "If a police vehicle signals you to pull over — either by lights, siren, or a loudhailer — you must stop as soon as it is safe to do so. Failure to do so is a criminal offence.",
   "hcRule": "Rule 219",
@@ -2080,11 +2080,11 @@ const QUESTIONS = [
   "question": "What does a green flashing beacon on a vehicle indicate?",
   "options": [
    "A. A military vehicle",
-   "B. A doctor on an emergency call",
-   "C. A recovery vehicle",
+   "B. A recovery vehicle",
+   "C. A doctor on an emergency call",
    "D. A school bus"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "hard",
   "explanation": "Green flashing beacons are used by doctors responding to emergency calls. Treat with similar consideration to other emergency vehicles, giving way when safe.",
   "hcRule": "Rule 219",
@@ -2097,12 +2097,12 @@ const QUESTIONS = [
   "subcategory": "buses",
   "question": "What is the minimum age at which someone can drive a minibus carrying passengers for hire or reward?",
   "options": [
-   "A. 17",
-   "B. 18",
-   "C. 21",
+   "A. 21",
+   "B. 17",
+   "C. 18",
    "D. 25"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "To drive a minibus (8 passenger seats) for hire or reward, you must be at least 21 and hold the appropriate D1 licence category. Certain community transport exemptions exist.",
   "hcRule": "",
@@ -2116,11 +2116,11 @@ const QUESTIONS = [
   "question": "What does a 'high vehicle' warning sign at the entrance to a low bridge indicate?",
   "options": [
    "A. The bridge has a weight limit",
-   "B. Vehicles above the stated height must not pass",
-   "C. The bridge is under repair",
+   "B. The bridge is under repair",
+   "C. Vehicles above the stated height must not pass",
    "D. Only emergency vehicles may use the bridge"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Low bridge signs indicate a height restriction in metres and feet. Vehicles taller than this must NOT pass — striking a bridge causes serious damage and injury, and can disrupt rail services.",
   "hcRule": "Rule 109",
@@ -2152,11 +2152,11 @@ const QUESTIONS = [
   "question": "You are behind a refuse collection lorry that is stopping frequently. What should you do?",
   "options": [
    "A. Overtake at every opportunity to avoid delays",
-   "B. Allow extra space and be patient — they stop frequently and without much warning",
-   "C. Use your horn to hurry them along",
+   "B. Use your horn to hurry them along",
+   "C. Allow extra space and be patient — they stop frequently and without much warning",
    "D. Flash your lights to alert them you are behind"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Refuse lorries stop frequently, often without warning. Allow a larger following distance and be prepared for sudden stops. Overtake only when it is safe and legal to do so.",
   "hcRule": "Rule 163",
@@ -2187,12 +2187,12 @@ const QUESTIONS = [
   "subcategory": "lights",
   "question": "When must you use headlights?",
   "options": [
-   "A. Only at night",
-   "B. Between sunset and sunrise and when visibility is seriously reduced",
+   "A. Between sunset and sunrise and when visibility is seriously reduced",
+   "B. Only at night",
    "C. Only in foggy conditions",
    "D. Only when driving on motorways at night"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "You must use headlights between sunset and sunrise, and whenever visibility is seriously reduced (typically when you cannot see more than 100 metres ahead).",
   "hcRule": "Rule 113",
@@ -2205,12 +2205,12 @@ const QUESTIONS = [
   "subcategory": "brakes",
   "question": "How should you check your brakes are working before driving?",
   "options": [
-   "A. Press the brake pedal at low speed at the start of a journey and check it feels firm",
-   "B. Rev the engine in neutral and apply brakes",
-   "C. Drive at 30 mph and brake hard",
+   "A. Rev the engine in neutral and apply brakes",
+   "B. Drive at 30 mph and brake hard",
+   "C. Press the brake pedal at low speed at the start of a journey and check it feels firm",
    "D. Brakes do not need to be checked — they are always working"
   ],
-  "correct": "A",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Test your brakes at low speed at the start of any journey. The pedal should feel firm, not spongy or travel too far. Any concerns should be investigated by a mechanic immediately.",
   "hcRule": "Rule 89",
@@ -2223,12 +2223,12 @@ const QUESTIONS = [
   "subcategory": "mirrors",
   "question": "You notice your rear-view mirror is cracked and misted. What should you do?",
   "options": [
-   "A. Drive carefully using just wing mirrors",
-   "B. Get it replaced before driving as it impairs rear visibility",
+   "A. Get it replaced before driving as it impairs rear visibility",
+   "B. Drive carefully using just wing mirrors",
    "C. Tape over the crack temporarily",
    "D. It is legal to drive without a rear-view mirror"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "While you are legally required to have at least two mirrors providing rear view (and interior if fitted), a cracked or obscured mirror impairs visibility and should be replaced.",
   "hcRule": "Rule 161",
@@ -2260,11 +2260,11 @@ const QUESTIONS = [
   "question": "When should you use rear fog lights?",
   "options": [
    "A. Any time it is raining",
-   "B. When visibility falls below 100 metres",
-   "C. Whenever driving at night",
+   "B. Whenever driving at night",
+   "C. When visibility falls below 100 metres",
    "D. Whenever driving in built-up areas at night"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Rear fog lights should be used only when visibility is seriously reduced — generally when you cannot see more than 100 metres. Using them unnecessarily can dazzle following drivers.",
   "hcRule": "Rule 226",
@@ -2278,11 +2278,11 @@ const QUESTIONS = [
   "question": "When checking engine oil, where should you park and what precaution should you take?",
   "options": [
    "A. Park on a slope facing uphill for accuracy",
-   "B. Park on level ground and check the oil cold, or wait several minutes after switching off",
-   "C. Check the oil while the engine is running",
+   "B. Check the oil while the engine is running",
+   "C. Park on level ground and check the oil cold, or wait several minutes after switching off",
    "D. Check the oil immediately after a long drive"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Check oil on a level surface. After driving, wait 5-10 minutes for oil to drain back to the sump for an accurate reading. Checking on a slope or while hot gives an inaccurate result.",
   "hcRule": "Rule 89",
@@ -2296,11 +2296,11 @@ const QUESTIONS = [
   "question": "What should you do if you have a blow-out (tyre bursts) at motorway speed?",
   "options": [
    "A. Brake hard and stop immediately",
-   "B. Grip the wheel firmly, ease off the accelerator, and steer in a straight line before slowing gradually",
-   "C. Swerve to the hard shoulder immediately",
-   "D. Change gear to slow down"
+   "B. Swerve to the hard shoulder immediately",
+   "C. Change gear to slow down",
+   "D. Grip the wheel firmly, ease off the accelerator, and steer in a straight line before slowing gradually"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "A blowout at speed can pull the car violently. Grip the wheel firmly, do not brake sharply. Ease off the accelerator, maintain direction, and slow gradually before moving to the hard shoulder.",
   "hcRule": "",
@@ -2314,11 +2314,11 @@ const QUESTIONS = [
   "question": "When driving at night, when should you switch from full beam to dipped headlights?",
   "options": [
    "A. When passing street lights",
-   "B. When approaching oncoming vehicles or when you can see the tail lights of a vehicle ahead",
-   "C. Only in 30 mph zones",
+   "B. Only in 30 mph zones",
+   "C. When approaching oncoming vehicles or when you can see the tail lights of a vehicle ahead",
    "D. Only when flashed by oncoming traffic"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Switch to dipped headlights when you can see oncoming vehicles or the tail lights of a vehicle you are following to avoid dazzling them. Use full beam only on unlit roads when no one is nearby.",
   "hcRule": "Rule 114",
@@ -2367,12 +2367,12 @@ const QUESTIONS = [
   "subcategory": "mirrors",
   "question": "Why should you set your mirrors BEFORE you start a journey?",
   "options": [
-   "A. Mirrors can only be adjusted when the engine is off",
-   "B. To ensure you have full visibility of the road behind before you begin moving",
+   "A. To ensure you have full visibility of the road behind before you begin moving",
+   "B. Mirrors can only be adjusted when the engine is off",
    "C. Insurance requires mirrors to be set before each trip",
    "D. Mirrors move during driving and need resetting"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Adjusting mirrors while moving is dangerous. Set them before your journey so you can see behind without having to move your head excessively, giving you maximum awareness.",
   "hcRule": "Rule 97",
@@ -2385,12 +2385,12 @@ const QUESTIONS = [
   "subcategory": "tyres",
   "question": "What does a tyre sidewall bulge indicate?",
   "options": [
-   "A. Normal wear pattern",
-   "B. Internal structural damage — the tyre could fail at any time and must be replaced immediately",
+   "A. Internal structural damage — the tyre could fail at any time and must be replaced immediately",
+   "B. Normal wear pattern",
    "C. The tyre is over-inflated",
    "D. The tyre is suitable for fitting a tube"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "A bulge in the sidewall indicates internal structural damage, usually from a kerb strike or pothole. The tyre can fail catastrophically at speed. Stop driving and replace the tyre.",
   "hcRule": "Rule 89",
@@ -2475,12 +2475,12 @@ const QUESTIONS = [
   "subcategory": "checks",
   "question": "What should the windscreen washer bottle contain in winter?",
   "options": [
-   "A. Plain water",
-   "B. Washing-up liquid diluted in water",
-   "C. Screenwash with antifreeze additive suitable for freezing temperatures",
+   "A. Screenwash with antifreeze additive suitable for freezing temperatures",
+   "B. Plain water",
+   "C. Washing-up liquid diluted in water",
    "D. Engine antifreeze"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Plain water freezes and can crack the washer bottle and tubes. Use a proper screenwash with antifreeze additive. In winter, increase the concentration to handle sub-zero temperatures.",
   "hcRule": "Rule 229",
@@ -2494,11 +2494,11 @@ const QUESTIONS = [
   "question": "Your vehicle pulls to one side when you brake. What could this indicate?",
   "options": [
    "A. The road is cambered — it is normal",
-   "B. A brake fault on one side, uneven tyre pressure, or a worn suspension component",
-   "C. Fuel is running low",
+   "B. Fuel is running low",
+   "C. A brake fault on one side, uneven tyre pressure, or a worn suspension component",
    "D. You need to change gears"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "A vehicle that pulls to one side when braking may have a seized brake caliper, uneven tyre pressure, or worn suspension. This is a safety issue that requires mechanical inspection.",
   "hcRule": "Rule 89",
@@ -2530,11 +2530,11 @@ const QUESTIONS = [
   "question": "Who is responsible for ensuring passengers under 14 years wear a seat belt or use an appropriate child restraint?",
   "options": [
    "A. The child's parents",
-   "B. The driver of the vehicle",
-   "C. The passenger themselves",
+   "B. The passenger themselves",
+   "C. The driver of the vehicle",
    "D. All adults in the vehicle equally"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "The driver is legally responsible for ensuring children under 14 are wearing a seat belt or using the appropriate child restraint. Adults over 14 are responsible for themselves.",
   "hcRule": "Rule 100",
@@ -2548,11 +2548,11 @@ const QUESTIONS = [
   "question": "Why should a rear-facing baby seat NEVER be placed in a seat with an active frontal airbag?",
   "options": [
    "A. The baby may be frightened by the airbag light",
-   "B. If the airbag deploys it can strike the back of the baby seat with fatal force",
-   "C. It is a legal requirement but not a safety issue",
-   "D. The baby's weight may accidentally trigger the airbag"
+   "B. It is a legal requirement but not a safety issue",
+   "C. The baby's weight may accidentally trigger the airbag",
+   "D. If the airbag deploys it can strike the back of the baby seat with fatal force"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "A deploying airbag strikes the back of a rear-facing child seat with enormous force, potentially killing the child. Never use a rear-facing baby seat in a seat with an active airbag.",
   "hcRule": "Rule 101",
@@ -2566,11 +2566,11 @@ const QUESTIONS = [
   "question": "What child restraint group is suitable for babies from birth up to 13 kg (about 15 months)?",
   "options": [
    "A. Group 1",
-   "B. Group 0 / 0+",
-   "C. Group 2",
-   "D. Group 3"
+   "B. Group 2",
+   "C. Group 3",
+   "D. Group 0 / 0+"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Group 0 and 0+ restraints are rear-facing infant carriers for babies from birth up to 10 kg (Group 0) or 13 kg (Group 0+). They must be fitted rear-facing.",
   "hcRule": "Rule 102",
@@ -2601,12 +2601,12 @@ const QUESTIONS = [
   "subcategory": "seat-belts",
   "question": "Is there an exemption from wearing a seat belt for delivery drivers making frequent stops?",
   "options": [
-   "A. No — all drivers must wear a seat belt at all times",
-   "B. Yes — drivers who make frequent stops during a local delivery round can be exempt",
+   "A. Yes — drivers who make frequent stops during a local delivery round can be exempt",
+   "B. No — all drivers must wear a seat belt at all times",
    "C. Yes — but only on roads with a 20 mph limit",
    "D. Yes — but only in a vehicle under 3.5 tonnes"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "Drivers making deliveries or collections frequently during a journey of less than 50 metres at a time may be exempt from wearing a seat belt during that local delivery work. This is a specific legal exemption.",
   "hcRule": "Rule 100",
@@ -2638,11 +2638,11 @@ const QUESTIONS = [
   "question": "What should you check about your seat belt before each journey?",
   "options": [
    "A. That it is the same colour as the interior",
-   "B. That it clicks securely, the strap is not frayed, and the recoil mechanism works",
-   "C. That it matches the current MOT certificate",
+   "B. That it matches the current MOT certificate",
+   "C. That it clicks securely, the strap is not frayed, and the recoil mechanism works",
    "D. Nothing — seat belts do not require regular checks"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Inspect your seat belt for damage: check the latch clicks firmly, the strap recoils properly, and the webbing is not frayed or cut. A faulty seat belt may not protect you in an accident.",
   "hcRule": "Rule 97",
@@ -2655,17 +2655,17 @@ const QUESTIONS = [
   "subcategory": "child-seats",
   "question": "When can a child travel without a child car seat in a taxi?",
   "options": [
-   "A. Never — taxis must always have child seats",
-   "B. If no child seat is available — the child must then sit in the rear and can wear an adult belt if over 3",
-   "C. Children under 3 may travel without restraint in a taxi's rear seat",
+   "A. If no child seat is available — the child must then sit in the rear and can wear an adult belt if over 3",
+   "B. Never — taxis must always have child seats",
+   "C. Children under 3 may travel in the front seat of a taxi without a child seat",
    "D. Children are always exempt in taxis"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "In licensed taxis without a child seat available, children aged 3+ can travel in the rear wearing an adult belt if available. Children under 3 can travel without restraint in the rear. This is a specific taxi exemption.",
-  "hcRule": "Rule 102",
+  "hcRule": "Rule 99",
   "imageUrl": null,
-  "hint": "Rule 102: taxis have a limited exemption when a suitable seat is not on board, with age and seating conditions."
+  "hint": "Rule 99: taxis have a limited exemption when a suitable seat is not on board - the child must sit in the rear and an adult belt may be used from age 3."
  },
  {
   "id": "Q149",
@@ -2675,10 +2675,10 @@ const QUESTIONS = [
   "options": [
    "A. At shoulder height",
    "B. At the height of your chin",
-   "C. At least as high as your eyes or the top of your ears",
-   "D. Below the nape of your neck"
+   "C. Below the nape of your neck",
+   "D. At least as high as your eyes or the top of your ears"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Adjust the head restraint so its top is at least as high as your eyes or the top of your ears. Too low and it acts as a pivot rather than a support in a crash.",
   "hcRule": "Rule 97",
@@ -2710,11 +2710,11 @@ const QUESTIONS = [
   "question": "Can an airbag cause injury?",
   "options": [
    "A. No — airbags are completely safe",
-   "B. Yes — they deploy with great force and can injure occupants who are too close or out of position",
-   "C. Only if they malfunction",
-   "D. Only to rear passengers"
+   "B. Only if they malfunction",
+   "C. Only to rear passengers",
+   "D. Yes — they deploy with great force and can injure occupants who are too close or out of position"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Airbags deploy explosively in milliseconds. Sitting too close, or being out of position, can result in injuries from the bag itself. Always wear a seat belt and maintain correct seating position.",
   "hcRule": "Rule 97",
@@ -2728,11 +2728,11 @@ const QUESTIONS = [
   "question": "What is the i-Size (R129) regulation that applies to modern child seats?",
   "options": [
    "A. A size limit for child seats in small cars",
-   "B. A European safety standard that requires rear-facing use until 15 months and tests for side impact",
-   "C. An international standard only applicable to premium vehicles",
+   "B. An international standard only applicable to premium vehicles",
+   "C. A European safety standard that requires rear-facing use until 15 months and tests for side impact",
    "D. A rule that bans child seats in front passenger seats"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "hard",
   "explanation": "i-Size (ECE R129) is a modern EU standard requiring rear-facing use until at least 15 months, improved side-impact testing, and simpler vehicle fit compatibility via ISOFIX.",
   "hcRule": "Rule 102",
@@ -2746,11 +2746,11 @@ const QUESTIONS = [
   "question": "Is it legal to wear a seat belt across the body but under the arm (armpit) rather than across the chest?",
   "options": [
    "A. Yes — any method of wearing the belt is legal",
-   "B. No — this does not protect the upper body and is a misuse of the belt",
-   "C. Yes — this is recommended for pregnant women",
+   "B. Yes — this is recommended for pregnant women",
+   "C. No — this does not protect the upper body and is a misuse of the belt",
    "D. Yes — if the vehicle is over 10 years old"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Wearing the shoulder belt under the arm does not protect the chest and ribs and can cause serious abdominal injuries. Seat belts must be worn across the chest and lap as designed.",
   "hcRule": "Rule 100",
@@ -2764,11 +2764,11 @@ const QUESTIONS = [
   "question": "How should a head restraint fit relative to the back of your head?",
   "options": [
    "A. With a 10 cm gap for comfort",
-   "B. As close as possible to the back of the head (ideally touching), with no large gap",
-   "C. With your head tilted forward touching the restraint",
+   "B. With your head tilted forward touching the restraint",
+   "C. As close as possible to the back of the head (ideally touching), with no large gap",
    "D. Position doesn't matter for safety"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "The closer the head restraint is to the back of your head, the more quickly it will support it in a rear impact. A large gap reduces its effectiveness in preventing whiplash.",
   "hcRule": "Rule 97",
@@ -2799,12 +2799,12 @@ const QUESTIONS = [
   "subcategory": "airbags",
   "question": "When replacing a steering wheel that has an airbag, what should you always do?",
   "options": [
-   "A. Disconnect the airbag system first — accidental deployment is dangerous",
-   "B. Keep the airbag connected so it stays active during fitting",
-   "C. Leave the engine running to power the airbag",
+   "A. Keep the airbag connected so it stays active during fitting",
+   "B. Leave the engine running to power the airbag",
+   "C. Disconnect the airbag system first — accidental deployment is dangerous",
    "D. Nothing special is required"
   ],
-  "correct": "A",
+  "correct": "C",
   "difficulty": "hard",
   "explanation": "Airbag systems must always be disabled (via the battery or system fuse) before working on the steering wheel. An accidental deployment can cause serious injury to anyone nearby.",
   "hcRule": "Rule 97",
@@ -2818,11 +2818,11 @@ const QUESTIONS = [
   "question": "At what age or size can a child legally travel without a child car seat in the UK?",
   "options": [
    "A. When they turn 10",
-   "B. When they are 135 cm tall or turn 12, whichever comes first",
-   "C. When they reach 50 kg",
-   "D. From age 7 if they wear an adult belt"
+   "B. When they reach 50 kg",
+   "C. From age 7 if they wear an adult belt",
+   "D. When they are 135 cm tall or turn 12, whichever comes first"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Children must use an appropriate child restraint until they are 135 cm tall or turn 12 years old, whichever comes first. After this they can use an adult seat belt.",
   "hcRule": "Rule 102",
@@ -2835,12 +2835,12 @@ const QUESTIONS = [
   "subcategory": "seat-belts",
   "question": "Which vehicle type does NOT always require seat belts for passengers?",
   "options": [
-   "A. Sports cars",
-   "B. Older vehicles manufactured before seat belt regulations applied",
+   "A. Older vehicles manufactured before seat belt regulations applied",
+   "B. Sports cars",
    "C. Electric vehicles",
    "D. 4x4 off-road vehicles"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "Vehicles manufactured before seat belt fitting regulations came into effect may not have them. However, modern vehicles and all post-regulation vehicles must have seat belts.",
   "hcRule": "Rule 100",
@@ -2853,12 +2853,12 @@ const QUESTIONS = [
   "subcategory": "airbags",
   "question": "Does the presence of airbags mean you do not need to wear a seat belt?",
   "options": [
-   "A. Yes — modern airbags replace seat belts",
-   "B. No — airbags are supplementary restraints; they work WITH seat belts, not instead of them",
+   "A. No — airbags are supplementary restraints; they work WITH seat belts, not instead of them",
+   "B. Yes — modern airbags replace seat belts",
    "C. Only if there are front and side airbags",
    "D. Only at speeds below 40 mph"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Airbags are Supplemental Restraint Systems (SRS) designed to work with seat belts. Without a seat belt, an inflating airbag can cause fatal injuries. Always wear your seat belt.",
   "hcRule": "Rule 97",
@@ -2871,12 +2871,12 @@ const QUESTIONS = [
   "subcategory": "child-seats",
   "question": "What does ISOFIX mean?",
   "options": [
-   "A. A type of car insurance for child passengers",
-   "B. An international standard for attaching child seats directly to the car chassis via metal anchor points",
+   "A. An international standard for attaching child seats directly to the car chassis via metal anchor points",
+   "B. A type of car insurance for child passengers",
    "C. A brand of child car seat",
    "D. A repair kit for broken child seats"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "ISOFIX is a standardised connection system that anchors child seats directly to the vehicle's chassis via metal brackets. It is more secure than using a seat belt alone and reduces incorrect fitting.",
   "hcRule": "Rule 102",
@@ -2889,12 +2889,12 @@ const QUESTIONS = [
   "subcategory": "speed-limits",
   "question": "What is the national speed limit for a car on a single carriageway road in the UK (unless otherwise signed)?",
   "options": [
-   "A. 50 mph",
-   "B. 60 mph",
+   "A. 60 mph",
+   "B. 50 mph",
    "C. 70 mph",
    "D. 55 mph"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "The national speed limit on a single carriageway for cars and motorcycles is 60 mph. On a dual carriageway or motorway it is 70 mph. This is indicated by the circular white sign with a diagonal black stripe.",
   "hcRule": "Rule 124",
@@ -2908,11 +2908,11 @@ const QUESTIONS = [
   "question": "What is the speed limit for a car towing a caravan on a motorway?",
   "options": [
    "A. 50 mph",
-   "B. 60 mph",
-   "C. 70 mph",
-   "D. 55 mph"
+   "B. 70 mph",
+   "C. 55 mph",
+   "D. 60 mph"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Cars towing caravans or trailers are limited to 60 mph on motorways and dual carriageways, and 50 mph on single carriageways. They are also not permitted to use the right-hand lane on a 3-lane motorway.",
   "hcRule": "Rule 124",
@@ -2926,11 +2926,11 @@ const QUESTIONS = [
   "question": "On a three-lane motorway, when is it legal to use the right-hand lane?",
   "options": [
    "A. Whenever you wish",
-   "B. Only when overtaking and you must return to the left when it is safe",
-   "C. Only for long-distance travel",
+   "B. Only for long-distance travel",
+   "C. Only when overtaking and you must return to the left when it is safe",
    "D. In congested traffic at all times"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "The right-hand lane of a motorway is for overtaking only. You must move back to the left as soon as it is safe to do so after overtaking. Travelling in the right lane unnecessarily is 'lane hogging'.",
   "hcRule": "Rule 264",
@@ -2944,11 +2944,11 @@ const QUESTIONS = [
   "question": "At a T-junction with no markings, who has priority?",
   "options": [
    "A. The driver turning right always has priority",
-   "B. Vehicles on the major road have priority over those emerging from the minor road",
-   "C. The first car to arrive has priority",
+   "B. The first car to arrive has priority",
+   "C. Vehicles on the major road have priority over those emerging from the minor road",
    "D. All vehicles have equal priority — negotiate between yourselves"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "At an unmarked T-junction, the vehicle on the continuing road (major road) generally has priority over those joining it from the minor road. Always give way to traffic on the road you are joining.",
   "hcRule": "Rule 172",
@@ -2961,12 +2961,12 @@ const QUESTIONS = [
   "subcategory": "roundabouts",
   "question": "When approaching a roundabout, who has priority?",
   "options": [
-   "A. Vehicles entering the roundabout",
-   "B. Vehicles already ON the roundabout (circulating traffic)",
+   "A. Vehicles already ON the roundabout (circulating traffic)",
+   "B. Vehicles entering the roundabout",
    "C. The largest vehicle",
    "D. Traffic coming from the right on the approach"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "At a roundabout, you must give way to traffic already circulating on the roundabout (from the right). Only enter when there is a safe gap.",
   "hcRule": "Rule 185",
@@ -2979,12 +2979,12 @@ const QUESTIONS = [
   "subcategory": "lane-discipline",
   "question": "What is 'lane hogging' on a motorway?",
   "options": [
-   "A. Driving in the left lane at all times",
-   "B. Driving continuously in the middle or right lane without overtaking",
+   "A. Driving continuously in the middle or right lane without overtaking",
+   "B. Driving in the left lane at all times",
    "C. Overtaking other vehicles repeatedly",
    "D. Driving below the national speed limit"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Lane hogging — staying in the middle or right lane when the left lane is clear — is illegal and can attract a fixed penalty. Always move back to the left after overtaking.",
   "hcRule": "Rule 264",
@@ -2998,11 +2998,11 @@ const QUESTIONS = [
   "question": "What is the default speed limit in a built-up area with street lighting in England or Scotland?",
   "options": [
    "A. 20 mph",
-   "B. 30 mph",
-   "C. 40 mph",
-   "D. 50 mph"
+   "B. 40 mph",
+   "C. 50 mph",
+   "D. 30 mph"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "In England and Scotland, built-up areas with street lighting (lamps less than 200 yards apart) have a default limit of 30 mph unless signs say otherwise. In Wales the default on restricted roads is 20 mph.",
   "hcRule": "Rule 124",
@@ -3015,12 +3015,12 @@ const QUESTIONS = [
   "subcategory": "junctions",
   "question": "At a junction, you want to turn right but cannot see past vehicles parked near the junction. What should you do?",
   "options": [
-   "A. Edge out quickly and rely on other drivers to stop",
-   "B. Sound your horn and proceed",
-   "C. Creep forward cautiously until you can see clearly, waiting for a safe gap",
+   "A. Creep forward cautiously until you can see clearly, waiting for a safe gap",
+   "B. Edge out quickly and rely on other drivers to stop",
+   "C. Sound your horn and proceed",
    "D. Wait for another driver to signal it is safe"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Creep slowly forward until you can see clearly in both directions. Never rely on other drivers to warn you. Never pull out until you are certain it is safe.",
   "hcRule": "Rule 170",
@@ -3034,11 +3034,11 @@ const QUESTIONS = [
   "question": "You are at a roundabout and want to turn right (take the third exit). Which lane should you approach in?",
   "options": [
    "A. Left lane",
-   "B. Either lane depending on signs/markings",
-   "C. Right lane",
+   "B. Right lane",
+   "C. Either lane depending on signs/markings",
    "D. Straight-ahead lane"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "medium",
   "explanation": "For exits past the 12 o'clock position (generally right turns or U-turns), approach in the right lane. Signal right on approach, keep right on the roundabout, signal left AFTER passing the exit before yours.",
   "hcRule": "Rule 186",
@@ -3052,11 +3052,11 @@ const QUESTIONS = [
   "question": "What does a solid white line along the centre of a road mean?",
   "options": [
    "A. You may overtake if safe",
-   "B. You must not cross or straddle the line",
-   "C. A lane for cyclists only",
+   "B. A lane for cyclists only",
+   "C. You must not cross or straddle the line",
    "D. A pedestrian crossing area"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "A solid white centre line means you must not cross or straddle it. It is used where overtaking is dangerous — typically on bends, hills, or near junctions. A hazard warning line (long dashes) means do not cross unless safe.",
   "hcRule": "Rule 128",
@@ -3070,11 +3070,11 @@ const QUESTIONS = [
   "question": "What does a 'GIVE WAY' double dotted white line across the road mean?",
   "options": [
    "A. You must stop completely",
-   "B. You must give way to traffic on the major road before crossing",
-   "C. You have priority",
-   "D. Slow down to 20 mph"
+   "B. You have priority",
+   "C. Slow down to 20 mph",
+   "D. You must give way to traffic on the major road before crossing"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "A give way line (two broken white lines) means you must give priority to traffic on the road you are joining. You do not have to stop unless necessary.",
   "hcRule": "Rule 172",
@@ -3087,12 +3087,12 @@ const QUESTIONS = [
   "subcategory": "speed-limits",
   "question": "What speed limit applies to a car on a motorway during a 'smart motorway' variable speed limit display showing '50'?",
   "options": [
-   "A. 50 mph is advisory only",
-   "B. 50 mph is the mandatory maximum and enforced by cameras",
+   "A. 50 mph is the mandatory maximum and enforced by cameras",
+   "B. 50 mph is advisory only",
    "C. 60 mph is still the limit — 50 is a suggestion",
    "D. Only heavy vehicles are restricted to 50"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Variable speed limits displayed on smart motorway gantries are mandatory when displayed on a red-ringed sign. They are enforced by average speed cameras. Treat them the same as any fixed speed limit.",
   "hcRule": "Rule 261",
@@ -3124,11 +3124,11 @@ const QUESTIONS = [
   "question": "At a mini roundabout, which direction do you go around?",
   "options": [
    "A. Clockwise",
-   "B. Anticlockwise",
-   "C. Either direction if the road is clear",
-   "D. Straight over the central marking"
+   "B. Either direction if the road is clear",
+   "C. Straight over the central marking",
+   "D. Anticlockwise"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "At a mini roundabout, as with all UK roundabouts, you travel anticlockwise around the central marking. You must give way to the right as usual.",
   "hcRule": "Rule 187",
@@ -3141,12 +3141,12 @@ const QUESTIONS = [
   "subcategory": "junctions",
   "question": "You are turning right from a major road into a minor road. What should you do if an oncoming vehicle is also turning right?",
   "options": [
-   "A. You have priority — proceed first",
-   "B. Normally pass offside-to-offside (right side to right side) if the road layout allows it",
+   "A. Normally pass offside-to-offside (right side to right side) if the road layout allows it",
+   "B. You have priority — proceed first",
    "C. Stop and wait for the other vehicle to complete its turn",
    "D. Both vehicles should proceed simultaneously"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "When two vehicles are both turning right, the safest method is offside-to-offside (passing each other driver's side to driver's side). This allows both drivers to see oncoming traffic. Follow road markings where they indicate otherwise.",
   "hcRule": "Rule 181",
@@ -3160,11 +3160,11 @@ const QUESTIONS = [
   "question": "What is the speed limit for a car on a dual carriageway?",
   "options": [
    "A. 60 mph",
-   "B. 70 mph",
-   "C. 80 mph",
+   "B. 80 mph",
+   "C. 70 mph",
    "D. The same as a single carriageway"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "The national speed limit for cars on a dual carriageway is 70 mph. Some stretches may have lower limits shown on signs. Vehicles towing trailers are limited to 60 mph.",
   "hcRule": "Rule 124",
@@ -3178,16 +3178,16 @@ const QUESTIONS = [
   "question": "You are on a motorway approaching an exit. When should you move to the left lane to exit?",
   "options": [
    "A. At the exit sign",
-   "B. Start moving left in good time before the exit, but do not cut across lanes suddenly",
-   "C. Only after passing the countdown markers",
-   "D. Signal and move over all lanes at once at the 300-yard marker"
+   "B. Only after passing the countdown markers",
+   "C. Signal and move over all lanes at once at the 300-yard marker",
+   "D. Start moving left in good time before the exit, but do not cut across lanes suddenly"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Plan ahead and begin moving to the left lane well before your exit. Use the countdown markers (three, two, one bar) to monitor your approach. Do not cut across lanes at the last second.",
-  "hcRule": "Rule 261",
+  "hcRule": "Rule 273",
   "imageUrl": null,
-  "hint": "Rule 261: plan ahead and move left early, letting the countdown markers confirm your exit rather than start it."
+  "hint": "Rule 273: plan ahead and move into the left lane well before your exit - the countdown markers confirm it, they don't start it."
  },
  {
   "id": "Q178",
@@ -3196,11 +3196,11 @@ const QUESTIONS = [
   "question": "When emerging from a side road at a T-junction with a give way line, when can you safely enter the major road?",
   "options": [
    "A. When the major road appears clear at a distance",
-   "B. When there is a gap in traffic that is clearly sufficient to complete your manoeuvre safely",
-   "C. When a vehicle on the major road slows down",
-   "D. When another car in the side road toots their horn"
+   "B. When a vehicle on the major road slows down",
+   "C. When another car in the side road toots their horn",
+   "D. When there is a gap in traffic that is clearly sufficient to complete your manoeuvre safely"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "You must be certain there is a safe gap large enough for your complete manoeuvre before emerging. Do not rely on vehicles slowing — they may not. Never emerge on hope.",
   "hcRule": "Rule 172",
@@ -3232,11 +3232,11 @@ const QUESTIONS = [
   "question": "You are driving on a road where the speed limit is 30 mph and you regularly drive at 35 mph. What risk does this present?",
   "options": [
    "A. No risk — 35 mph is close enough",
-   "B. You risk a fixed penalty notice, penalty points, and increased stopping distance puts pedestrians at greater risk",
-   "C. Only a risk during school hours",
+   "B. Only a risk during school hours",
+   "C. You risk a fixed penalty notice, penalty points, and increased stopping distance puts pedestrians at greater risk",
    "D. Risk only if wet roads are present"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Even slightly exceeding the speed limit is illegal and increases stopping distances. In a 30 mph zone, even a few mph extra dramatically reduces reaction time to protect pedestrians.",
   "hcRule": "Rule 124",
@@ -3249,12 +3249,12 @@ const QUESTIONS = [
   "subcategory": "lane-discipline",
   "question": "What do diagonal white stripes (chevrons) on the road indicate?",
   "options": [
-   "A. A cycle lane",
-   "B. A separation area to divide lanes of traffic — you must not enter this area unless instructed by signs",
+   "A. A separation area to divide lanes of traffic — you must not enter this area unless instructed by signs",
+   "B. A cycle lane",
    "C. A bus lane",
    "D. A pedestrian crossing zone"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Diagonal white stripes or chevrons mark separation areas used to protect traffic turning right or to separate opposing traffic. You must not enter a hatched area bounded by a solid white line.",
   "hcRule": "Rule 130",
@@ -3267,12 +3267,12 @@ const QUESTIONS = [
   "subcategory": "junctions",
   "question": "What does a flashing amber traffic light at a junction mean?",
   "options": [
-   "A. Stop — red is about to show",
-   "B. Give way to pedestrians on the crossing — you may proceed with caution if the crossing is clear",
+   "A. Give way to pedestrians on the crossing — you may proceed with caution if the crossing is clear",
+   "B. Stop — red is about to show",
    "C. All vehicles have right of way",
    "D. The traffic light system has failed — treat as a give way"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "A flashing amber light at a pelican crossing means you may proceed only if the crossing is clear. Give way to any pedestrians still on the crossing.",
   "hcRule": "Rule 196",
@@ -3286,11 +3286,11 @@ const QUESTIONS = [
   "question": "What shape are UK warning signs?",
   "options": [
    "A. Circular with red border",
-   "B. Rectangular",
-   "C. Triangular with red border",
+   "B. Triangular with red border",
+   "C. Rectangular",
    "D. Diamond-shaped"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "Warning signs are triangular with a red border on a white background. They warn of hazards ahead such as bends, junctions, schools, and level crossings.",
   "hcRule": "Rule 109",
@@ -3303,12 +3303,12 @@ const QUESTIONS = [
   "subcategory": "mandatory-signs",
   "question": "What do circular signs with a red border indicate?",
   "options": [
-   "A. Information",
-   "B. Prohibition or restriction — you must not do the thing shown",
+   "A. Prohibition or restriction — you must not do the thing shown",
+   "B. Information",
    "C. Direction",
    "D. Warning"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Circular signs with a red border are prohibitory signs — they tell you what you MUST NOT do (e.g., no entry, speed limit, no overtaking). They are mandatory.",
   "hcRule": "Rule 109",
@@ -3322,11 +3322,11 @@ const QUESTIONS = [
   "question": "What does a circular blue sign with a white arrow pointing upwards mean?",
   "options": [
    "A. Right of way for oncoming traffic",
-   "B. Ahead only — you must proceed straight ahead at the junction",
-   "C. Road narrows — keep left",
+   "B. Road narrows — keep left",
+   "C. Ahead only — you must proceed straight ahead at the junction",
    "D. Motorway ahead"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Blue circles give positive instructions you must follow. A white arrow pointing up means ahead only: at the junction you must go straight on. A one-way street is a blue rectangle, not a circle.",
   "hcRule": "Traffic signs",
@@ -3340,11 +3340,11 @@ const QUESTIONS = [
   "question": "What colour are motorway information signs?",
   "options": [
    "A. Green",
-   "B. White",
-   "C. Blue",
+   "B. Blue",
+   "C. White",
    "D. Yellow"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "Motorway signs have blue backgrounds. Green signs are used on primary routes (A roads). White signs are used on local roads. Brown signs indicate tourist attractions.",
   "hcRule": "Rule 109",
@@ -3357,12 +3357,12 @@ const QUESTIONS = [
   "subcategory": "road-markings",
   "question": "What does a yellow cross painted on a junction box in the road mean?",
   "options": [
-   "A. Cyclists have priority here",
-   "B. You must not enter the box unless your exit is clear",
+   "A. You must not enter the box unless your exit is clear",
+   "B. Cyclists have priority here",
    "C. Stop and give way",
    "D. No vehicles over 3.5 tonnes"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A yellow box junction prevents vehicles blocking the junction. You must not enter until your exit is clear. Exception: you may enter to turn right if only oncoming traffic or vehicles turning right block you.",
   "hcRule": "Rule 174",
@@ -3375,17 +3375,17 @@ const QUESTIONS = [
   "subcategory": "warning-signs",
   "question": "A triangular sign showing a silhouette of a child with a flag. What does this mean?",
   "options": [
-   "A. Children's hospital ahead",
-   "B. School crossing patrol ahead — be prepared to stop",
+   "A. School crossing patrol ahead — be prepared to stop",
+   "B. Children's hospital ahead",
    "C. Playground on the right",
    "D. School zone speed camera"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "This sign warns of a school crossing patrol (lollipop person) ahead. You must stop when the crossing patrol shows their stop sign — this is a legal requirement.",
-  "hcRule": "Rule 195",
+  "hcRule": "Rule 210",
   "imageUrl": null,
-  "hint": "Rule 195: a figure carrying a flag warns of a patrol that can stop traffic, and their sign must be obeyed."
+  "hint": "Rule 210: you MUST stop when a school crossing patrol shows a 'Stop for children' sign."
  },
  {
   "id": "Q189",
@@ -3411,12 +3411,12 @@ const QUESTIONS = [
   "subcategory": "road-markings",
   "question": "What do zigzag white lines on either side of a zebra crossing mean?",
   "options": [
-   "A. No parking at any time on the zigzag area",
-   "B. Emergency stopping only",
+   "A. Emergency stopping only",
+   "B. No parking at any time on the zigzag area",
    "C. Loading bay restrictions",
    "D. Bus only zone"
   ],
-  "correct": "A",
+  "correct": "B",
   "difficulty": "medium",
   "explanation": "The zigzag markings on approaches to zebra crossings prohibit parking or overtaking. They ensure pedestrians and drivers have clear sightlines at the crossing.",
   "hcRule": "Rule 191",
@@ -3431,10 +3431,10 @@ const QUESTIONS = [
   "options": [
    "A. CCTV surveillance area",
    "B. Scenic viewpoint — photography recommended",
-   "C. Speed camera ahead",
-   "D. A tourist attraction or place of historic interest"
+   "C. A tourist attraction or place of historic interest",
+   "D. Speed camera ahead"
   ],
-  "correct": "D",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Brown signs with white symbols indicate tourist attractions and places of interest — historic houses, museums, theme parks, country parks, etc.",
   "hcRule": "Rule 109",
@@ -3448,11 +3448,11 @@ const QUESTIONS = [
   "question": "A triangular warning sign with a red border shows a train, with no barrier or gate drawn. What does it warn of?",
   "options": [
    "A. Speed camera ahead",
-   "B. Level crossing without a barrier or gate ahead",
-   "C. Railway station ahead",
-   "D. Train yard — no entry"
+   "B. Railway station ahead",
+   "C. Train yard — no entry",
+   "D. Level crossing without a barrier or gate ahead"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "The triangle showing a train with no barrier or gate warns of an unguarded level crossing. A gate or fence on the sign means a crossing with a barrier or gate. Stop, look and listen for trains before crossing.",
   "hcRule": "Rule 291",
@@ -3465,12 +3465,12 @@ const QUESTIONS = [
   "subcategory": "mandatory-signs",
   "question": "What does a circular sign with a red border and the number '30' inside mean?",
   "options": [
-   "A. Minimum speed 30 mph",
-   "B. Maximum speed limit of 30 mph",
+   "A. Maximum speed limit of 30 mph",
+   "B. Minimum speed 30 mph",
    "C. Speed camera at 30 mph",
    "D. Recommended speed of 30 mph"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A circular sign with a red border and a number is a mandatory maximum speed limit. You must not exceed this speed. A circular blue sign with a number is a minimum speed limit.",
   "hcRule": "Rule 124",
@@ -3537,12 +3537,12 @@ const QUESTIONS = [
   "subcategory": "road-markings",
   "question": "What do double yellow lines mean?",
   "options": [
-   "A. No parking between 8am and 6pm",
-   "B. No waiting at any time",
+   "A. No waiting at any time",
+   "B. No parking between 8am and 6pm",
    "C. No loading at any time",
    "D. Residents parking only"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Double yellow lines mean no waiting (parking) at any time of day on any day, including Sundays and bank holidays. Breaking this restriction risks a penalty charge notice (PCN).",
   "hcRule": "Rule 238",
@@ -3555,12 +3555,12 @@ const QUESTIONS = [
   "subcategory": "mandatory-signs",
   "question": "What does a red circle with a white horizontal bar across it mean?",
   "options": [
-   "A. No vehicles over 7.5 tonnes",
-   "B. No entry for vehicular traffic",
+   "A. No entry for vehicular traffic",
+   "B. No vehicles over 7.5 tonnes",
    "C. No overtaking",
    "D. No waiting"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "The 'no entry' sign — a red circle with a white horizontal bar — prohibits all vehicular traffic from entering that road. It is a one-way road entry from the wrong direction.",
   "hcRule": "Rule 109",
@@ -3575,10 +3575,10 @@ const QUESTIONS = [
   "options": [
    "A. Motorway direction",
    "B. Tourist attraction",
-   "C. Direction of travel on primary A-roads",
-   "D. Cycle route"
+   "C. Cycle route",
+   "D. Direction of travel on primary A-roads"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Green rectangular signs indicate primary route directions on major A-roads. Blue is for motorways, white for local roads, brown for tourist attractions, and yellow for temporary diversions.",
   "hcRule": "Rule 109",
@@ -3591,12 +3591,12 @@ const QUESTIONS = [
   "subcategory": "warning-signs",
   "question": "A triangular sign shows a car skidding to the right with wavy lines beneath it. What does it warn of?",
   "options": [
-   "A. Slippery road surface ahead",
-   "B. Speed humps ahead",
+   "A. Speed humps ahead",
+   "B. Slippery road surface ahead",
    "C. Gravel road ahead",
    "D. Flooding ahead"
   ],
-  "correct": "A",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "This warning sign indicates a risk of skidding — the road surface may be slippery due to ice, mud, water, or loose material. Reduce speed and drive smoothly.",
   "hcRule": "Rule 109",
@@ -3610,11 +3610,11 @@ const QUESTIONS = [
   "question": "What does a 'box junction' (yellow hatched box) allow you to do that you might think is prohibited?",
   "options": [
    "A. Nothing — you must never enter it",
-   "B. You may enter to turn right if you are only prevented from completing the turn by oncoming traffic or vehicles turning right",
-   "C. You may enter if the left lane of your exit is clear",
-   "D. You may wait for up to 30 seconds inside it"
+   "B. You may enter if the left lane of your exit is clear",
+   "C. You may wait for up to 30 seconds inside it",
+   "D. You may enter to turn right if you are only prevented from completing the turn by oncoming traffic or vehicles turning right"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "You must not enter a yellow box junction unless your exit is clear. The exception is turning right — you may wait in the box for a gap in oncoming traffic, provided your exit is clear.",
   "hcRule": "Rule 174",
@@ -3681,12 +3681,12 @@ const QUESTIONS = [
   "subcategory": "licence",
   "question": "How long is a standard UK driving licence photo card valid before the photo must be renewed?",
   "options": [
-   "A. 5 years",
-   "B. 10 years",
+   "A. 10 years",
+   "B. 5 years",
    "C. 15 years",
    "D. Until age 70 then every 3 years"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "The photo on a UK driving licence must be renewed every 10 years, even though the driving entitlement may last longer. The licence itself typically lasts until age 70 then requires renewal every 3 years.",
   "hcRule": "Annex 3",
@@ -3699,12 +3699,12 @@ const QUESTIONS = [
   "subcategory": "insurance",
   "question": "What is the minimum level of insurance required by law to drive on UK roads?",
   "options": [
-   "A. Fully comprehensive",
-   "B. Third party, fire and theft",
-   "C. Third party only",
+   "A. Third party only",
+   "B. Fully comprehensive",
+   "C. Third party, fire and theft",
    "D. Any level if you are under 25"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "The legal minimum is third party insurance, which covers damage or injury to third parties (other people and their property). It does not cover your own vehicle, fire, or theft.",
   "hcRule": "Rule 97",
@@ -3754,11 +3754,11 @@ const QUESTIONS = [
   "question": "You lend your car to a friend. Whose insurance covers them driving it?",
   "options": [
    "A. Your insurance automatically",
-   "B. It depends — only if your policy includes 'driving other cars' extension or the friend has their own policy that covers them driving other cars",
-   "C. The friend's licence covers them in any car",
-   "D. No insurance is needed for occasional loans"
+   "B. The friend's licence covers them in any car",
+   "C. No insurance is needed for occasional loans",
+   "D. It depends — only if your policy includes 'driving other cars' extension or the friend has their own policy that covers them driving other cars"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "Just because you own the car does not mean your friend is covered. Check your policy. The friend needs to be a named driver on your policy, or they need a 'driving other cars' extension on their own policy.",
   "hcRule": "Rule 97",
@@ -3771,12 +3771,12 @@ const QUESTIONS = [
   "subcategory": "mot",
   "question": "Can you legally drive a vehicle with an expired MOT?",
   "options": [
-   "A. Yes, for up to 30 days after expiry",
-   "B. Only to a pre-booked MOT test centre",
+   "A. Only to a pre-booked MOT test centre",
+   "B. Yes, for up to 30 days after expiry",
    "C. Yes — MOT is only checked when you get a new insurance policy",
    "D. Yes, if the vehicle is under 5 years old"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "It is illegal to drive a vehicle with an expired MOT except when driving it to a pre-booked MOT appointment. You are also not covered by road tax without a valid MOT.",
   "hcRule": "Rule 89",
@@ -3789,12 +3789,12 @@ const QUESTIONS = [
   "subcategory": "licence",
   "question": "You receive 6 penalty points within 2 years of passing your test. What happens?",
   "options": [
-   "A. Nothing — 12 points is the limit for everyone",
-   "B. Your licence is automatically revoked and you must retake both theory and practical tests",
+   "A. Your licence is automatically revoked and you must retake both theory and practical tests",
+   "B. Nothing — 12 points is the limit for everyone",
    "C. You receive a warning letter only",
    "D. Your licence is suspended for 6 months"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "New drivers who accumulate 6 or more penalty points within 2 years of passing their first full test have their licence revoked. They must then reapply for a provisional and pass both tests again.",
   "hcRule": "Annex 5",
@@ -3825,12 +3825,12 @@ const QUESTIONS = [
   "subcategory": "insurance",
   "question": "What is a 'Certificate of Motor Insurance'?",
   "options": [
-   "A. Your full policy document",
-   "B. The document that proves your vehicle is insured — required to tax a vehicle",
+   "A. The document that proves your vehicle is insured — required to tax a vehicle",
+   "B. Your full policy document",
    "C. Proof of no-claims discount",
    "D. The insurance company's registration document"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "A Certificate of Motor Insurance (or insurance certificate) is the legal proof that your vehicle is insured. It is required to tax a vehicle and may be requested at the roadside by police.",
   "hcRule": "Rule 97",
@@ -3843,12 +3843,12 @@ const QUESTIONS = [
   "subcategory": "mot",
   "question": "Which of these items is checked during an MOT test?",
   "options": [
-   "A. Engine compression",
-   "B. Seatbelt operation, lights, steering, brakes, tyres, and exhaust emissions",
+   "A. Seatbelt operation, lights, steering, brakes, tyres, and exhaust emissions",
+   "B. Engine compression",
    "C. Service history records",
    "D. Satellite navigation systems"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "An MOT covers safety items including brakes, tyres, lights, steering, seat belts, windscreen, horn, mirrors, and exhaust emissions. It does not test engine internals or general mechanical condition.",
   "hcRule": "Rule 89",
@@ -3862,11 +3862,11 @@ const QUESTIONS = [
   "question": "At what age must you notify the DVLA if you develop a medical condition that may affect your driving?",
   "options": [
    "A. Only at age 70 or above",
-   "B. At any age, as soon as the condition is diagnosed or becomes relevant",
-   "C. Only if you are under 25",
-   "D. Only if the condition results in hospitalisation"
+   "B. Only if you are under 25",
+   "C. Only if the condition results in hospitalisation",
+   "D. At any age, as soon as the condition is diagnosed or becomes relevant"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "You must notify the DVLA of any medical condition that may affect your ability to drive safely, at any age. Failure to do so can result in prosecution and invalidation of your insurance.",
   "hcRule": "Rule 90",
@@ -3880,11 +3880,11 @@ const QUESTIONS = [
   "question": "If you change your address, who must you notify?",
   "options": [
    "A. Your insurance company only",
-   "B. DVLA, your insurance company, and any relevant finance company",
-   "C. Only your insurance company within 7 days",
+   "B. Only your insurance company within 7 days",
+   "C. DVLA, your insurance company, and any relevant finance company",
    "D. No one — addresses do not need to be updated on documents"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "You must notify the DVLA (to update your licence and V5C), your insurance company (as address affects premium and coverage), and any finance company that holds interest in the vehicle.",
   "hcRule": "Annex 3",
@@ -3897,12 +3897,12 @@ const QUESTIONS = [
   "subcategory": "insurance",
   "question": "What does 'driving without insurance' carry as a minimum penalty?",
   "options": [
-   "A. A verbal warning",
-   "B. A fixed penalty of £300 and 6 penalty points",
+   "A. A fixed penalty of £300 and 6 penalty points",
+   "B. A verbal warning",
    "C. A driving ban",
    "D. Up to £1000 fine only"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "The minimum fixed penalty for driving without insurance is £300 and 6 penalty points. In court, an unlimited fine and disqualification can be imposed. Your vehicle can also be seized and crushed.",
   "hcRule": "Rule 97",
@@ -3916,11 +3916,11 @@ const QUESTIONS = [
   "question": "What is the eyesight standard required to hold a UK driving licence?",
   "options": [
    "A. 20/20 vision uncorrected",
-   "B. Ability to read a standard number plate at 20 metres (with glasses or contacts if worn)",
-   "C. Passing an annual eye test",
+   "B. Passing an annual eye test",
+   "C. Ability to read a standard number plate at 20 metres (with glasses or contacts if worn)",
    "D. No standard — eyesight is self-reported"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "You must be able to read a standard number plate (new format) at 20 metres. If you cannot do this without correction, you must wear glasses or contact lenses whenever driving.",
   "hcRule": "Rule 92",
@@ -3934,11 +3934,11 @@ const QUESTIONS = [
   "question": "Can a vehicle with an MOT 'advisory' item still legally be driven?",
   "options": [
    "A. No — all advisory items must be repaired before use",
-   "B. Yes — advisories are not failures but should be monitored and repaired soon",
-   "C. Only with a speed restriction sign on the vehicle",
-   "D. Only if accompanied by a qualified mechanic"
+   "B. Only with a speed restriction sign on the vehicle",
+   "C. Only if accompanied by a qualified mechanic",
+   "D. Yes — advisories are not failures but should be monitored and repaired soon"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Advisory items recorded during an MOT are not failures — the vehicle has passed. However, advisories indicate items approaching failure that should be monitored and repaired to maintain safety.",
   "hcRule": "Rule 89",
@@ -3953,10 +3953,10 @@ const QUESTIONS = [
   "options": [
    "A. 6 points",
    "B. 9 points",
-   "C. 12 points",
-   "D. 15 points"
+   "C. 15 points",
+   "D. 12 points"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "An established driver (more than 2 years after passing) reaches the totting-up threshold at 12 penalty points within 3 years. A court can then impose a disqualification.",
   "hcRule": "Annex 5",
@@ -3969,12 +3969,12 @@ const QUESTIONS = [
   "subcategory": "vehicle-registration",
   "question": "What does SORN mean?",
   "options": [
-   "A. Standard Off Road Notification",
-   "B. Statutory Off Road Notification — declared when you take a vehicle off the road and stop taxing it",
+   "A. Statutory Off Road Notification — declared when you take a vehicle off the road and stop taxing it",
+   "B. Standard Off Road Notification",
    "C. Safe Operations Road Notice",
    "D. Special Operator Road Network"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "A SORN (Statutory Off Road Notification) must be made if you are not taxing your vehicle and it is kept off the road. A vehicle with a SORN cannot legally be on a public road.",
   "hcRule": "Annex 3",
@@ -3987,12 +3987,12 @@ const QUESTIONS = [
   "subcategory": "insurance",
   "question": "What is 'continuous insurance enforcement' (CIE)?",
   "options": [
-   "A. A legal requirement that all vehicles kept on public roads must be insured, whether driven or not",
-   "B. Annual MOT enforcement",
-   "C. A government scheme for young drivers",
-   "D. Monthly insurance payment enforcement"
+   "A. Annual MOT enforcement",
+   "B. A government scheme for young drivers",
+   "C. Monthly insurance payment enforcement",
+   "D. A legal requirement that all vehicles kept on public roads must be insured, whether driven or not"
   ],
-  "correct": "A",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "Under CIE, a vehicle must be insured at all times if it is taxed and registered (not SORNed). The DVLA compares its registry with insurance records and can issue fixed penalties to uninsured keepers.",
   "hcRule": "Rule 97",
@@ -4006,11 +4006,11 @@ const QUESTIONS = [
   "question": "What must you do if your driving licence is lost or stolen?",
   "options": [
    "A. Nothing — you can continue driving without it",
-   "B. Apply for a replacement from DVLA (online or by post) — driving is still legal if you are otherwise licensed",
-   "C. Stop driving immediately until a new licence arrives",
+   "B. Stop driving immediately until a new licence arrives",
+   "C. Apply for a replacement from DVLA (online or by post) — driving is still legal if you are otherwise licensed",
    "D. Attend a police station to report it within 24 hours"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "If your licence is lost or stolen, apply for a replacement from the DVLA. You can continue to drive legally as the entitlement exists — you just need to carry a replacement once received.",
   "hcRule": "Annex 3",
@@ -4096,11 +4096,11 @@ const QUESTIONS = [
   "question": "How many chest compressions should you give per minute during CPR on an adult?",
   "options": [
    "A. 30 compressions per minute",
-   "B. 60 compressions per minute",
-   "C. 100 compressions per minute",
+   "B. 100 compressions per minute",
+   "C. 60 compressions per minute",
    "D. 160 compressions per minute"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "hard",
   "explanation": "Current UK Resuscitation Council guidance recommends 100-120 compressions per minute for adult CPR, with compressions 5-6 cm deep. Alternate 30 compressions with 2 rescue breaths if trained.",
   "hcRule": "Rule 283",
@@ -4131,12 +4131,12 @@ const QUESTIONS = [
   "subcategory": "first-aid",
   "question": "Someone at an accident has a bleeding wound. What is the most effective first aid you can give?",
   "options": [
-   "A. Apply a tourniquet immediately",
-   "B. Apply firm direct pressure to the wound with a clean cloth",
+   "A. Apply firm direct pressure to the wound with a clean cloth",
+   "B. Apply a tourniquet immediately",
    "C. Pour water over the wound to clean it",
    "D. Elevate the person's legs"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Direct pressure stops bleeding by allowing the blood to clot. Use a clean cloth or bandage. Keep pressing firmly. Only use a tourniquet for life-threatening limb bleeding as a last resort.",
   "hcRule": "Rule 283",
@@ -4150,11 +4150,11 @@ const QUESTIONS = [
   "question": "You hit a parked car and the owner is nowhere to be found. What should you do?",
   "options": [
    "A. Drive away — it was an accident",
-   "B. Leave a note with your name and contact details, and report to police",
-   "C. Take a photo and leave without leaving details",
+   "B. Take a photo and leave without leaving details",
+   "C. Leave a note with your name and contact details, and report to police",
    "D. Wait for at least one hour then drive away"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "If you cannot find the other owner, leave a note with your name and contact details. You should also report the incident to a police station within 24 hours to cover your legal obligations.",
   "hcRule": "Rule 286",
@@ -4167,12 +4167,12 @@ const QUESTIONS = [
   "subcategory": "breakdowns",
   "question": "You break down on a smart motorway without a hard shoulder. What should you do?",
   "options": [
-   "A. Stop in any lane and put on hazard lights",
-   "B. Try to reach an Emergency Refuge Area (ERA) — marked with blue signs with an orange SOS phone symbol",
+   "A. Try to reach an Emergency Refuge Area (ERA) — marked with blue signs with an orange SOS phone symbol",
+   "B. Stop in any lane and put on hazard lights",
    "C. Walk to the nearest junction",
    "D. Open your bonnet and wait"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "On smart motorways without hard shoulders, Emergency Refuge Areas (ERAs) are provided at regular intervals. Get to one as quickly as possible. If you cannot move, put on hazard lights and call 999.",
   "hcRule": "Rule 277",
@@ -4187,10 +4187,10 @@ const QUESTIONS = [
   "options": [
    "A. Yes — get them out as quickly as possible",
    "B. Only if there is a fire risk",
-   "C. No — unless there is immediate danger, wait for emergency services who have the right equipment",
-   "D. Yes — with another person helping"
+   "C. Yes — with another person helping",
+   "D. No — unless there is immediate danger, wait for emergency services who have the right equipment"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Moving someone with possible spinal injuries can cause permanent damage or death. Unless there is immediate danger (fire, etc.), keep them still and calm until emergency services arrive.",
   "hcRule": "Rule 283",
@@ -4203,12 +4203,12 @@ const QUESTIONS = [
   "subcategory": "fire",
   "question": "What type of fire extinguisher is suitable for an electrical fire in a vehicle?",
   "options": [
-   "A. Water extinguisher",
-   "B. CO2 (carbon dioxide) or dry powder extinguisher",
+   "A. CO2 (carbon dioxide) or dry powder extinguisher",
+   "B. Water extinguisher",
    "C. Foam extinguisher",
    "D. Wet chemical extinguisher"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Water and foam must not be used on electrical fires. CO2 or dry powder extinguishers are safe for electrical fires. A CO2 extinguisher is also less damaging to the vehicle interior.",
   "hcRule": "Rule 283",
@@ -4222,11 +4222,11 @@ const QUESTIONS = [
   "question": "After a collision involving only property damage (no injury), what documents must you produce to the other party?",
   "options": [
    "A. Your driving licence and insurance certificate",
-   "B. Your name, address, and vehicle registration number",
-   "C. Your full insurance policy",
-   "D. Your MOT certificate"
+   "B. Your full insurance policy",
+   "C. Your MOT certificate",
+   "D. Your name, address, and vehicle registration number"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Following a damage-only collision, you must provide your name, address, and the vehicle's registration number to anyone who has reasonable grounds to require them. Insurance details are also commonly exchanged.",
   "hcRule": "Rule 286",
@@ -4241,13 +4241,13 @@ const QUESTIONS = [
   "options": [
    "A. 10 metres",
    "B. 25 metres",
-   "C. 45 metres",
-   "D. 100 metres"
+   "C. 100 metres",
+   "D. 45 metres"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "A warning triangle should be placed at least 45 metres (approximately 150 feet) behind a broken-down vehicle on a single carriageway to give following drivers adequate warning. Do NOT use them on motorways.",
-  "hcRule": "Rule 274",
+  "hcRule": "Rule 276",
   "imageUrl": null,
   "hint": "Think about how far back a warning triangle must go to give drivers time to react."
  },
@@ -4258,11 +4258,11 @@ const QUESTIONS = [
   "question": "A motorcyclist is injured and their helmet is on. Should you remove it?",
   "options": [
    "A. Always remove it to check for head injuries",
-   "B. Only remove it if they are not breathing — otherwise leave it",
-   "C. Always remove it if they are conscious",
-   "D. Only remove it if the visor is cracked"
+   "B. Always remove it if they are conscious",
+   "C. Only remove it if the visor is cracked",
+   "D. Only remove it if they are not breathing — otherwise leave it"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "Remove a motorcyclist's helmet only if they are not breathing and you need to perform CPR. The neck must be kept stable during removal. Otherwise, leave it on to avoid aggravating potential spinal injuries.",
   "hcRule": "Rule 283",
@@ -4311,12 +4311,12 @@ const QUESTIONS = [
   "subcategory": "breakdowns",
   "question": "You have a blowout on a motorway and cannot reach the hard shoulder. What should you do?",
   "options": [
-   "A. Stop in your lane, put hazard lights on, and attempt to change the tyre",
-   "B. Put hazard lights on, call 999, stay in your car with seatbelt on until help arrives",
+   "A. Put hazard lights on, call 999, stay in your car with seatbelt on until help arrives",
+   "B. Stop in your lane, put hazard lights on, and attempt to change the tyre",
    "C. Get out and flag down other vehicles",
    "D. Continue driving slowly to the next junction"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "If you cannot reach the hard shoulder after a blowout, stay in your vehicle with the seatbelt on. Put hazard lights on, call 999, and wait. Exiting onto a live motorway lane is extremely dangerous.",
   "hcRule": "Rule 277",
@@ -4330,11 +4330,11 @@ const QUESTIONS = [
   "question": "How do you check if an unconscious person is breathing?",
   "options": [
    "A. Check their pulse at the wrist",
-   "B. Look for chest rise, listen for breath sounds, and feel for air on your cheek for up to 10 seconds",
-   "C. Shake them gently",
-   "D. Pinch their nose and look for reaction"
+   "B. Shake them gently",
+   "C. Pinch their nose and look for reaction",
+   "D. Look for chest rise, listen for breath sounds, and feel for air on your cheek for up to 10 seconds"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "The 'look, listen, feel' technique: look for chest movement, listen for sounds of breathing, and feel for air on your cheek. Do this for no more than 10 seconds before deciding if CPR is needed.",
   "hcRule": "Rule 283",
@@ -4348,11 +4348,11 @@ const QUESTIONS = [
   "question": "Which animals must by law be reported to the police if you hit them on the road?",
   "options": [
    "A. All animals including cats",
-   "B. Dogs, horses, cattle, pigs, goats, sheep, donkeys, and mules",
-   "C. Only dogs and horses",
+   "B. Only dogs and horses",
+   "C. Dogs, horses, cattle, pigs, goats, sheep, donkeys, and mules",
    "D. Only farm animals on agricultural land"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "hard",
   "explanation": "Under the Road Traffic Act, you must stop and report to police if you hit a dog, horse, cattle, pigs, goats, sheep, donkeys, or mules. Cats are not legally included, though it is good practice to report them.",
   "hcRule": "Rule 286",
@@ -4366,11 +4366,11 @@ const QUESTIONS = [
   "question": "What colour and markings do Emergency Refuge Areas (ERAs) on smart motorways have?",
   "options": [
    "A. Red background with white SOS phone symbol",
-   "B. Blue background with orange SOS telephone symbol",
-   "C. Yellow background with breakdown vehicle symbol",
+   "B. Yellow background with breakdown vehicle symbol",
+   "C. Blue background with orange SOS telephone symbol",
    "D. Green background with white arrow"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "ERAs are marked with a blue sign featuring an orange SOS telephone symbol. They are typically 500-800 metres apart on smart motorways and provide a safe place to stop and call for help.",
   "hcRule": "Rule 277",
@@ -4385,10 +4385,10 @@ const QUESTIONS = [
   "options": [
    "A. Dry powder",
    "B. Foam",
-   "C. Water",
-   "D. CO2"
+   "C. CO2",
+   "D. Water"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Water must never be used on a petrol fire — it can spread the burning fuel and make the fire worse. Use foam, dry powder, or CO2 on fuel-based fires.",
   "hcRule": "Rule 283",
@@ -4438,11 +4438,11 @@ const QUESTIONS = [
   "question": "You are carrying passengers in the rear of your estate car. What must you ensure?",
   "options": [
    "A. The boot is separate from the passenger area by a screen or barrier",
-   "B. The boot is empty if passengers are in the rear",
-   "C. Items in the boot are secured so they cannot slide forward in a collision",
+   "B. Items in the boot are secured so they cannot slide forward in a collision",
+   "C. The boot is empty if passengers are in the rear",
    "D. Rear passengers must use the middle seat only"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "medium",
   "explanation": "Unsecured loads in the boot can become dangerous projectiles in a sudden stop or collision. Always secure heavy or loose items to protect passengers.",
   "hcRule": "Rule 98",
@@ -4474,11 +4474,11 @@ const QUESTIONS = [
   "question": "You are carrying a load that overhangs the back of your vehicle by more than 1 metre. What must you do?",
   "options": [
    "A. Nothing if the load is visible",
-   "B. Mark the end of the load with a red flag or reflective marker and inform the police if over 3.05 m",
-   "C. Drive only on motorways where there is more space",
+   "B. Drive only on motorways where there is more space",
+   "C. Mark the end of the load with a red flag or reflective marker and inform the police if over 3.05 m",
    "D. You cannot legally carry such a load"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "hard",
   "explanation": "An overhang of 1 metre or more must be marked with a flag during the day or a red reflector/light at night. Loads over 3.05 m may require police notification or a special order.",
   "hcRule": "Rule 98",
@@ -4492,11 +4492,11 @@ const QUESTIONS = [
   "question": "When towing a trailer, are you permitted to use the right-hand lane on a three-lane motorway?",
   "options": [
    "A. Yes, if you are overtaking",
-   "B. Yes, at any time",
-   "C. No — vehicles towing trailers are prohibited from the right-hand lane of a motorway with 3 or more lanes",
+   "B. No — vehicles towing trailers are prohibited from the right-hand lane of a motorway with 3 or more lanes",
+   "C. Yes, at any time",
    "D. Only if the trailer is under 750 kg"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "medium",
   "explanation": "Vehicles towing trailers may only use the left and middle lanes of a three-or-more-lane motorway. They are prohibited from the right-hand lane except in roadworks or where signed otherwise.",
   "hcRule": "Rule 265",
@@ -4510,11 +4510,11 @@ const QUESTIONS = [
   "question": "How does an overloaded vehicle affect braking?",
   "options": [
    "A. No effect — brakes are designed for any load",
-   "B. Braking distance increases as extra weight creates more momentum to be absorbed",
-   "C. Braking improves as more weight keeps tyres on the road",
+   "B. Braking improves as more weight keeps tyres on the road",
+   "C. Braking distance increases as extra weight creates more momentum to be absorbed",
    "D. Only affects braking on wet roads"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "Excess weight increases kinetic energy, meaning brakes must work harder to stop the vehicle. Stopping distances increase significantly with an overloaded vehicle.",
   "hcRule": "Rule 98",
@@ -4528,11 +4528,11 @@ const QUESTIONS = [
   "question": "When setting off with a loaded trailer, what should you check first?",
   "options": [
    "A. That the trailer is the right colour",
-   "B. That the trailer lights, coupling, safety chain, and load are all secure and functioning",
-   "C. That the engine oil level is correct",
-   "D. That all passengers have their windows closed"
+   "B. That the engine oil level is correct",
+   "C. That all passengers have their windows closed",
+   "D. That the trailer lights, coupling, safety chain, and load are all secure and functioning"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Before towing, check: the coupling is locked, safety chain is attached, electrical connection works (lights, indicators, brakes), load is secure, and trailer tyres are correctly inflated.",
   "hcRule": "Rule 98",
@@ -4546,11 +4546,11 @@ const QUESTIONS = [
   "question": "What effect does a heavy load on a roof rack have?",
   "options": [
    "A. Improves aerodynamics and fuel economy",
-   "B. Raises the centre of gravity, reducing stability, especially when cornering",
-   "C. Has no effect on handling",
+   "B. Has no effect on handling",
+   "C. Raises the centre of gravity, reducing stability, especially when cornering",
    "D. Reduces noise inside the vehicle"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "A heavy roof load raises the vehicle's centre of gravity, making it more prone to rolling, especially at corners and in crosswinds. It also increases wind resistance and fuel consumption.",
   "hcRule": "Rule 98",
@@ -4618,11 +4618,11 @@ const QUESTIONS = [
   "question": "How does an improperly secured load affect your legal liability?",
   "options": [
    "A. You have no liability once it leaves your vehicle",
-   "B. You could be prosecuted for an insecure load and held liable for any damage or injury caused",
-   "C. Liability rests with the loading company only",
-   "D. Only the vehicle owner is liable, not the driver"
+   "B. Liability rests with the loading company only",
+   "C. Only the vehicle owner is liable, not the driver",
+   "D. You could be prosecuted for an insecure load and held liable for any damage or injury caused"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "If your load falls from your vehicle and causes an accident, you can be prosecuted for an insecure load and may face civil liability for injury or damage. The driver and owner share responsibility.",
   "hcRule": "Rule 98",
@@ -4635,12 +4635,12 @@ const QUESTIONS = [
   "subcategory": "towing",
   "question": "What is the maximum width of a vehicle and trailer combination permitted on UK roads without a special permit?",
   "options": [
-   "A. 2.0 metres",
-   "B. 2.55 metres",
+   "A. 2.55 metres",
+   "B. 2.0 metres",
    "C. 3.0 metres",
    "D. 3.5 metres"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "The maximum permitted width for a standard vehicle or trailer combination is 2.55 metres. Wider loads need special authorisation and may need an escort.",
   "hcRule": "Rule 98",
@@ -4653,12 +4653,12 @@ const QUESTIONS = [
   "subcategory": "carrying-loads",
   "question": "You are moving house and loading a hired van. What precaution should you take before driving?",
   "options": [
-   "A. Ensure you are comfortable with the extra height and length, secure all items, and check mirrors are correctly set for the van",
-   "B. No precautions are needed — van hire includes full training",
-   "C. Only load the van in daylight",
+   "A. No precautions are needed — van hire includes full training",
+   "B. Only load the van in daylight",
+   "C. Ensure you are comfortable with the extra height and length, secure all items, and check mirrors are correctly set for the van",
    "D. Reduce tyre pressure for heavy loads"
   ],
-  "correct": "A",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Driving a van for the first time requires adjustment: understand its height (risk of low bridges), length (turning and parking), and ensure all mirrors are correctly positioned. Secure all items to prevent movement.",
   "hcRule": "Rule 98",
@@ -4690,11 +4690,11 @@ const QUESTIONS = [
   "question": "Why should you not drive with items hanging from your rear-view mirror?",
   "options": [
    "A. It is only illegal on motorways",
-   "B. It can obstruct your forward vision and is an MOT failure point",
-   "C. It may distract pedestrians",
-   "D. There is no rule against it"
+   "B. It may distract pedestrians",
+   "C. There is no rule against it",
+   "D. It can obstruct your forward vision and is an MOT failure point"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Items hanging from the rear-view mirror can obstruct forward vision and distract the driver. An obstructed windscreen is an MOT failure and could result in prosecution.",
   "hcRule": "Rule 97",
@@ -4715,7 +4715,7 @@ const QUESTIONS = [
   "correct": "B",
   "difficulty": "medium",
   "explanation": "When reversing a trailer, steering is opposite to normal. To make the trailer go left, steer right. To make it go right, steer left. Practice slowly in a large open space first.",
-  "hcRule": "Rule 254",
+  "hcRule": "",
   "imageUrl": null,
   "hint": "Think about how steering reverses when the trailer pivot is behind you."
  },
@@ -4743,12 +4743,12 @@ const QUESTIONS = [
   "subcategory": "towing",
   "question": "What is the effect of a heavily rear-biased load in a car (most weight in the boot)?",
   "options": [
-   "A. Better grip on the rear wheels",
-   "B. Front wheels may lighten causing reduced steering response",
+   "A. Front wheels may lighten causing reduced steering response",
+   "B. Better grip on the rear wheels",
    "C. Fuel economy improves",
    "D. Stopping distances decrease"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "hard",
   "explanation": "A heavy rear bias lifts the front axle weight, reducing front tyre grip and making steering lighter and less responsive. This is particularly dangerous at speed. Distribute load as evenly as possible.",
   "hcRule": "Rule 98",
@@ -4762,11 +4762,11 @@ const QUESTIONS = [
   "question": "When joining a motorway from a slip road, who has priority?",
   "options": [
    "A. Vehicles on the slip road always have priority",
-   "B. Traffic already on the motorway has priority",
-   "C. The largest vehicle has priority",
-   "D. Priority alternates at set intervals"
+   "B. The largest vehicle has priority",
+   "C. Priority alternates at set intervals",
+   "D. Traffic already on the motorway has priority"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Traffic on the motorway has priority. You must adjust your speed on the slip road to join safely in a gap in the traffic. Do not stop at the end of the slip road unless absolutely necessary.",
   "hcRule": "Rule 259",
@@ -4779,12 +4779,12 @@ const QUESTIONS = [
   "subcategory": "lanes",
   "question": "What is the minimum motorway speed you should normally maintain to avoid being a hazard?",
   "options": [
-   "A. 30 mph",
-   "B. 40 mph",
-   "C. 50 mph",
-   "D. There is no minimum speed limit on motorways"
+   "A. There is no minimum speed limit on motorways",
+   "B. 30 mph",
+   "C. 40 mph",
+   "D. 50 mph"
   ],
-  "correct": "D",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "There is no statutory minimum speed limit on motorways, but you must not drive so slowly that you create a hazard for other traffic. Driving extremely slowly on a motorway can be as dangerous as speeding.",
   "hcRule": "Rule 253",
@@ -4816,11 +4816,11 @@ const QUESTIONS = [
   "question": "What does a contraflow mean on a motorway?",
   "options": [
    "A. Traffic is routed the wrong way down a motorway",
-   "B. Traffic is directed into lanes on the opposite side of the central barrier using temporary cones",
-   "C. The motorway is operating in one direction only",
+   "B. The motorway is operating in one direction only",
+   "C. Traffic is directed into lanes on the opposite side of the central barrier using temporary cones",
    "D. A special lane for emergency vehicles"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "In a contraflow, roadworks cones divert traffic onto the opposite carriageway, creating a two-way flow separated by cones. Lanes are usually narrower and speed limits are lower.",
   "hcRule": "Rule 288",
@@ -4853,13 +4853,13 @@ const QUESTIONS = [
   "options": [
    "A. Stop on the hard shoulder and reverse to the exit",
    "B. Make a U-turn across the central reservation",
-   "C. Continue to the next junction and use a different route",
-   "D. Cross the chevron markings to reach the exit"
+   "C. Cross the chevron markings to reach the exit",
+   "D. Continue to the next junction and use a different route"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "If you miss a motorway exit, continue to the next junction and exit there. Stopping on the hard shoulder or reversing on a motorway is extremely dangerous and illegal.",
-  "hcRule": "Rule 261",
+  "hcRule": "Rule 263",
   "imageUrl": null,
   "hint": "Think about what else you can safely do rather than stopping or turning back."
  },
@@ -4871,13 +4871,13 @@ const QUESTIONS = [
   "options": [
    "A. Yes, if traffic is very heavy",
    "B. Yes, at off-peak times",
-   "C. No — the hard shoulder is for emergencies only and must not be used for driving",
-   "D. Yes, if indicated by overhead signs"
+   "C. Yes, if indicated by overhead signs",
+   "D. No — the hard shoulder is for emergencies only and must not be used for driving"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "The hard shoulder of a traditional motorway is reserved for genuine emergencies and breakdowns. It must never be used for normal driving, overtaking, or as a shortcut to exits.",
-  "hcRule": "Rule 264",
+  "hcRule": "Rule 269",
   "imageUrl": null,
   "hint": "Think about what the hard shoulder is reserved for on a traditional motorway."
  },
@@ -4888,11 +4888,11 @@ const QUESTIONS = [
   "question": "On an 'All Lane Running' (ALR) smart motorway, what has the hard shoulder been converted to?",
   "options": [
    "A. A cycle lane",
-   "B. A permanent running lane",
-   "C. A bus-only lane",
-   "D. An emergency vehicle lane"
+   "B. A bus-only lane",
+   "C. An emergency vehicle lane",
+   "D. A permanent running lane"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "On All Lane Running (ALR) smart motorways, the hard shoulder has been permanently converted to a running lane. Emergency Refuge Areas replace the hard shoulder for breakdowns.",
   "hcRule": "Rules 269-270",
@@ -4906,11 +4906,11 @@ const QUESTIONS = [
   "question": "In a motorway contraflow, which lane should you choose?",
   "options": [
    "A. The fastest lane available",
-   "B. Follow overhead signs and choose the lane appropriate for your exit, keeping left unless overtaking",
-   "C. Always use the rightmost available lane",
+   "B. Always use the rightmost available lane",
+   "C. Follow overhead signs and choose the lane appropriate for your exit, keeping left unless overtaking",
    "D. Lane choice does not apply in contraflows"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "In a contraflow, follow lane markings and overhead signs carefully. Keep left unless overtaking, as in normal motorway driving, and plan your exit well in advance as sight lines may be limited.",
   "hcRule": "Rule 288",
@@ -4959,12 +4959,12 @@ const QUESTIONS = [
   "subcategory": "smart-motorways",
   "question": "What does a variable speed limit of 50 on a smart motorway gantry help manage?",
   "options": [
-   "A. Traffic flow to reduce stop-start congestion and emissions",
-   "B. The police speed enforcement activity level",
+   "A. The police speed enforcement activity level",
+   "B. Traffic flow to reduce stop-start congestion and emissions",
    "C. Fuel pricing at motorway services",
    "D. The number of vehicles permitted on a section at once"
   ],
-  "correct": "A",
+  "correct": "B",
   "difficulty": "medium",
   "explanation": "Variable speed limits smooth traffic flow by preventing bunching, reducing stop-start driving which wastes fuel and increases accident risk. They can also reduce noise and emissions in sensitive areas.",
   "hcRule": "Rule 261",
@@ -5014,11 +5014,11 @@ const QUESTIONS = [
   "question": "When is it permissible to reverse on a motorway?",
   "options": [
    "A. If you have missed your exit",
-   "B. If directed to do so by a police officer or National Highways traffic officer",
-   "C. Never under any circumstances",
-   "D. When the motorway is closed ahead"
+   "B. Never under any circumstances",
+   "C. When the motorway is closed ahead",
+   "D. If directed to do so by a police officer or National Highways traffic officer"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Reversing on a motorway is prohibited except when you are directed to do so by a uniformed police officer or a National Highways traffic officer in an emergency.",
   "hcRule": "Rule 263",
@@ -5032,11 +5032,11 @@ const QUESTIONS = [
   "question": "What does a 'Dynamic Hard Shoulder' (DHS) smart motorway use that ALR does not?",
   "options": [
    "A. More cameras",
-   "B. A hard shoulder that can be opened during busy periods to provide an extra running lane",
-   "C. A dedicated breakdown lane at all times",
-   "D. Higher speed limits during quiet periods"
+   "B. A dedicated breakdown lane at all times",
+   "C. Higher speed limits during quiet periods",
+   "D. A hard shoulder that can be opened during busy periods to provide an extra running lane"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "hard",
   "explanation": "On a DHS motorway, the hard shoulder can be opened as an extra lane during peak demand (shown by overhead signs). When not open, it remains an emergency stopping area.",
   "hcRule": "Rule 269",
@@ -5049,12 +5049,12 @@ const QUESTIONS = [
   "subcategory": "lanes",
   "question": "Which vehicle may use a motorway's right-hand lane as a normal running lane?",
   "options": [
-   "A. A car towing a trailer",
-   "B. A car with no trailer or special restriction",
+   "A. A car with no trailer or special restriction",
+   "B. A car towing a trailer",
    "C. A large lorry over 7.5 tonnes",
    "D. A minibus carrying 9 or more passengers"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Standard cars (Category B) with no towing restriction can use all lanes. Vehicles over 3.5 tonnes, those towing trailers, and certain buses are prohibited from the right-hand lane on 3-lane motorways.",
   "hcRule": "Rule 264",
@@ -5068,11 +5068,11 @@ const QUESTIONS = [
   "question": "At what speed should you join a motorway from a slip road?",
   "options": [
    "A. 40 mph to be safe",
-   "B. As close to the speed of motorway traffic as possible to merge smoothly",
-   "C. 30 mph to give way to motorway traffic",
-   "D. The speed shown on the slip road limit sign"
+   "B. 30 mph to give way to motorway traffic",
+   "C. The speed shown on the slip road limit sign",
+   "D. As close to the speed of motorway traffic as possible to merge smoothly"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Use the slip road to build up your speed to match motorway traffic flow so you can merge smoothly and safely. Joining too slowly forces motorway traffic to brake and increases collision risk.",
   "hcRule": "Rule 259",
@@ -5086,11 +5086,11 @@ const QUESTIONS = [
   "question": "How quickly must you exit a lane where a red X is showing?",
   "options": [
    "A. At the next junction",
-   "B. Within 100 metres",
-   "C. As soon as it is safe to do so",
+   "B. As soon as it is safe to do so",
+   "C. Within 100 metres",
    "D. You can remain until the lane becomes physically blocked"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "medium",
   "explanation": "When you see a red X, you must move out of that lane as soon as it is safe to do so. Do not drive past a red X in that lane. The lane may be closed due to an accident, debris, or a broken-down vehicle.",
   "hcRule": "Rule 258",
@@ -5104,11 +5104,11 @@ const QUESTIONS = [
   "question": "You have been travelling in the middle lane for some time. Traffic ahead clears and the left lane is empty. What should you do?",
   "options": [
    "A. Stay in the middle lane — it is more comfortable",
-   "B. Move to the left lane as soon as it is safe",
-   "C. Signal right and move further right",
-   "D. There is no obligation to move left on motorways"
+   "B. Signal right and move further right",
+   "C. There is no obligation to move left on motorways",
+   "D. Move to the left lane as soon as it is safe"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "You must move back to the left lane when it is safe and when there is no traffic to overtake. Staying in the middle lane unnecessarily is lane hogging — an endorsable offence.",
   "hcRule": "Rule 264",
@@ -5122,11 +5122,11 @@ const QUESTIONS = [
   "question": "What is the purpose of a catalytic converter?",
   "options": [
    "A. To improve fuel economy",
-   "B. To reduce harmful exhaust emissions by converting pollutants into less harmful gases",
-   "C. To increase engine power",
+   "B. To increase engine power",
+   "C. To reduce harmful exhaust emissions by converting pollutants into less harmful gases",
    "D. To reduce engine noise"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "A catalytic converter chemically converts harmful exhaust gases (carbon monoxide, nitrogen oxides, and hydrocarbons) into less harmful carbon dioxide, nitrogen, and water vapour.",
   "hcRule": "Rule 123",
@@ -5175,12 +5175,12 @@ const QUESTIONS = [
   "subcategory": "fuel-efficiency",
   "question": "At what speed does a petrol car typically achieve its best fuel economy on motorways?",
   "options": [
-   "A. 50 mph",
-   "B. 60 mph",
+   "A. 60 mph",
+   "B. 50 mph",
    "C. 70 mph",
    "D. 80 mph"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Most petrol cars are most efficient at around 55-60 mph. Above 60 mph, aerodynamic drag increases exponentially, sharply reducing fuel economy. Driving at 70 mph uses significantly more fuel than 60 mph.",
   "hcRule": "Rule 123",
@@ -5194,11 +5194,11 @@ const QUESTIONS = [
   "question": "What does a DPF (Diesel Particulate Filter) do?",
   "options": [
    "A. Reduces engine noise",
-   "B. Removes soot and particulate matter from diesel exhaust gases",
-   "C. Improves fuel injection efficiency",
-   "D. Converts diesel exhaust to natural gas"
+   "B. Improves fuel injection efficiency",
+   "C. Converts diesel exhaust to natural gas",
+   "D. Removes soot and particulate matter from diesel exhaust gases"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "A DPF captures soot and particulate matter from diesel exhaust. It requires periodic 'regeneration' — best achieved by driving at sustained motorway speeds to burn off accumulated soot.",
   "hcRule": "Rule 123",
@@ -5211,12 +5211,12 @@ const QUESTIONS = [
   "subcategory": "fuel-efficiency",
   "question": "How does tyre pressure affect fuel consumption?",
   "options": [
-   "A. Higher pressure reduces fuel consumption by reducing rolling resistance",
-   "B. Under-inflated tyres increase rolling resistance, increasing fuel consumption",
+   "A. Under-inflated tyres increase rolling resistance, increasing fuel consumption",
+   "B. Higher pressure reduces fuel consumption by reducing rolling resistance",
    "C. Tyre pressure has no effect on fuel economy",
    "D. Lower pressure improves grip and reduces fuel use"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Underinflated tyres flex more, increasing rolling resistance and requiring more fuel to maintain speed. Check tyres monthly and inflate to the manufacturer's recommended pressure.",
   "hcRule": "Rule 89",
@@ -5230,11 +5230,11 @@ const QUESTIONS = [
   "question": "What is a ULEZ (Ultra Low Emission Zone)?",
   "options": [
    "A. A motorway zone with enforced minimum speeds",
-   "B. An urban area where older, more polluting vehicles must pay a daily charge or be banned",
-   "C. A zone where zero emissions are permitted at all times",
-   "D. A government programme for electric vehicle charging"
+   "B. A zone where zero emissions are permitted at all times",
+   "C. A government programme for electric vehicle charging",
+   "D. An urban area where older, more polluting vehicles must pay a daily charge or be banned"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "A ULEZ (such as London's) requires vehicles not meeting minimum emission standards (Euro 4 petrol, Euro 6 diesel) to pay a daily charge when driving in the zone. It aims to improve air quality.",
   "hcRule": "Rule 123",
@@ -5267,10 +5267,10 @@ const QUESTIONS = [
   "options": [
    "A. Carbon monoxide (CO)",
    "B. Nitrogen oxide (NOx)",
-   "C. Carbon dioxide (CO2)",
-   "D. Sulphur dioxide (SO2)"
+   "C. Sulphur dioxide (SO2)",
+   "D. Carbon dioxide (CO2)"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "Carbon dioxide (CO2) is the primary greenhouse gas produced by vehicle combustion. It is measured in g/km and forms the basis for UK Vehicle Excise Duty (car tax) rates.",
   "hcRule": "Rule 123",
@@ -5284,11 +5284,11 @@ const QUESTIONS = [
   "question": "Why does using air conditioning increase fuel consumption?",
   "options": [
    "A. It increases engine temperature",
-   "B. The A/C compressor is driven by the engine, creating additional mechanical load that requires more fuel",
-   "C. A/C uses electrical power from the battery which the alternator must recharge",
-   "D. A/C systems reduce aerodynamics"
+   "B. A/C uses electrical power from the battery which the alternator must recharge",
+   "C. A/C systems reduce aerodynamics",
+   "D. The A/C compressor is driven by the engine, creating additional mechanical load that requires more fuel"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Air conditioning's compressor is belt-driven by the engine. Running A/C adds mechanical load, which increases fuel consumption by around 10-20%, especially at low speeds.",
   "hcRule": "Rule 123",
@@ -5319,12 +5319,12 @@ const QUESTIONS = [
   "subcategory": "fuel-efficiency",
   "question": "In which gear should you cruise on a motorway at 60 mph for best fuel economy?",
   "options": [
-   "A. Third gear",
-   "B. Fourth gear",
-   "C. Fifth or sixth gear (highest appropriate gear)",
+   "A. Fifth or sixth gear (highest appropriate gear)",
+   "B. Third gear",
+   "C. Fourth gear",
    "D. The gear does not matter"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "Higher gears at appropriate speeds keep engine revs lower, using less fuel. On a motorway at 60 mph, use the highest gear in which the engine runs smoothly without labouring.",
   "hcRule": "Rule 123",
@@ -5338,11 +5338,11 @@ const QUESTIONS = [
   "question": "What does a green number plate on a UK vehicle indicate?",
   "options": [
    "A. Agricultural vehicle",
-   "B. Fully electric (zero emission) vehicle",
-   "C. Hybrid vehicle",
+   "B. Hybrid vehicle",
+   "C. Fully electric (zero emission) vehicle",
    "D. Vehicle exempt from road tax"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Green number plates (green flash or fully green plate) were introduced in the UK to identify fully electric, zero-emission vehicles. They can help with access to clean air zones and charging priority.",
   "hcRule": "Rule 123",
@@ -5355,12 +5355,12 @@ const QUESTIONS = [
   "subcategory": "fuel-efficiency",
   "question": "How does anticipating traffic lights improve fuel economy?",
   "options": [
-   "A. It does not — braking patterns do not affect fuel use",
-   "B. Easing off the accelerator early lets the engine slow the car in gear, saving fuel compared to hard braking then re-accelerating",
+   "A. Easing off the accelerator early lets the engine slow the car in gear, saving fuel compared to hard braking then re-accelerating",
+   "B. It does not — braking patterns do not affect fuel use",
    "C. Anticipating lights allows you to use lower gears more often",
    "D. It only helps diesel vehicles"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Easing off the accelerator well before a red light lets the engine slow the car in gear, which cuts fuel to the engine. Hard braking then accelerating back up to speed uses far more fuel.",
   "hcRule": "Rule 123",
@@ -5374,11 +5374,11 @@ const QUESTIONS = [
   "question": "Why is it particularly important to reduce vehicle emissions in urban areas?",
   "options": [
    "A. Urban roads have lower speed limits",
-   "B. Concentrated emissions in cities contribute to poor air quality, health issues, and NOx pollution",
-   "C. Urban roads are made of different materials sensitive to pollution",
-   "D. Urban vehicles use different fuel types"
+   "B. Urban roads are made of different materials sensitive to pollution",
+   "C. Urban vehicles use different fuel types",
+   "D. Concentrated emissions in cities contribute to poor air quality, health issues, and NOx pollution"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "In urban areas, vehicle exhaust (particularly NOx and particulates from diesels) concentrates at street level, contributing to poor air quality linked to respiratory disease, premature death, and climate change.",
   "hcRule": "Rule 123",
@@ -5392,11 +5392,11 @@ const QUESTIONS = [
   "question": "What single action could save you the most fuel on a long motorway journey?",
   "options": [
    "A. Switching off the radio",
-   "B. Reducing your speed from 70 mph to 60 mph",
-   "C. Inflating tyres by 5 psi above the recommended pressure",
+   "B. Inflating tyres by 5 psi above the recommended pressure",
+   "C. Reducing your speed from 70 mph to 60 mph",
    "D. Removing the spare tyre"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "medium",
   "explanation": "Aerodynamic drag increases with the square of speed. Slowing from 70 to 60 mph reduces fuel consumption by approximately 15-25%. It is the single biggest fuel-saving change on motorways.",
   "hcRule": "Rule 123",
@@ -5411,10 +5411,10 @@ const QUESTIONS = [
   "options": [
    "A. The engine is warming up normally",
    "B. The engine is using premium diesel",
-   "C. The engine is burning excess fuel or has a blocked DPF — an environmental and mechanical concern",
-   "D. The vehicle needs an oil change"
+   "C. The vehicle needs an oil change",
+   "D. The engine is burning excess fuel or has a blocked DPF — an environmental and mechanical concern"
   ],
-  "correct": "C",
+  "correct": "D",
   "difficulty": "medium",
   "explanation": "Black or dark smoke from a diesel exhaust indicates incomplete combustion — excess fuel, a faulty injector, a blocked DPF, or a dirty air filter. It is an emission failure and should be investigated immediately.",
   "hcRule": "Rule 89",
@@ -5427,12 +5427,12 @@ const QUESTIONS = [
   "subcategory": "fuel-efficiency",
   "question": "Which of the following reduces fuel consumption on a longer journey?",
   "options": [
-   "A. Fitting wider tyres",
-   "B. Combining multiple short trips into one longer journey",
+   "A. Combining multiple short trips into one longer journey",
+   "B. Fitting wider tyres",
    "C. Running the engine to warm up before setting off",
    "D. Using premium fuel at all times"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "medium",
   "explanation": "Cold engines use significantly more fuel. Combining several short trips into one means the engine runs warm for more of the journey, improving efficiency and reducing total emissions.",
   "hcRule": "Rule 123",
@@ -5471,7 +5471,7 @@ const QUESTIONS = [
   "correct": "B",
   "difficulty": "easy",
   "explanation": "An empty roof rack can increase fuel consumption by up to 10% by creating aerodynamic drag. Always remove it when not in use. A roof box with items inside is even worse for drag.",
-  "hcRule": "Rule 123",
+  "hcRule": "",
   "imageUrl": null,
   "hint": "Think about what an empty rack does to the airflow over a car."
  },
@@ -5492,7 +5492,7 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/give-way.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Inverted triangle with a red border and the words Give way",
   "hint": "An upside-down triangle is the only give-way shape on UK roads."
  },
  {
@@ -5501,18 +5501,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What must you do at this sign?",
   "options": [
-   "A. Stop completely at the line and give way to traffic on the major road",
-   "B. Slow down and continue if the road is clear",
-   "C. Give way only to traffic approaching from your right",
-   "D. No entry for vehicles over 2 tonnes"
+   "A. Slow down and continue if the road is clear",
+   "B. Give way only to traffic approaching from your right",
+   "C. No entry for vehicles over 2 tonnes",
+   "D. Stop completely at the line and give way to traffic on the major road"
   ],
-  "correct": "A",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "The octagonal STOP sign means stop, even if the road looks clear. Stop at the line, then go when it is safe.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/stop.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red octagonal sign with the word STOP in white",
   "hint": "This is the only eight-sided sign on UK roads — and it means a full stop, not slow down."
  },
  {
@@ -5521,18 +5521,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What does this sign mean?",
   "options": [
-   "A. End of the one-way system",
-   "B. No vehicles may enter this road",
+   "A. No vehicles may enter this road",
+   "B. End of the one-way system",
    "C. No stopping at any time",
    "D. Give way to oncoming traffic"
   ],
-  "correct": "B",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A red circle with a white horizontal bar means no entry. Do not drive past it in that direction.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/no-entry.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red circle with a white horizontal bar",
   "hint": "A red disc with a white bar: no vehicle may pass in this direction."
  },
  {
@@ -5541,18 +5541,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What is the speed limit shown on this sign?",
   "options": [
-   "A. 30 mph",
-   "B. 40 mph",
-   "C. 20 mph",
+   "A. 20 mph",
+   "B. 30 mph",
+   "C. 40 mph",
    "D. 10 mph"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/speed-limit-20.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circular sign with a red ring and the number 20",
   "hint": "A red ring makes the number a legal maximum; this is the lowest limit used on UK roads."
  },
  {
@@ -5572,7 +5572,7 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/speed-limit-30.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circular sign with a red ring and the number 30",
   "hint": "A red ring around a number sets the maximum in mph; this one is the default urban limit in England and Scotland."
  },
  {
@@ -5581,18 +5581,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What is the speed limit shown on this sign?",
   "options": [
-   "A. 40 mph",
-   "B. 30 mph",
-   "C. 50 mph",
-   "D. 60 mph"
+   "A. 30 mph",
+   "B. 50 mph",
+   "C. 60 mph",
+   "D. 40 mph"
   ],
-  "correct": "A",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/speed-limit-40.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circular sign with a red ring and the number 40",
   "hint": "Red-ringed numbers are maximum limits; this one is common on main roads through built-up areas."
  },
  {
@@ -5602,17 +5602,17 @@ const QUESTIONS = [
   "question": "What is the speed limit shown on this sign?",
   "options": [
    "A. 70 mph",
-   "B. 50 mph",
-   "C. 40 mph",
+   "B. 40 mph",
+   "C. 50 mph",
    "D. 60 mph"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/speed-limit-50.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circular sign with a red ring and the number 50",
   "hint": "A red ring around a number sets the maximum in mph; this one is common on dual carriageways and urban main roads."
  },
  {
@@ -5622,17 +5622,17 @@ const QUESTIONS = [
   "question": "What is the speed limit shown on this sign?",
   "options": [
    "A. 70 mph",
-   "B. 80 mph",
-   "C. 60 mph",
+   "B. 60 mph",
+   "C. 80 mph",
    "D. 50 mph"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/speed-limit-60.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circular sign with a red ring and the number 60",
   "hint": "A red-ringed number is a legal maximum; think of the highest national limit for a single carriageway."
  },
  {
@@ -5643,16 +5643,16 @@ const QUESTIONS = [
   "options": [
    "A. 60 mph",
    "B. 80 mph",
-   "C. 50 mph",
-   "D. 70 mph"
+   "C. 70 mph",
+   "D. 50 mph"
   ],
-  "correct": "D",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/speed-limit-70.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circular sign with a red ring and the number 70",
   "hint": "This red-ringed number is the maximum for a car on a motorway."
  },
  {
@@ -5672,7 +5672,7 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/national-speed-limit.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circular sign with a thick black diagonal stripe",
   "hint": "A white circle with a single diagonal bar — not a red ring — marks the national limit."
  },
  {
@@ -5682,17 +5682,17 @@ const QUESTIONS = [
   "question": "What does this sign mean?",
   "options": [
    "A. End of the overtaking restriction",
-   "B. You must not overtake",
-   "C. You must not stop",
-   "D. Overtaking is permitted only on the right"
+   "B. You must not stop",
+   "C. Overtaking is permitted only on the right",
+   "D. You must not overtake"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "A white circle with a red border showing two cars side by side means no overtaking on this stretch of road.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/no-overtaking.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circle with a red ring showing a black car and a red car side by side",
   "hint": "Two vehicles side by side inside a red ring: think about the manoeuvre it forbids."
  },
  {
@@ -5702,17 +5702,17 @@ const QUESTIONS = [
   "question": "What does this sign mean?",
   "options": [
    "A. Left turn only",
-   "B. Give way to traffic from the left",
-   "C. No left turn",
+   "B. No left turn",
+   "C. Give way to traffic from the left",
    "D. No right turn"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "A red-ringed circle with a black arrow and a red diagonal bar prohibits the turn the arrow shows.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/no-left-turn.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circle with a red ring and a black left-turn arrow crossed by a red slash",
   "hint": "The arrow shows the turn; the red diagonal bar cancels it."
  },
  {
@@ -5721,18 +5721,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What does this sign mean?",
   "options": [
-   "A. No left turn",
-   "B. Right turn only",
-   "C. Give way to traffic from the right",
-   "D. No right turn"
+   "A. No right turn",
+   "B. No left turn",
+   "C. Right turn only",
+   "D. Give way to traffic from the right"
   ],
-  "correct": "D",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A red-ringed circle with a black arrow and a red diagonal bar prohibits the turn the arrow shows.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/no-right-turn.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circle with a red ring and a black right-turn arrow crossed by a red slash",
   "hint": "The arrow shows the turn; the red diagonal bar cancels it."
  },
  {
@@ -5752,7 +5752,7 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/roundabout.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle with three black arrows in a circle",
   "hint": "Three arrows chasing each other inside a triangle."
  },
  {
@@ -5772,7 +5772,7 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/bend-to-right.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle with a black arrow bending to the right",
   "hint": "A curved arrow in a triangle warns of the direction the road turns."
  },
  {
@@ -5782,17 +5782,17 @@ const QUESTIONS = [
   "question": "What does this sign warn of?",
   "options": [
    "A. A road narrowing on the left",
-   "B. A junction to the left",
-   "C. A bend to the left ahead",
+   "B. A bend to the left ahead",
+   "C. A junction to the left",
    "D. A bend to the right ahead"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "A triangular warning sign with a curved arrow warns of the bend shown. Slow down before you reach it.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/bend-to-left.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle with a black arrow bending to the left",
   "hint": "A curved arrow in a triangle warns of the direction the road turns."
  },
  {
@@ -5803,16 +5803,16 @@ const QUESTIONS = [
   "options": [
    "A. A T-junction ahead",
    "B. A one-way street ahead",
-   "C. A level crossing ahead",
-   "D. Crossroads ahead"
+   "C. Crossroads ahead",
+   "D. A level crossing ahead"
   ],
-  "correct": "D",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "A triangle with a cross inside warns of a crossroads ahead. Be ready to give way or stop.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/crossroads.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle with a black crossroads cross",
   "hint": "A cross inside the triangle marks where two roads meet."
  },
  {
@@ -5821,18 +5821,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What does this sign warn of?",
   "options": [
-   "A. A T-junction ahead",
-   "B. Crossroads ahead",
-   "C. A bend in the road",
-   "D. A dead end"
+   "A. Crossroads ahead",
+   "B. A bend in the road",
+   "C. A dead end",
+   "D. A T-junction ahead"
   ],
-  "correct": "A",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "A triangle with a side road joining the top of a stem warns of a T-junction. Watch for vehicles emerging from the side road.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/t-junction.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle with a black T-junction symbol",
   "hint": "One road joining the top of another — the triangle shows the shape of the junction."
  },
  {
@@ -5842,17 +5842,17 @@ const QUESTIONS = [
   "question": "What does this sign warn of?",
   "options": [
    "A. A zebra crossing with traffic lights",
-   "B. A school crossing ahead — children may be crossing or waiting",
-   "C. A pedestrian zone ahead",
+   "B. A pedestrian zone ahead",
+   "C. A school crossing ahead — children may be crossing or waiting",
    "D. A play street ahead"
   ],
-  "correct": "B",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "The triangle with two children warns of a school crossing. Slow down and be ready to stop for children.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/school-crossing.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle showing two children walking",
   "hint": "Two small figures walking — think about who may be crossing."
  },
  {
@@ -5862,17 +5862,17 @@ const QUESTIONS = [
   "question": "What does this sign warn of?",
   "options": [
    "A. A no-pedestrians road",
-   "B. A bus lane ahead",
-   "C. A pedestrian crossing ahead",
+   "B. A pedestrian crossing ahead",
+   "C. A bus lane ahead",
    "D. A footpath only"
   ],
-  "correct": "C",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "The triangle showing a pedestrian on a crossing warns of a zebra or other crossing ahead. Be ready to stop.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/pedestrian-crossing.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle showing a person on a striped crossing",
   "hint": "A figure on striped crossing lines inside a triangle."
  },
  {
@@ -5883,16 +5883,16 @@ const QUESTIONS = [
   "options": [
    "A. A pedestrian crossing — no lights",
    "B. A level crossing with barriers",
-   "C. A priority road through road works",
-   "D. Traffic signals ahead"
+   "C. Traffic signals ahead",
+   "D. A priority road through road works"
   ],
-  "correct": "D",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "A triangle with a traffic light warns of signals ahead that may be against you or invisible until close.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/traffic-signals.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle showing a traffic light with red, amber and green lights",
   "hint": "The lights shown inside a triangle warn of signals ahead."
  },
  {
@@ -5901,18 +5901,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What does this sign warn of?",
   "options": [
-   "A. Road works ahead",
-   "B. A gravel road ahead",
-   "C. A soft verge ahead",
+   "A. A gravel road ahead",
+   "B. A soft verge ahead",
+   "C. Road works ahead",
    "D. A toll road ahead"
   ],
-  "correct": "A",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "The triangle showing a person digging warns of road works ahead. Watch for temporary signs, narrow lanes and workers.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/road-works.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle showing a person digging",
   "hint": "A figure digging inside a triangle."
  },
  {
@@ -5932,7 +5932,7 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/level-crossing-with-barrier.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle with a black gate symbol",
   "hint": "The gate or fence in the triangle is the clue: it marks a crossing with something to keep you out."
  },
  {
@@ -5941,18 +5941,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What does this sign warn of?",
   "options": [
-   "A. A railway station ahead",
-   "B. A tram only road",
-   "C. A level crossing without a barrier or gate ahead",
+   "A. A level crossing without a barrier or gate ahead",
+   "B. A railway station ahead",
+   "C. A tram only road",
    "D. A level crossing with a barrier or gate"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A train shown with no fence warns of an unguarded level crossing. Stop, look and listen for trains before crossing.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/level-crossing-without-barrier.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle with a black steam train symbol",
   "hint": "A train with no gate or fence around it."
  },
  {
@@ -5972,7 +5972,7 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/wild-animals.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle showing a leaping deer",
   "hint": "An animal silhouette in a triangle — think of what might cross in the countryside."
  },
  {
@@ -5981,18 +5981,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What does this sign warn of?",
   "options": [
-   "A. A slippery road surface ahead",
-   "B. A speed hump ahead",
-   "C. A gravel track ahead",
+   "A. A speed hump ahead",
+   "B. A gravel track ahead",
+   "C. A slippery road surface ahead",
    "D. A flood warning area"
   ],
-  "correct": "A",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "The skidding car warns that grip may be poor. Slow down and steer smoothly.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/slippery-road.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Red-bordered warning triangle showing a car with wavy skid marks",
   "hint": "Skid marks under a car inside a triangle: think about the road surface."
  },
  {
@@ -6012,7 +6012,7 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/no-motor-vehicles.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "White circle with a red ring and black car and motorcycle symbols",
   "hint": "A red ring with a car and a motorcycle inside: motor vehicles are being told no."
  },
  {
@@ -6021,18 +6021,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What does this sign mean?",
   "options": [
-   "A. Ahead only — you must go straight at the junction",
-   "B. A no-entry road at all times",
-   "C. One-way traffic — all traffic flows in the direction of the arrow",
+   "A. One-way traffic — all traffic flows in the direction of the arrow",
+   "B. Ahead only — you must go straight at the junction",
+   "C. A no-entry road at all times",
    "D. Two-way traffic ahead"
   ],
-  "correct": "C",
+  "correct": "A",
   "difficulty": "easy",
   "explanation": "A blue rectangle with a white arrow marks a one-way street. Traffic flows only in the direction shown.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/one-way-traffic.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Blue rectangular sign with a large white arrow pointing right",
   "hint": "A blue rectangle with a single arrow: all traffic goes that way."
  },
  {
@@ -6043,16 +6043,16 @@ const QUESTIONS = [
   "options": [
    "A. End of the motorway",
    "B. A dual carriageway begins",
-   "C. An emergency area ahead",
-   "D. Start of a motorway — motorway rules apply from here"
+   "C. Start of a motorway — motorway rules apply from here",
+   "D. An emergency area ahead"
   ],
-  "correct": "D",
+  "correct": "C",
   "difficulty": "easy",
   "explanation": "The blue motorway symbol marks the start of a motorway. The motorway rules and speed limits apply from this point.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/motorway-start.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Blue rectangular sign with a white motorway overpass symbol",
   "hint": "A blue rectangle with the motorway symbol: motorway rules begin here."
  },
  {
@@ -6061,18 +6061,18 @@ const QUESTIONS = [
   "subcategory": "sign-recognition",
   "question": "What does this sign mean?",
   "options": [
-   "A. No stopping at any time (clearway)",
-   "B. No entry for vehicles",
+   "A. No entry for vehicles",
+   "B. No stopping at any time (clearway)",
    "C. No waiting, but passengers may be picked up",
    "D. No overtaking"
   ],
-  "correct": "A",
+  "correct": "B",
   "difficulty": "easy",
   "explanation": "A blue circle with a red border and red cross means no stopping at any time on that side of the road, except in an emergency.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/no-stopping.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Blue circle with a red ring and a red diagonal cross",
   "hint": "A blue circle with a red ring and a red cross — the cross separates it from 'no waiting'."
  },
  {
@@ -6082,17 +6082,17 @@ const QUESTIONS = [
   "question": "What does this sign mean?",
   "options": [
    "A. A play street",
-   "B. Parking is permitted in the area shown",
-   "C. No parking at any time",
-   "D. Pedestrian zone only"
+   "B. No parking at any time",
+   "C. Pedestrian zone only",
+   "D. Parking is permitted in the area shown"
   ],
-  "correct": "B",
+  "correct": "D",
   "difficulty": "easy",
   "explanation": "A blue sign with a white P means parking is allowed. Check any plate below it for time limits or permit conditions.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/parking.svg",
-  "imageAlt": "Road sign to identify",
+  "imageAlt": "Blue square sign with a white letter P",
   "hint": "A blue rectangle with a single white letter: read the letter, and check any plate below it."
  }
 ];

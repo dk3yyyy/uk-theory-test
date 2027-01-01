@@ -14,7 +14,7 @@
   "bugs": [
     {
       "page": "index.html (landing)",
-      "issue": "Dark theme breaks the 'Mock exam' card: .lp-card--mock flips to a light surface (#eef2f7) while its body copy stays light, so the card is unreadable. Computed ratios: p #c2cddb on #eef2f7 = 1.43:1, list items #c9d2e2 = 1.33:1, .k and .go #e2b863 = 1.66:1, the option badge letter (white on #c79a52) = 2.57:1. This is a retheme regression because --ink resolves to #eef2f7 in dark. Fix: pin the card in dark mode ([data-theme=dark] .lp-card--mock { background:#0f1b2d; border-color:#0f1b2d; color:#f7f5f0 }) and keep its p/li/k/go light, or restyle the light card's copy to dark text.",
+      "issue": "Dark theme breaks the 'Mock exam' card: .lp-card--mock flips to a light surface (#eef2f7) while its body copy stays light, so the card is unreadable. Computed ratios: p #c2cddb on #eef2f7 = 1.43:1, list items #c9d2e2 = 1.33:1, .k and .go #e2b863 = 1.66:1, the option badge letter (white on #c79a52) = 2.57:1. This is a retheme regression because --ink resolves to #eef2f7 in dark. Fix: pin the card in dark mode ([data-theme=dark] .lp-card--mock, [data-theme=dark] .lp-card--mock h3 { background:#0f1b2d; border-color:#0f1b2d; color:#f7f5f0 }) and keep its p/li/k/go light, or restyle the light card's copy to dark text.",
       "severity": "high",
       "evidence": "getComputedStyle(.lp-card--mock).backgroundColor = rgb(238,242,247); p color rgb(194,205,219); seven contrast failures on landing dark, all inside this card; screenshot landing-dark-mockcard.png."
     },
@@ -110,9 +110,9 @@
     },
     {
       "page": "all pages",
-      "issue": "The global :focus-visible rule sets border-radius: 2px, so focusing any rounded control visibly snaps its corners square (option button 12px -> 2px, theme toggle 10px -> 2px). This is a distracting shape jump on every Tab. Fix: remove border-radius from :focus-visible; the outline already follows the element's radius.",
+      "issue": "The global :focus-visible rule sets border-radius: 2px, so focusing any rounded control visibly snaps its corners square (option button 12px -> 2px; the circular theme toggle 50% -> 2px). This is a distracting shape jump on every Tab. Fix: remove border-radius from :focus-visible; the outline already follows the element's radius.",
       "severity": "low",
-      "evidence": "focused .option-btn computed borderRadius = '2px' (unfocused 12px); .btn-theme focused radius 2px; rule at assets/css/style.css:1043."
+      "evidence": "focused .option-btn computed borderRadius = '2px' (unfocused 12px); .btn-theme (base 50%) focused radius 2px; rule at assets/css/style.css:1043."
     },
     {
       "page": "all pages",
@@ -136,7 +136,7 @@
   "visual_notes": [
     "Dark landing: the 'Mock exam' card flips to an almost-white surface (#eef2f7) while its body/list/link text stays pale - the card becomes the brightest object on the page and its copy is effectively invisible, inverting the intended hierarchy.",
     "Dark mode has no color-scheme: dark, so the native scrollbar and any unstyled form controls stay light; a bright white scrollbar track runs down the right edge of every dark 1280px screenshot.",
-    "Focusing any rounded control visibly snaps its corners square (12px/10px radius -> 2px) because :focus-visible sets border-radius: 2px - a distracting jump when tabbing through buttons, pills and option rows.",
+    "Focusing any rounded or circular control visibly snaps its corners square (12px radius or 50% -> 2px) because :focus-visible sets border-radius: 2px - a distracting jump when tabbing through buttons, pills and option rows.",
     "Highway Code light: the search field and five rows of category pills read as borderless and dominate the first fold, pushing the first rule below 900px; strengthening the border and compacting/collapsing the filter rail would restore focus on the results.",
     "Hazard page: the intro paragraph runs roughly 140 characters per line across the 900px column at 1280px; constrain the text to about 65ch while keeping the stage full width."
   ]
