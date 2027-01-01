@@ -150,7 +150,7 @@ add(
         f'  <path d="{octagon}" fill="{RED}" stroke="{RED}" stroke-width="10" stroke-linejoin="round"/>\n'
         f'  <path d="{octagon}" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" '
         f'transform="translate(100 100) scale(0.9) translate(-100 -100)"/>\n'
-        + text(100, 121, "STOP", 58, "#ffffff", extra=' letter-spacing="1"'),
+        + text(100, 120, "STOP", 54, "#ffffff", extra=' letter-spacing="1"'),
         "Stop sign",
     ),
 )
@@ -312,8 +312,9 @@ ped = (
     f'  <path d="M100 104 L86 122" stroke="{BLK}" stroke-width="9" fill="none"/>\n'
     f'  <path d="M99 89 L115 100" stroke="{BLK}" stroke-width="7" fill="none"/>\n'
     f'  <path d="M101 89 L85 102" stroke="{BLK}" stroke-width="7" fill="none"/>\n'
-    f'  <rect x="58" y="130" width="84" height="8" fill="{BLK}"/>\n'
-    f'  <rect x="70" y="140" width="60" height="8" fill="{BLK}"/>\n'
+    f'  <rect x="54" y="128" width="92" height="8" fill="{BLK}"/>\n'
+    f'  <rect x="64" y="138" width="72" height="8" fill="{BLK}"/>\n'
+    f'  <rect x="75" y="148" width="50" height="8" fill="{BLK}"/>\n'
 )
 add(
     "pedestrian-crossing", "Pedestrian crossing ahead",
@@ -365,7 +366,7 @@ add(
 loco = (
     f'  <rect x="64" y="100" width="46" height="20" rx="9" fill="{BLK}"/>\n'
     f'  <rect x="106" y="86" width="22" height="34" rx="3" fill="{BLK}"/>\n'
-    f'  <rect x="103" y="82" width="26" height="5" rx="2" fill="{BLK}"/>\n'
+    f'  <rect x="102" y="82" width="28" height="5" rx="2" fill="{BLK}"/>\n'
     f'  <rect x="111" y="92" width="11" height="10" rx="2" fill="#ffffff"/>\n'
     f'  <rect x="74" y="84" width="9" height="17" fill="{BLK}"/>\n'
     f'  <rect x="71" y="81" width="15" height="5" rx="2" fill="{BLK}"/>\n'
@@ -375,8 +376,8 @@ loco = (
     f'  <circle cx="97" cy="128" r="7" fill="{BLK}"/>\n'
     f'  <circle cx="116" cy="128" r="7" fill="{BLK}"/>\n'
     f'  <rect x="78" y="126" width="38" height="4" fill="{BLK}"/>\n'
-    f'  <circle cx="82" cy="74" r="5" fill="{BLK}"/>\n'
-    f'  <circle cx="90" cy="64" r="4.5" fill="{BLK}"/>\n'
+    f'  <circle cx="84" cy="74" r="5" fill="{BLK}"/>\n'
+    f'  <circle cx="92" cy="64" r="4.5" fill="{BLK}"/>\n'
 )
 add(
     "level-crossing-without-barrier", "Level crossing without barrier",
@@ -387,10 +388,10 @@ add(
 # 25 Wild animals --------------------------------------------------------
 deer = (
     f'  <ellipse cx="106" cy="116" rx="21" ry="9" transform="rotate(-18 106 116)" fill="{BLK}"/>\n'
-    f'  <path d="M86 112 L98 108 L88 88 L78 90 Z" fill="{BLK}"/>\n'
-    f'  <ellipse cx="80" cy="86" rx="10" ry="5" transform="rotate(-35 80 86)" fill="{BLK}"/>\n'
+    f'  <path d="M84 114 L98 108 L88 86 L76 90 Z" fill="{BLK}"/>\n'
+    f'  <ellipse cx="80" cy="85" rx="10.5" ry="5.2" transform="rotate(-35 80 85)" fill="{BLK}"/>\n'
     f'  <path d="M82 80 L88 70 L90 82 Z" fill="{BLK}"/>\n'
-    f'  <path d="M88 78 L92 68 M90 72 L98 66 M84 75 L83 68" stroke="{BLK}" stroke-width="3" fill="none" stroke-linecap="round"/>\n'
+    f'  <path d="M88 77 L93 64 M91 70 L100 62 M84 73 L85 66" stroke="{BLK}" stroke-width="3.2" fill="none" stroke-linecap="round"/>\n'
     f'  <path d="M96 122 L84 142" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
     f'  <path d="M102 124 L92 148" stroke="{BLK}" stroke-width="5.5" fill="none"/>\n'
     f'  <path d="M118 119 L132 132" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
@@ -404,8 +405,8 @@ add(
 
 # 26 Slippery road -------------------------------------------------------
 slippy = car(100, 100, 0.64, BLK, "#ffffff") + (
-    f'  <path d="M62 130 q8 -6 16 0 t16 0 t16 0 t16 0" fill="none" stroke="{BLK}" stroke-width="5.5"/>\n'
-    f'  <path d="M68 140 q10 -7 20 0 t20 0" fill="none" stroke="{BLK}" stroke-width="5.5"/>\n'
+    f'  <path d="M66 128 q8.5 -6 17 0 t17 0 t17 0 t17 0" fill="none" stroke="{BLK}" stroke-width="5.5"/>\n'
+    f'  <path d="M66 139 q8.5 -6 17 0 t17 0 t17 0 t17 0" fill="none" stroke="{BLK}" stroke-width="5.5"/>\n'
 )
 add(
     "slippery-road", "Slippery road ahead", "Slippery road ahead: drive more slowly and leave more room to stop.",
@@ -416,7 +417,7 @@ add(
 add(
     "no-motor-vehicles", "No motor vehicles",
     "No motor vehicles allowed: cars and motorcycles are prohibited.", "prohibition",
-    circle_sign(car(64, 106, 0.66, BLK) + moto(140, 110, 0.75), "No motor vehicles sign"),
+    circle_sign(car(61, 106, 0.63, BLK) + moto(141, 112, 0.71), "No motor vehicles sign"),
 )
 
 # 28 One-way traffic -----------------------------------------------------

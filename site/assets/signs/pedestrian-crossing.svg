@@ -6,7 +6,8 @@
   <path d="M100 104 L86 122" stroke="#000000" stroke-width="9" fill="none"/>
   <path d="M99 89 L115 100" stroke="#000000" stroke-width="7" fill="none"/>
   <path d="M101 89 L85 102" stroke="#000000" stroke-width="7" fill="none"/>
-  <rect x="58" y="130" width="84" height="8" fill="#000000"/>
-  <rect x="70" y="140" width="60" height="8" fill="#000000"/>
+  <rect x="54" y="128" width="92" height="8" fill="#000000"/>
+  <rect x="64" y="138" width="72" height="8" fill="#000000"/>
+  <rect x="75" y="148" width="50" height="8" fill="#000000"/>
 
 </svg>

@@ -3652,7 +3652,7 @@ const QUESTIONS = [
   ],
   "correct": "B",
   "difficulty": "hard",
-  "explanation": "On an urban clearway you must not stop during the hours shown, except briefly to let passengers out or in (Rule 240). Loading can also be restricted on the ground.",
+  "explanation": "On an urban clearway you must not stop during the hours shown, except briefly to let passengers out or in (Rule 240). Loading and unloading can also be restricted where kerb markings or plates say so.",
   "hcRule": "Rule 240",
   "imageUrl": null,
   "hint": "There is one narrow exception: people getting in or out of a vehicle."
@@ -3742,8 +3742,8 @@ const QUESTIONS = [
   ],
   "correct": "B",
   "difficulty": "easy",
-  "explanation": "When you buy a vehicle the seller completes the sale details in section 2 of the V5C and you take the tear-off V5C/2 slip as proof of purchase. The seller sends the rest to DVLA to record you as the registered keeper. You then get your own V5C.",
-  "hcRule": "Rule 144",
+  "explanation": "When you buy a vehicle the seller completes the sale details, gives you the green new keeper slip (V5C/2) and tells DVLA online. DVLA then records you as the registered keeper and sends you a new V5C in your name.",
+  "hcRule": "",
   "imageUrl": null,
   "hint": "Think about who the DVLA needs to know is now responsible for the vehicle."
  },
@@ -4031,7 +4031,7 @@ const QUESTIONS = [
   "correct": "B",
   "difficulty": "hard",
   "explanation": "The V778 retention certificate, issued when you take a personalised number off a vehicle and keep it, is green. It is valid for 10 years and can be renewed.",
-  "hcRule": "Rule 144",
+  "hcRule": "",
   "imageUrl": null,
   "hint": "Consider the colour of the DVLA certificate that lets you keep a registration without a vehicle."
  },
@@ -5493,7 +5493,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/give-way.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "An upside-down triangle is the only give-way shape on UK roads."
  },
  {
   "id": "Q306",
@@ -5513,7 +5513,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/stop.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "This is the only eight-sided sign on UK roads — and it means a full stop, not slow down."
  },
  {
   "id": "Q307",
@@ -5533,7 +5533,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/no-entry.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A red disc with a white bar: no vehicle may pass in this direction."
  },
  {
   "id": "Q308",
@@ -5553,7 +5553,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/speed-limit-20.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A red ring makes the number a legal maximum; this is the lowest limit used on UK roads."
  },
  {
   "id": "Q309",
@@ -5573,7 +5573,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/speed-limit-30.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A red ring around a number sets the maximum in mph; this one is the default urban limit in England and Scotland."
  },
  {
   "id": "Q310",
@@ -5593,7 +5593,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/speed-limit-40.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "Red-ringed numbers are maximum limits; this one is common on main roads through built-up areas."
  },
  {
   "id": "Q311",
@@ -5613,7 +5613,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/speed-limit-50.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A red ring around a number sets the maximum in mph; this one is common on dual carriageways and urban main roads."
  },
  {
   "id": "Q312",
@@ -5633,7 +5633,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/speed-limit-60.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A red-ringed number is a legal maximum; think of the highest national limit for a single carriageway."
  },
  {
   "id": "Q313",
@@ -5653,7 +5653,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/speed-limit-70.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "This red-ringed number is the maximum for a car on a motorway."
  },
  {
   "id": "Q314",
@@ -5673,7 +5673,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/national-speed-limit.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A white circle with a single diagonal bar — not a red ring — marks the national limit."
  },
  {
   "id": "Q315",
@@ -5693,7 +5693,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/no-overtaking.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "Two vehicles side by side inside a red ring: think about the manoeuvre it forbids."
  },
  {
   "id": "Q316",
@@ -5713,7 +5713,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/no-left-turn.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "The arrow shows the turn; the red diagonal bar cancels it."
  },
  {
   "id": "Q317",
@@ -5733,7 +5733,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/no-right-turn.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "The arrow shows the turn; the red diagonal bar cancels it."
  },
  {
   "id": "Q318",
@@ -5753,7 +5753,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/roundabout.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "Three arrows chasing each other inside a triangle."
  },
  {
   "id": "Q319",
@@ -5773,7 +5773,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/bend-to-right.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A curved arrow in a triangle warns of the direction the road turns."
  },
  {
   "id": "Q320",
@@ -5793,7 +5793,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/bend-to-left.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A curved arrow in a triangle warns of the direction the road turns."
  },
  {
   "id": "Q321",
@@ -5813,7 +5813,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/crossroads.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A cross inside the triangle marks where two roads meet."
  },
  {
   "id": "Q322",
@@ -5833,7 +5833,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/t-junction.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "One road joining the top of another — the triangle shows the shape of the junction."
  },
  {
   "id": "Q323",
@@ -5853,7 +5853,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/school-crossing.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "Two small figures walking — think about who may be crossing."
  },
  {
   "id": "Q324",
@@ -5873,7 +5873,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/pedestrian-crossing.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A figure on striped crossing lines inside a triangle."
  },
  {
   "id": "Q325",
@@ -5893,7 +5893,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/traffic-signals.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "The lights shown inside a triangle warn of signals ahead."
  },
  {
   "id": "Q326",
@@ -5913,7 +5913,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/road-works.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A figure digging inside a triangle."
  },
  {
   "id": "Q327",
@@ -5933,7 +5933,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/level-crossing-with-barrier.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "The gate or fence in the triangle is the clue: it marks a crossing with something to keep you out."
  },
  {
   "id": "Q328",
@@ -5953,7 +5953,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/level-crossing-without-barrier.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A train with no gate or fence around it."
  },
  {
   "id": "Q329",
@@ -5973,7 +5973,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/wild-animals.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "An animal silhouette in a triangle — think of what might cross in the countryside."
  },
  {
   "id": "Q330",
@@ -5993,7 +5993,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/slippery-road.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "Skid marks under a car inside a triangle: think about the road surface."
  },
  {
   "id": "Q331",
@@ -6013,7 +6013,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/no-motor-vehicles.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A red ring with a car and a motorcycle inside: motor vehicles are being told no."
  },
  {
   "id": "Q332",
@@ -6033,7 +6033,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/one-way-traffic.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A blue rectangle with a single arrow: all traffic goes that way."
  },
  {
   "id": "Q333",
@@ -6053,7 +6053,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/motorway-start.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A blue rectangle with the motorway symbol: motorway rules begin here."
  },
  {
   "id": "Q334",
@@ -6073,7 +6073,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/no-stopping.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A blue circle with a red ring and a red cross — the cross separates it from 'no waiting'."
  },
  {
   "id": "Q335",
@@ -6093,7 +6093,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/parking.svg",
   "imageAlt": "Road sign to identify",
-  "hint": "Look at the shape and colour first: triangles warn, red rings prohibit, blue circles instruct, and blue rectangles give information."
+  "hint": "A blue rectangle with a single white letter: read the letter, and check any plate below it."
  }
 ];
 
