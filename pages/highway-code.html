@@ -11,7 +11,7 @@
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <style>
     .hc-search {
-      position: sticky; top: 64px; z-index: 20;
+      position: sticky; top: var(--nav-h, 57px); z-index: 20;
       background: var(--bg); padding: 12px 0 12px; margin-bottom: 4px;
     }
     .hc-search input {
@@ -47,7 +47,6 @@
     .hc-empty { padding: 28px 4px; color: var(--text-muted); }
     .hc-empty a { color: var(--accent); }
     @media (max-width: 640px) {
-      .hc-search { top: 96px; }
       .hc-rule { padding: 14px; }
     }
   </style>
@@ -255,6 +254,13 @@
     let t;
     qEl.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => draw(qEl.value), 120); });
     window.addEventListener('hashchange', goToHash);
+
+    function syncNavHeight() {
+      const nav = document.querySelector('.nav');
+      if (nav) document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+    }
+    window.addEventListener('resize', syncNavHeight);
+    syncNavHeight();
 
     drawJump();
     draw('');
