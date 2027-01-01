@@ -153,6 +153,7 @@
     const settings = Storage.getSettings();
     let session;
     let autoAdvanceTimer = null;
+    let skipPersist = false;
 
     // Resume an unfinished session after a reload or a trip to the Highway Code.
     const ACTIVE_SESSION_KEY = 'clearway_active_session';
@@ -177,7 +178,7 @@
       try { sessionStorage.removeItem(ACTIVE_SESSION_KEY); } catch {}
     }
     function persistActiveSession() {
-      if (!session || config.mode === 'hazard' || session.isComplete) return;
+      if (skipPersist || !session || config.mode === 'hazard' || session.isComplete) return;
       try {
         sessionStorage.setItem(ACTIVE_SESSION_KEY, JSON.stringify({
           v: 1,
@@ -282,6 +283,7 @@
       renderCurrentQuestion();
       if (restored) {
         showToast('Picked up where you left off.', 'Start again', () => {
+          skipPersist = true;
           clearActiveSession();
           window.location.reload();
         });
@@ -417,6 +419,7 @@
     function finishSession() {
       session.stopTimer();
       clearAutoAdvance();
+      skipPersist = true;
       clearActiveSession();
       session.saveResults();
 
@@ -454,6 +457,7 @@
     btnQuit.addEventListener('click', openQuitModal);
     document.getElementById('btn-quit-cancel').addEventListener('click', closeQuitModal);
     document.getElementById('btn-quit-confirm').addEventListener('click', () => {
+      skipPersist = true;
       clearActiveSession();
       if (session && session.answers.length > 0) {
         session.saveResults();
