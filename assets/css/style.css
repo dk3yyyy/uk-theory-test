@@ -1192,7 +1192,12 @@ input::placeholder, textarea::placeholder { opacity: 1; }
   .nav-links { display: flex; order: 3; width: 100%; overflow-x: auto; gap: 2px;
     padding-bottom: 8px; scrollbar-width: none; -ms-overflow-style: none; }
   .nav-links::-webkit-scrollbar { display: none; }
-  .nav-links a { white-space: nowrap; padding: 8px 10px; margin-bottom: 2px; }
+  .nav-links a { white-space: nowrap; padding: 12px 8px; margin-bottom: 2px; }
+  .hc-jump button { min-height: 40px; }
+  #btn-quit, #btn-hint, .btn-theme { min-height: 44px; }
+  .lp-theme { width: 44px; height: 44px; }
+  .hc-meta { font-size: .8rem; margin-top: 6px; }
+  .hc-meta a.btn-gov { display: inline-flex; min-height: 24px; align-items: center; }
 }
 
 /* Lighter control borders (1px) and clearer state emphasis */

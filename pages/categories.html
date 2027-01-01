@@ -171,5 +171,11 @@
 
     renderCategories();
   </script>
+  <script>
+    // Register the service worker from every page so a direct or offline visit still works.
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('../sw.js').catch(() => {});
+    }
+  </script>
 </body>
 </html>

@@ -61,7 +61,7 @@
     .hc-rule p { margin: 0 0 8px; font-size: .93rem; line-height: 1.6; }
     .hc-rule ul { margin: 0 0 8px; padding-left: 20px; }
     .hc-rule li { font-size: .93rem; line-height: 1.55; margin-bottom: 4px; }
-    .hc-rule a.hc-official { font-size: .78rem; color: var(--text-muted); text-decoration: none; border-bottom: 1px dotted var(--border); }
+    .hc-rule a.hc-official { padding-block: 4px; display: inline-block; font-size: .78rem; color: var(--text-muted); text-decoration: none; border-bottom: 1px dotted var(--border); }
     .hc-rule a.hc-official:hover { color: var(--text); border-color: var(--accent); }
     .hc-empty { padding: 28px 4px; color: var(--text-muted); }
     .hc-empty a { color: var(--accent); }
@@ -105,10 +105,10 @@
 
       <div class="hc-search">
         <label for="hc-q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Search the Highway Code</label>
-        <input id="hc-q" type="search" placeholder="Search by rule number or words — e.g. 195, zebra, clearway, amber" autocomplete="off">
+        <input id="hc-q" type="search" placeholder="Search rules — e.g. 195, zebra, clearway" autocomplete="off">
         <div class="hc-meta">
           <span id="hc-count" aria-live="polite">310 rules</span>
-          <span>Official text: <a href="https://www.gov.uk/guidance/the-highway-code" target="_blank" rel="noopener" style="color:var(--accent);">gov.uk/guidance/the-highway-code</a> · OGL v3.0</span>
+          <span>Official text: <a class="btn-gov" href="https://www.gov.uk/guidance/the-highway-code" target="_blank" rel="noopener" style="color:var(--accent);" aria-label="The Highway Code on GOV.UK (opens in a new tab)">gov.uk</a> · OGL v3.0</span>
         </div>
       </div>
 
@@ -306,6 +306,12 @@
       window.addEventListener('load', settleHash);
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(settleHash).catch(() => {});
       [150, 400, 900, 1800, 3000].forEach(ms => setTimeout(settleHash, ms));
+    }
+  </script>
+  <script>
+    // Register the service worker from every page so a direct or offline visit still works.
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('../sw.js').catch(() => {});
     }
   </script>
 </body>

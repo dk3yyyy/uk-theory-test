@@ -1,7 +1,7 @@
 // Clearway UK - Service Worker
 // Cache-first for the app shell, sign images and question data.
 
-const CACHE_NAME = 'clearway-v22';
+const CACHE_NAME = 'clearway-v24';
 const BASE = '/uk-theory-test/';
 
 const APP_SHELL = [
@@ -13,6 +13,7 @@ const APP_SHELL = [
   BASE + 'pages/hazard.html',
   BASE + 'pages/dashboard.html',
   BASE + 'pages/highway-code.html',
+  BASE + '404.html',
   BASE + 'data/highway-code.js',
   BASE + 'assets/css/style.css',
   BASE + 'assets/fonts/googlesans-normal-latin.woff2',
@@ -90,16 +91,26 @@ self.addEventListener('fetch', event => {
   if (!event.request.url.startsWith('http')) return;
 
   // Pages: network first, so a fresh deploy is never hidden behind an old cache.
+  // Offline, match the page by path (query strings such as ?mode=mock are read
+  // client-side), then fall back to the standalone 404 page with absolute assets.
   if (event.request.mode === 'navigate') {
-    event.respondWith(
-      fetch(event.request).then(response => {
+    event.respondWith((async () => {
+      try {
+        const response = await fetch(event.request);
         if (response && response.ok) {
           const copy = response.clone();
           caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
         }
         return response;
-      }).catch(() => caches.match(event.request).then(r => r || caches.match(BASE + 'index.html')))
-    );
+      } catch (err) {
+        const url = new URL(event.request.url);
+        const pagePath = url.origin + url.pathname;
+        return (await caches.match(pagePath))
+          || (await caches.match(event.request, { ignoreSearch: true }))
+          || (await caches.match(BASE + '404.html'))
+          || new Response('Offline', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+      }
+    })());
     return;
   }
 
