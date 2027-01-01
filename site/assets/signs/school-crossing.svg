@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="School crossing sign">
   <path d="M100 15 L186 164 L14 164 Z" fill="#ffffff" stroke="#C8102E" stroke-width="15" stroke-linejoin="round"/>
-  <circle cx="79" cy="50.0" r="8.5" fill="#000000"/>
-  <path d="M72.0 60.0 L86.0 60.0 L94.0 92.0 L64.0 92.0 Z" fill="#000000"/>
-  <path d="M74.0 92.0 L74.0 118.0" stroke="#000000" stroke-width="6.5" fill="none"/>
-  <path d="M84.0 92.0 L84.0 118.0" stroke="#000000" stroke-width="6.5" fill="none"/>
-  <circle cx="121" cy="54.0" r="8.1" fill="#000000"/>
-  <rect x="113.4" y="63.5" width="15.2" height="26.6" rx="3.8" fill="#000000"/>
-  <path d="M116.2 93.9 L116.2 118.6" stroke="#000000" stroke-width="6.2" fill="none"/>
-  <path d="M125.8 93.9 L125.8 118.6" stroke="#000000" stroke-width="6.2" fill="none"/>
-  <path d="M87 66 L93 82" stroke="#000000" stroke-width="5" fill="none"/>
-  <path d="M113 69 L108 82" stroke="#000000" stroke-width="5" fill="none"/>
-  <path d="M91 82 L110 82" stroke="#000000" stroke-width="4.5" fill="none"/>
+  <circle cx="78" cy="50.0" r="8.5" fill="#000000"/>
+  <path d="M71.0 60.0 L85.0 60.0 L93.0 92.0 L63.0 92.0 Z" fill="#000000"/>
+  <path d="M73.0 92.0 L73.0 118.0" stroke="#000000" stroke-width="6.5" fill="none"/>
+  <path d="M83.0 92.0 L83.0 118.0" stroke="#000000" stroke-width="6.5" fill="none"/>
+  <circle cx="122" cy="54.0" r="8.1" fill="#000000"/>
+  <rect x="114.4" y="63.5" width="15.2" height="26.6" rx="3.8" fill="#000000"/>
+  <path d="M117.2 93.9 L117.2 118.6" stroke="#000000" stroke-width="6.2" fill="none"/>
+  <path d="M126.8 93.9 L126.8 118.6" stroke="#000000" stroke-width="6.2" fill="none"/>
+  <path d="M87 66 L100 84" stroke="#000000" stroke-width="5" fill="none"/>
+  <path d="M113 69 L100 84" stroke="#000000" stroke-width="5" fill="none"/>
 
 </svg>

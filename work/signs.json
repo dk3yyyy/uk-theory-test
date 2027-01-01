@@ -186,7 +186,7 @@
     "file": "assets/signs/no-motor-vehicles.svg",
     "name": "No motor vehicles",
     "meaning": "No motor vehicles allowed: cars and motorcycles are prohibited.",
-    "category": "mandatory"
+    "category": "prohibition"
   },
   {
     "slug": "one-way-traffic",
@@ -208,12 +208,5 @@
     "name": "No stopping",
     "meaning": "No stopping (clearway): you must not stop on the road at any time, except in an emergency.",
     "category": "prohibition"
-  },
-  {
-    "slug": "parking",
-    "file": "assets/signs/parking.svg",
-    "name": "Parking",
-    "meaning": "Parking is allowed here; check any plate for restrictions and times.",
-    "category": "information"
   }
 ]

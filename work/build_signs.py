@@ -22,7 +22,6 @@ def svg(vb, body, label):
     )
 
 
-# ---------------------------------------------------------------- primitives
 def triangle(inner, label):
     body = (
         f'  <path d="M100 15 L186 164 L14 164 Z" fill="#ffffff" stroke="{RED}" '
@@ -39,16 +38,11 @@ def inverted_triangle(inner, label):
     return svg("0 0 200 180", body, label)
 
 
-def circle_sign(inner, label, fill="#ffffff", ring=True):
-    body = f'  <circle cx="100" cy="100" r="90" fill="{fill}"'
-    if ring:
-        body += f' stroke="{RED}" stroke-width="16"'
-    body += "/>\n" + inner
+def circle_sign(inner, label, fill="#ffffff"):
+    body = (
+        f'  <circle cx="100" cy="100" r="90" fill="{fill}" stroke="{RED}" stroke-width="16"/>\n' + inner
+    )
     return svg("0 0 200 200", body, label)
-
-
-def blue_circle(inner, label):
-    return svg("0 0 200 200", f'  <circle cx="100" cy="100" r="96" fill="{BLUE}"/>\n' + inner, label)
 
 
 def blue_rect(inner, label, h=160):
@@ -75,14 +69,31 @@ def car(cx, cy, s, color, window="#ffffff"):
     )
 
 
-def arc_arrow(cx, cy, r, a0, a1, w=11, head=17, hw=10.5):
+def moto(cx, cy, s, color=BLK):
+    """Side-view motorcycle facing right (two wheels, tank, bars, exhaust)."""
+    return (
+        f'  <g transform="translate({cx} {cy}) scale({s})">\n'
+        f'    <circle cx="-18" cy="14" r="10.5" fill="{color}"/>\n'
+        f'    <circle cx="-18" cy="14" r="4" fill="#ffffff"/>\n'
+        f'    <circle cx="18" cy="14" r="10.5" fill="{color}"/>\n'
+        f'    <circle cx="18" cy="14" r="4" fill="#ffffff"/>\n'
+        f'    <path d="M-23 5 Q-21 -8 -8 -8 H6 Q14 -8 15 1 L16 7 H-17 Z" fill="{color}"/>\n'
+        f'    <path d="M14 -4 L21 -18" stroke="{color}" stroke-width="4" fill="none"/>\n'
+        f'    <rect x="17" y="-25" width="11" height="5" rx="2.5" fill="{color}"/>\n'
+        f'    <path d="M22 -17 L19 4" stroke="{color}" stroke-width="4" fill="none"/>\n'
+        f'    <rect x="-29" y="9" width="19" height="5" rx="2" fill="{color}"/>\n'
+        f'    <rect x="-24" y="-13" width="13" height="5" rx="2" fill="{color}"/>\n'
+        f"  </g>\n"
+    )
+
+
+def arc_arrow(cx, cy, r, a0, a1, w=11, head=19, hw=11.5):
     def pt(a):
         return cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a))
 
     x0, y0 = pt(a0)
     x1, y1 = pt(a1)
-    span = a1 - a0
-    large = 1 if span > 180 else 0
+    large = 1 if (a1 - a0) > 180 else 0
     path = (
         f'  <path d="M{x0:.1f} {y0:.1f} A{r} {r} 0 {large} 1 {x1:.1f} {y1:.1f}" '
         f'fill="none" stroke="{BLK}" stroke-width="{w}"/>\n'
@@ -97,7 +108,6 @@ def arc_arrow(cx, cy, r, a0, a1, w=11, head=17, hw=10.5):
     return path + f'  <path d="{head_d}" fill="{BLK}"/>\n'
 
 
-# ---------------------------------------------------------------- signs
 SIGNS = []
 
 
@@ -112,8 +122,8 @@ def add(slug, name, meaning, category, markup):
 add(
     "give-way", "Give way", "Give way to traffic on the road you are joining or crossing.", "priority",
     inverted_triangle(
-        text(100, 100, "Give", 30, extra=' textLength="64" lengthAdjust="spacingAndGlyphs"')
-        + text(100, 128, "way", 28, extra=' textLength="46" lengthAdjust="spacingAndGlyphs"'),
+        text(100, 98, "Give", 28, extra=' textLength="56" lengthAdjust="spacingAndGlyphs"')
+        + text(100, 122, "way", 26, extra=' textLength="40" lengthAdjust="spacingAndGlyphs"'),
         "Give way sign",
     ),
 )
@@ -140,7 +150,9 @@ add(
 # 3 No entry -------------------------------------------------------------
 add(
     "no-entry", "No entry", "No vehicles may enter this road.", "prohibition",
-    circle_sign(
+    svg(
+        "0 0 200 200",
+        f'  <circle cx="100" cy="100" r="96" fill="{RED}"/>\n'
         f'  <rect x="24" y="76" width="152" height="48" rx="2" fill="#ffffff"/>\n',
         "No entry sign",
     ),
@@ -174,9 +186,7 @@ add(
     "no-overtaking", "No overtaking",
     "You must not overtake any moving vehicle on this stretch of road until the restriction ends.",
     "prohibition",
-    circle_sign(
-        car(64, 107, 0.82, BLK) + car(138, 99, 0.82, RED), "No overtaking sign"
-    ),
+    circle_sign(car(64, 107, 0.82, BLK) + car(138, 99, 0.82, RED), "No overtaking sign"),
 )
 
 # 12 No left turn --------------------------------------------------------
@@ -210,14 +220,14 @@ add(
 )
 
 # 14 Roundabout ----------------------------------------------------------
-rb = "".join(arc_arrow(100, 92, 29, i * 120 + 16, i * 120 + 84) for i in range(3))
+rb = "".join(arc_arrow(100, 91, 31, i * 120 + 19, i * 120 + 101) for i in range(3))
 add("roundabout", "Roundabout ahead", "Roundabout ahead.", "warning", triangle(rb, "Roundabout sign"))
 
 # 15 Bend to the right ---------------------------------------------------
 add(
     "bend-to-right", "Bend to the right", "Bend to the right ahead.", "warning",
     triangle(
-        f'  <path d="M82 130 L82 110 C82 88 95 77 114 77 L134 77" fill="none" stroke="{BLK}" stroke-width="13"/>\n',
+        f'  <path d="M78 136 L78 112 C78 90 94 78 116 78 L138 78" fill="none" stroke="{BLK}" stroke-width="14"/>\n',
         "Bend to the right sign",
     ),
 )
@@ -226,7 +236,7 @@ add(
 add(
     "bend-to-left", "Bend to the left", "Bend to the left ahead.", "warning",
     triangle(
-        f'  <path d="M118 130 L118 110 C118 88 105 77 86 77 L66 77" fill="none" stroke="{BLK}" stroke-width="13"/>\n',
+        f'  <path d="M122 136 L122 112 C122 90 106 78 84 78 L62 78" fill="none" stroke="{BLK}" stroke-width="14"/>\n',
         "Bend to the left sign",
     ),
 )
@@ -251,6 +261,7 @@ add(
     ),
 )
 
+
 # 19 School crossing -----------------------------------------------------
 def child(cx, cy, s, dress):
     head = f'  <circle cx="{cx}" cy="{cy - 40 * s:.1f}" r="{8.5 * s:.1f}" fill="{BLK}"/>\n'
@@ -260,20 +271,24 @@ def child(cx, cy, s, dress):
             f'L{cx + 15 * s:.1f} {cy + 2 * s:.1f} L{cx - 15 * s:.1f} {cy + 2 * s:.1f} Z" fill="{BLK}"/>\n'
         )
     else:
-        body = f'  <rect x="{cx - 8 * s:.1f}" y="{cy - 30 * s:.1f}" width="{16 * s:.1f}" height="{28 * s:.1f}" rx="{4 * s:.1f}" fill="{BLK}"/>\n'
+        body = (
+            f'  <rect x="{cx - 8 * s:.1f}" y="{cy - 30 * s:.1f}" width="{16 * s:.1f}" '
+            f'height="{28 * s:.1f}" rx="{4 * s:.1f}" fill="{BLK}"/>\n'
+        )
     legs = (
-        f'  <path d="M{cx - 5 * s:.1f} {cy + 2 * s:.1f} L{cx - 5 * s:.1f} {cy + 28 * s:.1f}" stroke="{BLK}" stroke-width="{6.5 * s:.1f}" fill="none"/>\n'
-        f'  <path d="M{cx + 5 * s:.1f} {cy + 2 * s:.1f} L{cx + 5 * s:.1f} {cy + 28 * s:.1f}" stroke="{BLK}" stroke-width="{6.5 * s:.1f}" fill="none"/>\n'
+        f'  <path d="M{cx - 5 * s:.1f} {cy + 2 * s:.1f} L{cx - 5 * s:.1f} {cy + 28 * s:.1f}" '
+        f'stroke="{BLK}" stroke-width="{6.5 * s:.1f}" fill="none"/>\n'
+        f'  <path d="M{cx + 5 * s:.1f} {cy + 2 * s:.1f} L{cx + 5 * s:.1f} {cy + 28 * s:.1f}" '
+        f'stroke="{BLK}" stroke-width="{6.5 * s:.1f}" fill="none"/>\n'
     )
     return head + body + legs
 
 
 school = (
-    child(79, 90, 1.0, True)
-    + child(121, 92, 0.95, False)
-    + f'  <path d="M87 66 L93 82" stroke="{BLK}" stroke-width="5" fill="none"/>\n'
-    + f'  <path d="M113 69 L108 82" stroke="{BLK}" stroke-width="5" fill="none"/>\n'
-    + f'  <path d="M91 82 L110 82" stroke="{BLK}" stroke-width="4.5" fill="none"/>\n'
+    child(78, 90, 1.0, True)
+    + child(122, 92, 0.95, False)
+    + f'  <path d="M87 66 L100 84" stroke="{BLK}" stroke-width="5" fill="none"/>\n'
+    + f'  <path d="M113 69 L100 84" stroke="{BLK}" stroke-width="5" fill="none"/>\n'
 )
 add(
     "school-crossing", "School crossing",
@@ -283,14 +298,14 @@ add(
 
 # 20 Pedestrian crossing place ------------------------------------------
 ped = (
-    f'  <circle cx="100" cy="52" r="7" fill="{BLK}"/>\n'
-    f'  <path d="M100 61 L100 82" stroke="{BLK}" stroke-width="10" fill="none"/>\n'
-    f'  <path d="M100 82 L86 102" stroke="{BLK}" stroke-width="7" fill="none"/>\n'
-    f'  <path d="M100 82 L114 100" stroke="{BLK}" stroke-width="7" fill="none"/>\n'
-    f'  <path d="M100 66 L86 76" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
-    f'  <path d="M100 67 L115 74" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
-    f'  <rect x="62" y="107" width="76" height="8" fill="{BLK}"/>\n'
-    f'  <rect x="78" y="118" width="44" height="8" fill="{BLK}"/>\n'
+    f'  <circle cx="100" cy="48" r="8" fill="{BLK}"/>\n'
+    f'  <path d="M100 59 L100 82" stroke="{BLK}" stroke-width="14" fill="none"/>\n'
+    f'  <path d="M100 82 L114 102" stroke="{BLK}" stroke-width="9" fill="none"/>\n'
+    f'  <path d="M100 82 L86 100" stroke="{BLK}" stroke-width="9" fill="none"/>\n'
+    f'  <path d="M99 66 L115 76" stroke="{BLK}" stroke-width="7" fill="none"/>\n'
+    f'  <path d="M101 66 L85 78" stroke="{BLK}" stroke-width="7" fill="none"/>\n'
+    f'  <rect x="68" y="106" width="64" height="8" fill="{BLK}"/>\n'
+    f'  <rect x="78" y="116" width="44" height="8" fill="{BLK}"/>\n'
 )
 add(
     "pedestrian-crossing", "Pedestrian crossing ahead",
@@ -302,37 +317,36 @@ add(
 add(
     "traffic-signals", "Traffic signals ahead", "Traffic signals ahead; the lights may be against you.", "warning",
     triangle(
-        f'  <rect x="83" y="56" width="34" height="72" rx="7" fill="{BLK}"/>\n'
-        f'  <circle cx="100" cy="72" r="8.5" fill="{RED}"/>\n'
-        f'  <circle cx="100" cy="92" r="8.5" fill="#F2A900"/>\n'
-        f'  <circle cx="100" cy="112" r="8.5" fill="#00A651"/>\n',
+        f'  <rect x="82" y="54" width="36" height="74" rx="7" fill="{BLK}"/>\n'
+        f'  <circle cx="100" cy="70" r="9" fill="{RED}"/>\n'
+        f'  <circle cx="100" cy="90" r="9" fill="#F2A900"/>\n'
+        f'  <circle cx="100" cy="110" r="9" fill="#00A651"/>\n',
         "Traffic signals sign",
     ),
 )
 
 # 22 Road works ----------------------------------------------------------
 works = (
-    # heap of earth
-    f'  <path d="M66 112 Q88 92 110 112 Z" fill="{BLK}"/>\n'
-    # worker
-    + f'  <circle cx="118" cy="56" r="7.5" fill="{BLK}"/>\n'
-    + f'  <path d="M118 65 L121 92" stroke="{BLK}" stroke-width="11" fill="none"/>\n'
-    + f'  <path d="M121 92 L112 110" stroke="{BLK}" stroke-width="7" fill="none"/>\n'
-    + f'  <path d="M121 92 L126 108" stroke="{BLK}" stroke-width="7" fill="none"/>\n'
-    + f'  <path d="M119 72 L106 84" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
-    # shovel
-    + f'  <path d="M110 76 L98 108" stroke="{BLK}" stroke-width="5" fill="none"/>\n'
-    + f'  <path d="M92 104 L104 104 L100 116 L94 116 Z" fill="{BLK}"/>\n'
+    f'  <path d="M70 112 Q86 96 102 112 Z" fill="{BLK}"/>\n'
+    f'  <circle cx="118" cy="54" r="7.5" fill="{BLK}"/>\n'
+    f'  <path d="M118 63 L108 88" stroke="{BLK}" stroke-width="12" fill="none"/>\n'
+    f'  <path d="M108 88 L102 112" stroke="{BLK}" stroke-width="8" fill="none"/>\n'
+    f'  <path d="M108 88 L118 110" stroke="{BLK}" stroke-width="8" fill="none"/>\n'
+    f'  <path d="M114 68 L98 82" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
+    f'  <path d="M97 72 L84 104" stroke="{BLK}" stroke-width="5" fill="none"/>\n'
+    f'  <path d="M78 100 L92 100 L94 113 L80 113 Z" fill="{BLK}"/>\n'
 )
 add("road-works", "Road works ahead", "Road works ahead; there may be temporary speed limits and lane closures.", "warning", triangle(works, "Road works sign"))
 
 # 23 Level crossing with barrier -----------------------------------------
 gate = (
-    f'  <rect x="78" y="76" width="9" height="46" fill="{BLK}"/>\n'
-    f'  <rect x="113" y="76" width="9" height="46" fill="{BLK}"/>\n'
-    f'  <rect x="78" y="84" width="44" height="7" fill="{BLK}"/>\n'
-    f'  <rect x="78" y="100" width="44" height="7" fill="{BLK}"/>\n'
-    f'  <rect x="78" y="115" width="44" height="7" fill="{BLK}"/>\n'
+    f'  <rect x="72" y="64" width="9" height="58" fill="{BLK}"/>\n'
+    f'  <rect x="119" y="64" width="9" height="58" fill="{BLK}"/>\n'
+    f'  <rect x="81" y="82" width="38" height="6" fill="{BLK}"/>\n'
+    f'  <rect x="81" y="94" width="38" height="6" fill="{BLK}"/>\n'
+    f'  <rect x="81" y="106" width="38" height="6" fill="{BLK}"/>\n'
+    f'  <rect x="81" y="117" width="38" height="6" fill="{BLK}"/>\n'
+    f'  <path d="M81 112 L119 87" stroke="{BLK}" stroke-width="5" fill="none"/>\n'
 )
 add(
     "level-crossing-with-barrier", "Level crossing with barrier",
@@ -342,15 +356,20 @@ add(
 
 # 24 Level crossing without barrier --------------------------------------
 loco = (
-    f'  <rect x="68" y="84" width="50" height="22" rx="3" fill="{BLK}"/>\n'
-    f'  <rect x="114" y="72" width="20" height="34" rx="3" fill="{BLK}"/>\n'
-    f'  <rect x="71" y="68" width="16" height="6" fill="{BLK}"/>\n'
-    f'  <rect x="74" y="72" width="10" height="12" fill="{BLK}"/>\n'
-    f'  <path d="M98 84 a9 9 0 0 1 0 -14 Z" fill="{BLK}"/>\n'
-    f'  <circle cx="82" cy="110" r="7" fill="{BLK}"/>\n'
-    f'  <circle cx="101" cy="110" r="7" fill="{BLK}"/>\n'
-    f'  <circle cx="120" cy="110" r="7" fill="{BLK}"/>\n'
-    f'  <rect x="64" y="96" width="7" height="9" fill="{BLK}"/>\n'
+    f'  <rect x="70" y="82" width="46" height="20" rx="9" fill="{BLK}"/>\n'
+    f'  <rect x="110" y="68" width="22" height="34" rx="3" fill="{BLK}"/>\n'
+    f'  <rect x="108" y="64" width="26" height="5" rx="2" fill="{BLK}"/>\n'
+    f'  <rect x="115" y="74" width="11" height="10" rx="2" fill="#ffffff"/>\n'
+    f'  <rect x="76" y="66" width="9" height="17" fill="{BLK}"/>\n'
+    f'  <rect x="73" y="63" width="15" height="5" rx="2" fill="{BLK}"/>\n'
+    f'  <circle cx="97" cy="82" r="7" fill="{BLK}"/>\n'
+    f'  <rect x="62" y="88" width="8" height="10" rx="2" fill="{BLK}"/>\n'
+    f'  <circle cx="80" cy="110" r="7" fill="{BLK}"/>\n'
+    f'  <circle cx="99" cy="110" r="7" fill="{BLK}"/>\n'
+    f'  <circle cx="118" cy="110" r="7" fill="{BLK}"/>\n'
+    f'  <rect x="80" y="108" width="38" height="4" fill="{BLK}"/>\n'
+    f'  <circle cx="70" cy="57" r="5" fill="{BLK}"/>\n'
+    f'  <circle cx="60" cy="50" r="6.5" fill="{BLK}"/>\n'
 )
 add(
     "level-crossing-without-barrier", "Level crossing without barrier",
@@ -360,16 +379,16 @@ add(
 
 # 25 Wild animals --------------------------------------------------------
 deer = (
-    f'  <ellipse cx="106" cy="94" rx="23" ry="10.5" transform="rotate(-14 106 94)" fill="{BLK}"/>\n'
-    f'  <path d="M90 88 L84 72 L72 62 L86 62 L99 84 Z" fill="{BLK}"/>\n'
-    f'  <ellipse cx="74" cy="60" rx="11" ry="5.6" transform="rotate(-30 74 60)" fill="{BLK}"/>\n'
-    f'  <path d="M80 54 L86 46 L88 57 Z" fill="{BLK}"/>\n'
-    f'  <path d="M82 54 L84 43 M82 54 L75 45 M83 49 L90 46 M79 49 L71 43" stroke="{BLK}" stroke-width="3" fill="none" stroke-linecap="round"/>\n'
-    f'  <path d="M94 99 L80 108" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
-    f'  <path d="M100 101 L88 113" stroke="{BLK}" stroke-width="5.5" fill="none"/>\n'
-    f'  <path d="M116 95 L128 104" stroke="{BLK}" stroke-width="6.5" fill="none"/>\n'
-    f'  <path d="M118 99 L124 113" stroke="{BLK}" stroke-width="5.5" fill="none"/>\n'
-    f'  <path d="M127 88 L136 82 L132 93 Z" fill="{BLK}"/>\n'
+    f'  <ellipse cx="104" cy="92" rx="21" ry="9" transform="rotate(-18 104 92)" fill="{BLK}"/>\n'
+    f'  <path d="M84 88 L96 84 L84 64 L74 66 Z" fill="{BLK}"/>\n'
+    f'  <ellipse cx="74" cy="58" rx="10" ry="5" transform="rotate(-35 74 58)" fill="{BLK}"/>\n'
+    f'  <path d="M80 56 L86 46 L88 58 Z" fill="{BLK}"/>\n'
+    f'  <path d="M84 54 L88 44 M86 48 L93 42 M80 49 L72 42" stroke="{BLK}" stroke-width="3" fill="none" stroke-linecap="round"/>\n'
+    f'  <path d="M93 98 L81 112" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
+    f'  <path d="M99 100 L88 115" stroke="{BLK}" stroke-width="5.5" fill="none"/>\n'
+    f'  <path d="M116 95 L130 104" stroke="{BLK}" stroke-width="6" fill="none"/>\n'
+    f'  <path d="M114 99 L125 112" stroke="{BLK}" stroke-width="5.5" fill="none"/>\n'
+    f'  <path d="M122 88 L132 83 L128 94 Z" fill="{BLK}"/>\n'
 )
 add(
     "wild-animals", "Wild animals", "Wild animals such as deer may be in the road ahead; slow down and watch the verges.",
@@ -377,9 +396,9 @@ add(
 )
 
 # 26 Slippery road -------------------------------------------------------
-slippy = car(100, 77, 0.66, BLK, "#ffffff") + (
-    f'  <path d="M68 114 q7 -7 14 0 t14 0 t14 0 t14 0" fill="none" stroke="{BLK}" stroke-width="5"/>\n'
-    f'  <path d="M76 126 q6 -6 12 0 t12 0 t12 0" fill="none" stroke="{BLK}" stroke-width="5"/>\n'
+slippy = car(100, 76, 0.64, BLK, "#ffffff") + (
+    f'  <path d="M64 105 q8 -6 16 0 t16 0 t16 0 t16 0" fill="none" stroke="{BLK}" stroke-width="5.5"/>\n'
+    f'  <path d="M76 116 q8 -6 16 0 t16 0 t16 0" fill="none" stroke="{BLK}" stroke-width="5.5"/>\n'
 )
 add(
     "slippery-road", "Slippery road ahead", "Slippery road ahead: drive more slowly and leave more room to stop.",
@@ -387,19 +406,10 @@ add(
 )
 
 # 27 No motor vehicles ---------------------------------------------------
-moto = (
-    # handlebars
-    f'  <rect x="116" y="78" width="46" height="7" rx="3.5" fill="#ffffff"/>\n'
-    # headlight
-    f'  <circle cx="139" cy="102" r="12.5" fill="#ffffff"/>\n'
-    # fork + wheel
-    f'  <rect x="135" y="108" width="8" height="18" fill="#ffffff"/>\n'
-    f'  <rect x="128" y="124" width="22" height="20" rx="8" fill="#ffffff"/>\n'
-)
 add(
     "no-motor-vehicles", "No motor vehicles",
-    "No motor vehicles allowed: cars and motorcycles are prohibited.", "mandatory",
-    blue_circle(car(70, 106, 0.7, "#ffffff", BLUE) + moto, "No motor vehicles sign"),
+    "No motor vehicles allowed: cars and motorcycles are prohibited.", "prohibition",
+    circle_sign(car(67, 106, 0.68, BLK) + moto(134, 100, 0.9), "No motor vehicles sign"),
 )
 
 # 28 One-way traffic -----------------------------------------------------
@@ -434,23 +444,11 @@ add(
         f'    <path d="M172 28 L28 172" stroke="{RED}" stroke-width="16"/>\n'
         f"  </g>\n",
         "No stopping sign",
-    ),
-)
-
-# 31 Parking -------------------------------------------------------------
-add(
-    "parking", "Parking",
-    "Parking is allowed here; check any plate for restrictions and times.", "information",
-    svg(
-        "0 0 200 200",
-        f'  <rect x="8" y="8" width="184" height="184" rx="14" fill="{BLUE}"/>\n'
-        + text(100, 152, "P", 140, "#ffffff"),
-        "Parking sign",
+        fill=BLUE,
     ),
 )
 
 
-# ---------------------------------------------------------------- write out
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     os.makedirs(MIRROR_DIR, exist_ok=True)
@@ -468,8 +466,6 @@ def main():
         f.write("\n")
 
     print(f"wrote {len(index)} signs to {OUT_DIR} (mirrored to {MIRROR_DIR})")
-    for s in index:
-        print(" ", s["slug"], "|", s["category"])
 
 
 if __name__ == "__main__":

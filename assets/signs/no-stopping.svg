@@ -1,5 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="No stopping (clearway) sign">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="No stopping sign">
   <circle cx="100" cy="100" r="90" fill="#005EB8" stroke="#C8102E" stroke-width="16"/>
-  <path d="M46 46 L154 154" stroke="#C8102E" stroke-width="16" stroke-linecap="round"/>
-  <path d="M154 46 L46 154" stroke="#C8102E" stroke-width="16" stroke-linecap="round"/>
+  <clipPath id="nsc"><circle cx="100" cy="100" r="82"/></clipPath>
+  <g clip-path="url(#nsc)">
+    <path d="M28 28 L172 172" stroke="#C8102E" stroke-width="16"/>
+    <path d="M172 28 L28 172" stroke="#C8102E" stroke-width="16"/>
+  </g>
+
 </svg>

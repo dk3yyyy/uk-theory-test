@@ -10,8 +10,19 @@ const questions = JSON.parse(
   fs.readFileSync(path.join(__dirname, '..', 'data', 'questions.json'), 'utf8')
 );
 
-test('bank has the advertised 304 questions', () => {
-  assert.strictEqual(questions.length, 304);
+test('bank has the advertised 335 questions', () => {
+  assert.strictEqual(questions.length, 335);
+});
+
+test('every question has a hint, and every image path exists', () => {
+  for (const q of questions) {
+    assert.ok(typeof q.hint === 'string' && q.hint.trim().length >= 20, `${q.id}: missing hint`);
+    if (q.image) {
+      const p = path.join(__dirname, '..', q.image);
+      assert.ok(fs.existsSync(p), `${q.id}: missing image ${q.image}`);
+    }
+  }
+  assert.strictEqual(questions.filter(q => q.image).length, 31, 'expected 31 sign images');
 });
 
 test('every question is well-formed', () => {

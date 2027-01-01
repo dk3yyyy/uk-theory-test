@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="No stopping sign">
-  <circle cx="100" cy="100" r="90" fill="#ffffff" stroke="#C8102E" stroke-width="16"/>
+  <circle cx="100" cy="100" r="90" fill="#005EB8" stroke="#C8102E" stroke-width="16"/>
   <clipPath id="nsc"><circle cx="100" cy="100" r="82"/></clipPath>
   <g clip-path="url(#nsc)">
     <path d="M28 28 L172 172" stroke="#C8102E" stroke-width="16"/>
