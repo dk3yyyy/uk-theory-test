@@ -1,0 +1,279 @@
+==== 390x844
+quiz top0 nav {
+  top: 0,
+  bottom: 53,
+  h: 53,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+progress {
+  top: 96,
+  bottom: 102,
+  h: 6,
+  position: 'sticky',
+  zIndex: '90',
+  topCss: '96px',
+  display: 'block'
+}
+quiz scrolled nav {
+  top: 0,
+  bottom: 53,
+  h: 53,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+progress {
+  top: 96,
+  bottom: 102,
+  h: 6,
+  position: 'sticky',
+  zIndex: '90',
+  topCss: '96px',
+  display: 'block'
+}
+hc scroll nav {
+  top: 0,
+  bottom: 90.59,
+  h: 90.59,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+search {
+  top: 91,
+  bottom: 245.09,
+  h: 154.09,
+  position: 'sticky',
+  zIndex: '20',
+  topCss: '91px',
+  display: 'block'
+}
+hc searchInfo {
+  rect: { w: 358, h: 53.6, top: 103 },
+  fontSize: '16px',
+  padding: '13px 16px',
+  placeholder: 'Search by rule number or words — e.g. 195, zebra, clearway, amber',
+  clientW: 356,
+  scrollW: 356,
+  value: ''
+}
+hc zebra { count: '8 rules', cards: 8 }
+deep211 rule { top: 258.8, bottom: 872.8, h: 614 } first {
+  id: 'rule-H1',
+  top: -88264.4,
+  bottom: -87594.8,
+  text: 'Rule H1\n          Hierarchy of Road User'
+} nav {
+  top: 0,
+  bottom: 90.59,
+  h: 90.59,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} search {
+  top: 91,
+  bottom: 245.09,
+  h: 154.09,
+  position: 'sticky',
+  zIndex: '20',
+  topCss: '91px',
+  display: 'block'
+}
+deep first visible {
+  count: 3,
+  first: { id: 'rule-209', top: -172 },
+  hash: '#rule-211',
+  scrollY: 89242
+}
+==== 768x1024
+quiz top0 nav {
+  top: 0,
+  bottom: 57,
+  h: 57,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+progress {
+  top: 57,
+  bottom: 63,
+  h: 6,
+  position: 'sticky',
+  zIndex: '90',
+  topCss: '56px',
+  display: 'block'
+}
+quiz scrolled nav {
+  top: 0,
+  bottom: 57,
+  h: 57,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+progress {
+  top: 57,
+  bottom: 63,
+  h: 6,
+  position: 'sticky',
+  zIndex: '90',
+  topCss: '56px',
+  display: 'block'
+}
+hc scroll nav {
+  top: 0,
+  bottom: 57,
+  h: 57,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+search {
+  top: 57,
+  bottom: 164.09,
+  h: 107.09,
+  position: 'sticky',
+  zIndex: '20',
+  topCss: '57px',
+  display: 'block'
+}
+hc searchInfo {
+  rect: { w: 728, h: 53.6, top: 69 },
+  fontSize: '16px',
+  padding: '13px 16px',
+  placeholder: 'Search by rule number or words — e.g. 195, zebra, clearway, amber',
+  clientW: 726,
+  scrollW: 726,
+  value: ''
+}
+hc zebra { count: '8 rules', cards: 8 }
+deep211 rule { top: 177.8, bottom: 557.8, h: 380 } first {
+  id: 'rule-H1',
+  top: -59643.1,
+  bottom: -59207.5,
+  text: 'Rule H1\n          Hierarchy of Road User'
+} nav {
+  top: 0,
+  bottom: 57,
+  h: 57,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} search {
+  top: 57,
+  bottom: 164.09,
+  h: 107.09,
+  position: 'sticky',
+  zIndex: '20',
+  topCss: '57px',
+  display: 'block'
+}
+deep first visible {
+  count: 4,
+  first: { id: 'rule-210', top: -5.9 },
+  hash: '#rule-211',
+  scrollY: 60247
+}
+==== 1280x900
+quiz top0 nav {
+  top: 0,
+  bottom: 57,
+  h: 57,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+progress {
+  top: 57,
+  bottom: 63,
+  h: 6,
+  position: 'sticky',
+  zIndex: '90',
+  topCss: '56px',
+  display: 'block'
+}
+quiz scrolled nav {
+  top: 0,
+  bottom: 57,
+  h: 57,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+progress {
+  top: 57,
+  bottom: 63,
+  h: 6,
+  position: 'sticky',
+  zIndex: '90',
+  topCss: '56px',
+  display: 'block'
+}
+hc scroll nav {
+  top: 0,
+  bottom: 57,
+  h: 57,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} 
+search {
+  top: 57,
+  bottom: 164.09,
+  h: 107.09,
+  position: 'sticky',
+  zIndex: '20',
+  topCss: '57px',
+  display: 'block'
+}
+hc searchInfo {
+  rect: { w: 728, h: 53.6, top: 69 },
+  fontSize: '16px',
+  padding: '13px 16px',
+  placeholder: 'Search by rule number or words — e.g. 195, zebra, clearway, amber',
+  clientW: 726,
+  scrollW: 726,
+  value: ''
+}
+hc zebra { count: '8 rules', cards: 8 }
+deep211 rule { top: 177.8, bottom: 557.8, h: 380 } first {
+  id: 'rule-H1',
+  top: -59643.1,
+  bottom: -59207.5,
+  text: 'Rule H1\n          Hierarchy of Road User'
+} nav {
+  top: 0,
+  bottom: 57,
+  h: 57,
+  position: 'sticky',
+  zIndex: '100',
+  topCss: '0px',
+  display: 'block'
+} search {
+  top: 57,
+  bottom: 164.09,
+  h: 107.09,
+  position: 'sticky',
+  zIndex: '20',
+  topCss: '57px',
+  display: 'block'
+}
+deep first visible {
+  count: 4,
+  first: { id: 'rule-210', top: -5.9 },
+  hash: '#rule-211',
+  scrollY: 60247
+}

@@ -356,7 +356,10 @@
 
       // ── Action Buttons ──
       const actions = document.getElementById('action-buttons');
-      const retryUrl = `quiz.html?mode=${s.mode}${s.mode === 'category' && s.categories?.length ? '&category=' + s.categories[0] : ''}`;
+      const retryCat = s.category || (s.categories && s.categories.length === 1 ? s.categories[0] : null);
+      const retryUrl = `quiz.html?mode=${s.mode}`
+        + (s.mode === 'category' && retryCat ? '&category=' + encodeURIComponent(retryCat) : '')
+        + (s.mode === 'category' && s.count ? '&count=' + encodeURIComponent(s.count) : '');
       actions.innerHTML = `
         <a href="${retryUrl}" class="btn primary">🔄 Retry Session</a>
         ${incorrectIds.length ? `<button type="button" class="btn secondary" id="btn-review-incorrect">🔁 Review ${incorrectIds.length} Incorrect</button>` : ''}
@@ -411,6 +414,7 @@
         case 'mock': return 'Mock Test';
         case 'weak': return 'Weak Areas';
         case 'bookmarks': return 'Bookmarks';
+        case 'review': return 'Review incorrect';
         default: return 'Category Practice';
       }
     }

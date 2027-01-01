@@ -168,7 +168,7 @@ class QuizSession {
     });
 
     // Save session
-    Storage.saveSession({
+    const record = {
       score: this.score,
       totalQuestions: this.questions.length,
       categories: Object.keys(breakdown),
@@ -178,7 +178,12 @@ class QuizSession {
       passed: this.mode === 'mock'
         ? (this.score / this.questions.length) >= PASS_THRESHOLD
         : null
-    });
+    };
+    if (this.config && this.mode === 'category') {
+      record.category = this.config.category || null;
+      record.count = this.config.count;
+    }
+    Storage.saveSession(record);
   }
 
   startTimer(onTick, onExpire) {

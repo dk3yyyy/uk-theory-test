@@ -46,7 +46,6 @@
       border-radius: 100px;
     }
     :root { --nav-height: 56px; }
-    @media (max-width: 600px) { :root { --nav-height: 96px; } }
     .sticky-progress {
       position: sticky;
       top: var(--nav-height);
@@ -143,10 +142,71 @@
     });
 
     // ── Session Setup ─────────────────────────────────────────
+    function syncNavHeight() {
+      const nav = document.querySelector('.nav');
+      if (nav) document.documentElement.style.setProperty('--nav-height', nav.offsetHeight + 'px');
+    }
+    window.addEventListener('resize', syncNavHeight);
+    syncNavHeight();
+
     const config = Quiz.getSessionConfig();
     const settings = Storage.getSettings();
     let session;
     let autoAdvanceTimer = null;
+
+    // Resume an unfinished session after a reload or a trip to the Highway Code.
+    const ACTIVE_SESSION_KEY = 'clearway_active_session';
+    const QUESTIONS_BY_ID = new Map(QUESTIONS.map(q => [q.id, q]));
+
+    function readActiveSession() {
+      try {
+        const raw = sessionStorage.getItem(ACTIVE_SESSION_KEY);
+        if (!raw) return null;
+        const s = JSON.parse(raw);
+        if (!s || s.v !== 1 || !Array.isArray(s.ids) || !Array.isArray(s.answers)) return null;
+        if (s.mode !== config.mode) return null;
+        if ((s.category || null) !== (config.category || null)) return null;
+        if (config.mode === 'category' && s.count !== config.count) return null;
+        if (!s.ids.length || s.answers.length >= s.ids.length) return null;
+        const questions = s.ids.map(id => QUESTIONS_BY_ID.get(id));
+        if (questions.some(q => !q)) return null;
+        return Object.assign({}, s, { questions });
+      } catch { return null; }
+    }
+    function clearActiveSession() {
+      try { sessionStorage.removeItem(ACTIVE_SESSION_KEY); } catch {}
+    }
+    function persistActiveSession() {
+      if (!session || config.mode === 'hazard' || session.isComplete) return;
+      try {
+        sessionStorage.setItem(ACTIVE_SESSION_KEY, JSON.stringify({
+          v: 1,
+          mode: config.mode,
+          category: config.category || null,
+          count: config.count,
+          ids: session.questions.map(q => q.id),
+          answers: session.answers,
+          timeRemaining: session.timeRemaining,
+          savedAt: Date.now()
+        }));
+      } catch {}
+    }
+    function showToast(message, actionLabel, action) {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = message + (actionLabel ? ' ' : '');
+      if (actionLabel) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = actionLabel;
+        b.style.cssText = 'background:none;border:0;color:#f0c977;text-decoration:underline;cursor:pointer;font:inherit;padding:0 0 0 4px';
+        b.addEventListener('click', action);
+        toast.appendChild(b);
+      }
+      toast.classList.add('show');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => toast.classList.remove('show'), 6000);
+    }
 
     function buildQuestions() {
       if (!QUESTIONS || !QUESTIONS.length) return [];
@@ -187,7 +247,15 @@
       startHazardMode();
     }
 
-    const questions = config.mode === 'hazard' ? [] : buildQuestions();
+    let questions = [];
+    let restored = null;
+    if (config.mode === 'hazard') {
+      // Hazard mode renders its own static scenarios.
+    } else {
+      restored = readActiveSession();
+      if (restored) questions = restored.questions;
+      else { clearActiveSession(); questions = buildQuestions(); }
+    }
 
     if (config.mode === 'hazard') {
       // Hazard mode renders its own static scenarios.
@@ -202,7 +270,22 @@
       `;
     } else {
       session = new Quiz.QuizSession(questions, config.mode);
+      session.config = config;
+      if (restored) {
+        session.answers = restored.answers;
+        session.score = restored.answers.filter(a => a && a.correct).length;
+        session.currentIndex = Math.min(session.answers.length, questions.length - 1);
+        if (typeof restored.timeRemaining === 'number' && restored.timeRemaining > 0) {
+          session.timeRemaining = restored.timeRemaining;
+        }
+      }
       renderCurrentQuestion();
+      if (restored) {
+        showToast('Picked up where you left off.', 'Start again', () => {
+          clearActiveSession();
+          window.location.reload();
+        });
+      }
 
       // Start timer for mock tests if enabled
       if (config.mode === 'mock' && settings.timerEnabled !== false) {
@@ -293,6 +376,7 @@
         btnNext.addEventListener('click', () => {
           clearAutoAdvance();
           session.advance();
+          persistActiveSession();
           renderCurrentQuestion();
         });
       }
@@ -301,6 +385,7 @@
     function handleAnswer(chosenLetter) {
       const area = document.getElementById('quiz-area');
       session.recordAnswer(chosenLetter);
+      persistActiveSession();
 
       // Mock test: no feedback until the paper is submitted
       if (session.mode === 'mock') {
@@ -318,6 +403,7 @@
       if (settings.autoAdvance) {
         autoAdvanceTimer = setTimeout(() => {
           session.advance();
+          persistActiveSession();
           renderCurrentQuestion();
         }, 2200);
       }
@@ -331,6 +417,7 @@
     function finishSession() {
       session.stopTimer();
       clearAutoAdvance();
+      clearActiveSession();
       session.saveResults();
 
       // Pass result to results page via sessionStorage
@@ -367,11 +454,14 @@
     btnQuit.addEventListener('click', openQuitModal);
     document.getElementById('btn-quit-cancel').addEventListener('click', closeQuitModal);
     document.getElementById('btn-quit-confirm').addEventListener('click', () => {
+      clearActiveSession();
       if (session && session.answers.length > 0) {
         session.saveResults();
       }
-      window.location.href = '../index.html';
+      window.location.href = (session && session.mode === 'category') ? 'categories.html' : '../index.html';
     });
+    window.addEventListener('pagehide', persistActiveSession);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) persistActiveSession(); });
 
     // Close modal on overlay click
     quitModal.addEventListener('click', e => {
@@ -408,6 +498,7 @@
           e.preventDefault();
           clearAutoAdvance();
           session.advance();
+          persistActiveSession();
           renderCurrentQuestion();
           return;
         }

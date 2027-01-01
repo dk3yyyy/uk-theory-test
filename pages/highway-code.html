@@ -193,7 +193,17 @@
     function draw(query) {
       const q = (query || '').trim().toLowerCase();
       const terms = q ? q.split(/\s+/) : [];
-      const hits = terms.length ? all.filter(r => terms.every(t => r.hay.includes(t))) : all;
+      let hits = terms.length ? all.filter(r => terms.every(t => r.hay.includes(t))) : all;
+      // Put the exact rule number first when the query is numeric
+      if (terms.length === 1 && /^[a-z]?\d+$/i.test(q)) {
+        const rank = r => {
+          const n = String(r.rule).toLowerCase();
+          return n === q ? 0 : (n.startsWith(q) ? 1 : 2);
+        };
+        hits = hits.map((r, i) => ({ r, i, k: rank(r) }))
+          .sort((a, b) => (a.k - b.k) || (a.i - b.i))
+          .map(x => x.r);
+      }
       if (!hits.length) {
         listEl.innerHTML = '';
         emptyEl.hidden = false;
@@ -224,7 +234,12 @@
         qEl.value = '';
         draw('');
         const sec = listEl.querySelectorAll('.hc-section')[Number(b.dataset.i)];
-        if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (sec) {
+          const navH = (document.querySelector('.nav') || { offsetHeight: 0 }).offsetHeight;
+          const searchH = (document.querySelector('.hc-search') || { offsetHeight: 0 }).offsetHeight;
+          const y = Math.max(0, sec.getBoundingClientRect().top + window.scrollY - navH - searchH - 14);
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        }
         jumpEl.querySelectorAll('button').forEach(x => x.classList.remove('is-active'));
         b.classList.add('is-active');
       }));

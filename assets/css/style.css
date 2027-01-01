@@ -490,7 +490,7 @@ main { flex: 1; padding-bottom: 40px; }
 
 /* ── Quiz Page ──────────────────────────────────────────────── */
 .quiz-layout {
-  padding: 24px 0 40px;
+  padding: 24px 16px 40px;
 }
 
 .quiz-header {
@@ -1022,7 +1022,7 @@ html[data-theme="dark"] .option-letter { color: #d3dce8; }
 @media (min-width: 768px) {
   .cards-grid { grid-template-columns: repeat(4, 1fr); }
 
-  .quiz-layout { padding: 32px 0 60px; }
+  .quiz-layout { padding: 32px 16px 60px; }
 }
 
 /* ── Accessibility ──────────────────────────────────────────── */
@@ -1193,7 +1193,6 @@ input::placeholder, textarea::placeholder { opacity: 1; }
     padding-bottom: 8px; scrollbar-width: none; -ms-overflow-style: none; }
   .nav-links::-webkit-scrollbar { display: none; }
   .nav-links a { white-space: nowrap; padding: 8px 10px; margin-bottom: 2px; }
-  :root { --nav-height: 96px; }
 }
 
 /* Lighter control borders (1px) and clearer state emphasis */

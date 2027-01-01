@@ -1,0 +1,55 @@
+{
+  "slugs": 31,
+  "390x844": {
+    "hero": {
+      "src": "speed-limit-70.svg",
+      "complete": true,
+      "nw": 150,
+      "nh": 150,
+      "r": {
+        "w": 104,
+        "h": 104,
+        "right": 247
+      },
+      "inView": true
+    },
+    "okCount": 31,
+    "bad": [],
+    "iw": 390,
+    "overflow": 0,
+    "quiz": {
+      "hasImg": false,
+      "text": "🚦 Road Signs\nQuestion 1 of 31\nWhat does a circular sign with a red border and the number '30' inside mean?\n💡 Need a hi"
+    }
+  },
+  "1280x900": {
+    "hero": {
+      "src": "speed-limit-70.svg",
+      "complete": true,
+      "nw": 150,
+      "nh": 150,
+      "r": {
+        "w": 104,
+        "h": 104,
+        "right": 974.3
+      },
+      "inView": true
+    },
+    "okCount": 31,
+    "bad": [],
+    "iw": 1280,
+    "overflow": 0,
+    "quiz": {
+      "hasImg": true,
+      "src": "../assets/signs/speed-limit-20.svg",
+      "nw": 150,
+      "nh": 150,
+      "w": 200,
+      "h": 200,
+      "right": 740,
+      "iw": 1280,
+      "overflow": 0,
+      "qText": "🚦 Road Signs\nQuestion 1 of 31\nWhat is the speed limit shown on this sign?\n💡 Need a hint?\nA\n20 mph\nB\n30 mph\nC\n40 mph\nD\n10 mph"
+    }
+  }
+}
