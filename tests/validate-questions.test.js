@@ -20,9 +20,13 @@ test('every question has a hint, and every image path exists', () => {
     if (q.image) {
       const p = path.join(__dirname, '..', q.image);
       assert.ok(fs.existsSync(p), `${q.id}: missing image ${q.image}`);
+      assert.ok(typeof q.imageAlt === 'string' && q.imageAlt.trim().length >= 20,
+        `${q.id}: image needs a descriptive imageAlt`);
     }
   }
-  assert.strictEqual(questions.filter(q => q.image).length, 31, 'expected 31 sign images');
+  const withImage = questions.filter(q => q.image);
+  assert.strictEqual(withImage.length, 43, 'expected 43 picture questions');
+  assert.ok(new Set(withImage.map(q => q.image)).size >= 39, 'expected at least 39 distinct sign images');
 });
 
 test('every question is well-formed', () => {

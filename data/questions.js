@@ -1,5 +1,5 @@
 // Clearway UK - Question Bank
-// Questions are original practice material written around the DVSA 15-topic
+// Questions are practice material written around the DVSA 15-topic
 // syllabus and the Highway Code. Not official DVSA questions.
 
 const QUESTIONS = [
@@ -2023,7 +2023,7 @@ const QUESTIONS = [
   "id": "Q113",
   "category": "other-types-of-vehicle",
   "subcategory": "large-vehicles",
-  "question": "What does a 'vehicle width restriction' sign mean and which vehicles does it affect most?",
+  "question": "What does this width restriction sign mean and which vehicles does it affect most?",
   "options": [
    "A. No vehicle wider than the stated width may pass — primarily affects large vehicles and lorries",
    "B. Only cars are restricted",
@@ -2032,10 +2032,12 @@ const QUESTIONS = [
   ],
   "correct": "A",
   "difficulty": "medium",
-  "explanation": "Width restriction signs show the maximum width allowed — stated in metres. Wide vehicles including lorries, vans with wing mirrors, and some cars towing wide trailers may be unable to proceed.",
+  "explanation": "Width restriction signs show the maximum width allowed. Wide vehicles including lorries, vans with wing mirrors, and some cars towing wide trailers may be unable to proceed.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "The figure is the widest vehicle allowed through, and mirrors or a trailer add to your width."
+  "hint": "The figure is the widest vehicle allowed through, and mirrors or a trailer add to your width.",
+  "image": "assets/signs/width-limit.webp",
+  "imageAlt": "Red-ringed circular sign showing 6 ft 6 in between two black triangles pointing inward"
  },
  {
   "id": "Q114",
@@ -2113,7 +2115,7 @@ const QUESTIONS = [
   "id": "Q118",
   "category": "other-types-of-vehicle",
   "subcategory": "large-vehicles",
-  "question": "What does a 'high vehicle' warning sign at the entrance to a low bridge indicate?",
+  "question": "What does this sign warn a driver of a high vehicle about?",
   "options": [
    "A. The bridge has a weight limit",
    "B. The bridge is under repair",
@@ -2122,10 +2124,12 @@ const QUESTIONS = [
   ],
   "correct": "C",
   "difficulty": "easy",
-  "explanation": "Low bridge signs indicate a height restriction in metres and feet. Vehicles taller than this must NOT pass — striking a bridge causes serious damage and injury, and can disrupt rail services.",
+  "explanation": "The sign warns of a maximum headroom of 4.4 m (14 ft 6 in) at a hazard ahead. Vehicles taller than this must not pass — striking a bridge causes serious damage and injury, and can disrupt rail services.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Height limits are signed in metric and imperial, so know your vehicle height including any roof load."
+  "hint": "Height limits are signed in metric and imperial, so know your vehicle height including any roof load.",
+  "image": "assets/signs/headroom-warning.webp",
+  "imageAlt": "Red-bordered warning triangle with a black downward triangle above the text 4.4 m and 14 ft 6 in"
  },
  {
   "id": "Q119",
@@ -3319,7 +3323,7 @@ const QUESTIONS = [
   "id": "Q185",
   "category": "road-signs",
   "subcategory": "mandatory-signs",
-  "question": "What does a circular blue sign with a white arrow pointing upwards mean?",
+  "question": "What does this sign mean?",
   "options": [
    "A. Right of way for oncoming traffic",
    "B. Road narrows — keep left",
@@ -3331,7 +3335,9 @@ const QUESTIONS = [
   "explanation": "Blue circles give positive instructions you must follow. A white arrow pointing up means ahead only: at the junction you must go straight on. A one-way street is a blue rectangle, not a circle.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "hint": "A blue circle gives a positive instruction, so the arrow shows the only direction you may take at the junction."
+  "hint": "A blue circle gives a positive instruction, so the arrow shows the only direction you may take at the junction.",
+  "image": "assets/signs/ahead-only.webp",
+  "imageAlt": "Blue circular sign with a white arrow pointing straight up"
  },
  {
   "id": "Q186",
@@ -3373,7 +3379,7 @@ const QUESTIONS = [
   "id": "Q188",
   "category": "road-signs",
   "subcategory": "warning-signs",
-  "question": "A triangular sign showing a silhouette of a child with a flag. What does this mean?",
+  "question": "This plate appears below a warning sign. What does it mean?",
   "options": [
    "A. School crossing patrol ahead — be prepared to stop",
    "B. Children's hospital ahead",
@@ -3382,28 +3388,32 @@ const QUESTIONS = [
   ],
   "correct": "A",
   "difficulty": "easy",
-  "explanation": "This sign warns of a school crossing patrol (lollipop person) ahead. You must stop when the crossing patrol shows their stop sign — this is a legal requirement.",
+  "explanation": "The 'Patrol' plate is used with a warning sign to show that a school crossing patrol operates ahead. Be ready to stop when the patrol shows its STOP sign — that is a legal requirement.",
   "hcRule": "Rule 210",
   "imageUrl": null,
-  "hint": "This patrol controls the crossing. What are you required to do when it shows its sign?"
+  "hint": "A plate under a warning sign adds one specific detail. Who might be stopping traffic there?",
+  "image": "assets/signs/patrol-plate.webp",
+  "imageAlt": "White rectangular plate with a black border and the word Patrol in black"
  },
  {
   "id": "Q189",
   "category": "road-signs",
   "subcategory": "mandatory-signs",
-  "question": "A circular sign with a red border and a white background shows two cars side by side. What does it prohibit?",
+  "question": "You see this sign while following a slow lorry. What must you not do?",
   "options": [
-   "A. Parking",
-   "B. Overtaking",
-   "C. Waiting",
-   "D. Two-way traffic"
+   "A. Park on the road",
+   "B. Overtake another vehicle",
+   "C. Wait at the roadside",
+   "D. Turn around"
   ],
   "correct": "B",
   "difficulty": "medium",
-  "explanation": "The no-overtaking sign is a white circle with a red border showing two cars side by side. You must not overtake while it applies.",
+  "explanation": "The no-overtaking sign prohibits overtaking on this stretch of road. Stay behind the slow vehicle until the restriction ends.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "hint": "Think about which prohibition is shown by a red-ringed sign carrying two vehicles side by side."
+  "hint": "Two vehicles side by side inside a red ring: think about the manoeuvre it forbids.",
+  "image": "assets/signs/no-overtaking.webp",
+  "imageAlt": "White circle with a red ring showing a black car and a red car side by side"
  },
  {
   "id": "Q190",
@@ -3430,52 +3440,56 @@ const QUESTIONS = [
   "question": "What does a brown sign with a camera symbol indicate?",
   "options": [
    "A. CCTV surveillance area",
-   "B. Scenic viewpoint — photography recommended",
-   "C. A tourist attraction or place of historic interest",
+   "B. A tourist attraction or place of historic interest",
+   "C. A scenic viewpoint",
    "D. Speed camera ahead"
   ],
   "correct": "C",
   "difficulty": "medium",
-  "explanation": "Brown signs with white symbols indicate tourist attractions and places of interest — historic houses, museums, theme parks, country parks, etc.",
+  "explanation": "Brown signs with white symbols point to tourist destinations. A camera symbol marks a viewpoint or scenic spot; other symbols show the type of attraction.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Sign colour is the clue here: brown panels point to leisure and heritage, whatever the symbol shows."
+  "hint": "The colour tells you it is a tourist sign; the camera narrows down what kind of place it marks."
  },
  {
   "id": "Q192",
   "category": "road-signs",
   "subcategory": "warning-signs",
-  "question": "A triangular warning sign with a red border shows a train, with no barrier or gate drawn. What does it warn of?",
+  "question": "You are approaching a railway line and see this sign. What should you do?",
   "options": [
-   "A. Speed camera ahead",
-   "B. Railway station ahead",
-   "C. Train yard — no entry",
-   "D. Level crossing without a barrier or gate ahead"
+   "A. Speed up to cross before a train arrives",
+   "B. Stop on the tracks and look both ways",
+   "C. Sound your horn and keep going",
+   "D. Slow down, be ready to stop and check the line is clear"
   ],
   "correct": "D",
   "difficulty": "medium",
-  "explanation": "The triangle showing a train with no barrier or gate warns of an unguarded level crossing. A gate or fence on the sign means a crossing with a barrier or gate. Stop, look and listen for trains before crossing.",
+  "explanation": "The triangle showing a train with no barrier or gate warns of an unguarded level crossing. Slow down, look and listen, and only cross when the line is clear.",
   "hcRule": "Rule 291",
   "imageUrl": null,
-  "hint": "Slow down and be ready to stop at any level crossing, and never cross while the warning shows."
+  "hint": "There is no barrier or gate at this crossing, so you have to do the checking yourself.",
+  "image": "assets/signs/level-crossing-without-barrier.webp",
+  "imageAlt": "Red-bordered warning triangle with a black steam train symbol"
  },
  {
   "id": "Q193",
   "category": "road-signs",
   "subcategory": "mandatory-signs",
-  "question": "What does a circular sign with a red border and the number '30' inside mean?",
+  "question": "You are towing a trailer on a road with this sign. What is the maximum speed you may travel?",
   "options": [
-   "A. Maximum speed limit of 30 mph",
-   "B. Minimum speed 30 mph",
-   "C. Speed camera at 30 mph",
-   "D. Recommended speed of 30 mph"
+   "A. 30 mph",
+   "B. 40 mph",
+   "C. 50 mph",
+   "D. 60 mph"
   ],
   "correct": "A",
   "difficulty": "easy",
-  "explanation": "A circular sign with a red border and a number is a mandatory maximum speed limit. You must not exceed this speed. A circular blue sign with a number is a minimum speed limit.",
+  "explanation": "The sign sets a 30 mph limit. Lower speed limits apply when towing — 50 mph on a single carriageway and 60 mph on a dual carriageway or motorway — but you must never exceed the limit shown on the sign.",
   "hcRule": "Rule 124",
   "imageUrl": null,
-  "hint": "A number inside a red ring is the most you may do, not a target and not a minimum."
+  "hint": "Towing lowers the national limits, but a posted speed limit always has the final word.",
+  "image": "assets/signs/speed-limit-30.webp",
+  "imageAlt": "White circular sign with a red ring and the number 30"
  },
  {
   "id": "Q194",
@@ -3499,7 +3513,7 @@ const QUESTIONS = [
   "id": "Q195",
   "category": "road-signs",
   "subcategory": "information-signs",
-  "question": "A rectangular white sign with a black border and the text 'STOP 100 yds'. What does this mean?",
+  "question": "What does this sign mean?",
   "options": [
    "A. You may stop here for 100 yards",
    "B. There is a STOP sign or junction 100 yards ahead",
@@ -3508,16 +3522,18 @@ const QUESTIONS = [
   ],
   "correct": "B",
   "difficulty": "medium",
-  "explanation": "Distance warning signs — rectangular with black borders — tell you how far ahead a hazard or feature is. This sign warns of a STOP junction ahead, giving you time to prepare.",
+  "explanation": "This advance warning sign tells you that a STOP junction is 100 yards ahead, giving you time to slow down and prepare to stop.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "Think about why a driver is told the distance to a STOP line well in advance of reaching it."
+  "hint": "Think about why a driver is told the distance to a STOP line well in advance of reaching it.",
+  "image": "assets/signs/stop-100-yards.webp",
+  "imageAlt": "White rectangular sign with a black border and the text STOP above 100 yds"
  },
  {
   "id": "Q196",
   "category": "road-signs",
   "subcategory": "warning-signs",
-  "question": "A triangular warning sign shows two vertical arrows pointing in opposite directions (one up, one down). What does it warn of?",
+  "question": "What does this sign warn of?",
   "options": [
    "A. Crossroads ahead",
    "B. Two-way traffic ahead",
@@ -3529,7 +3545,9 @@ const QUESTIONS = [
   "explanation": "Two-way traffic ahead: oncoming vehicles will share the road, often after a one-way section or over a narrow bridge. Keep left and be ready to slow.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "hint": "Opposing vertical arrows warn of traffic running both ways, often just after a one-way stretch."
+  "hint": "Opposing vertical arrows warn of traffic running both ways, often just after a one-way stretch.",
+  "image": "assets/signs/two-way-traffic.webp",
+  "imageAlt": "Red-bordered warning triangle with two black vertical arrows: the left points up and the right points down"
  },
  {
   "id": "Q197",
@@ -3553,19 +3571,21 @@ const QUESTIONS = [
   "id": "Q198",
   "category": "road-signs",
   "subcategory": "mandatory-signs",
-  "question": "What does a red circle with a white horizontal bar across it mean?",
+  "question": "You are approaching a road with this sign. What must you do?",
   "options": [
-   "A. No entry for vehicular traffic",
-   "B. No vehicles over 7.5 tonnes",
-   "C. No overtaking",
-   "D. No waiting"
+   "A. Do not enter — find another route",
+   "B. Stop, then continue if the road looks clear",
+   "C. Sound your horn and proceed",
+   "D. Reverse out of the junction"
   ],
   "correct": "A",
   "difficulty": "easy",
-  "explanation": "The 'no entry' sign — a red circle with a white horizontal bar — prohibits all vehicular traffic from entering that road. It is a one-way road entry from the wrong direction.",
+  "explanation": "The no-entry sign bans vehicles from entering that road. Do not pass it in that direction, even if the road looks clear.",
   "hcRule": "Rule 109",
   "imageUrl": null,
-  "hint": "A white bar in a red circle means nothing may pass, often the wrong end of a one-way street."
+  "hint": "A white bar in a red circle means nothing may pass, often the wrong end of a one-way street.",
+  "image": "assets/signs/no-entry.webp",
+  "imageAlt": "Red circle with a white horizontal bar"
  },
  {
   "id": "Q199",
@@ -3625,7 +3645,7 @@ const QUESTIONS = [
   "id": "Q202",
   "category": "road-signs",
   "subcategory": "mandatory-signs",
-  "question": "A blue circle with a white cycle symbol. What does it mean?",
+  "question": "What does this sign mean?",
   "options": [
    "A. No cycling allowed",
    "B. Cycle route — cyclists only",
@@ -3637,13 +3657,15 @@ const QUESTIONS = [
   "explanation": "A blue circular sign with a white cycle symbol indicates a route for cyclists only — vehicles are not permitted. A shared route sign (blue rectangle) shows both a walking and cycling symbol.",
   "hcRule": "Rule 140",
   "imageUrl": null,
-  "hint": "Blue circular signs are instructions. What does this one require of cyclists?"
+  "hint": "Blue circular signs are instructions. What does this one require of cyclists?",
+  "image": "assets/signs/cycle-route.webp",
+  "imageAlt": "Blue circular sign with a thin white rim and a white bicycle symbol"
  },
  {
   "id": "Q203",
   "category": "road-signs",
   "subcategory": "information-signs",
-  "question": "What does a white rectangular sign with 'URBAN CLEARWAY' and times written on it mean?",
+  "question": "What does this sign mean?",
   "options": [
    "A. Parking is free during the stated times",
    "B. You must not stop during the times shown, except to pick up or set down passengers",
@@ -3655,7 +3677,9 @@ const QUESTIONS = [
   "explanation": "On an urban clearway you must not stop during the hours shown, except briefly to let passengers out or in (Rule 240). Loading and unloading can also be restricted where kerb markings or plates say so.",
   "hcRule": "Rule 240",
   "imageUrl": null,
-  "hint": "There is one narrow exception: people getting in or out of a vehicle."
+  "hint": "There is one narrow exception: people getting in or out of a vehicle.",
+  "image": "assets/signs/urban-clearway.webp",
+  "imageAlt": "Rectangular URBAN CLEARWAY sign with a blue roundel and a red diagonal bar, a yellow panel reading URBAN CLEARWAY and Monday to Friday, and time panels showing am 8.00 - 9.30 and pm 4.30 - 6.30"
  },
  {
   "id": "Q204",
