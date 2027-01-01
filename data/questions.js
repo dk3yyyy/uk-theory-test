@@ -5639,21 +5639,21 @@ const QUESTIONS = [
   "id": "Q313",
   "category": "road-signs",
   "subcategory": "sign-recognition",
-  "question": "What is the speed limit shown on this sign?",
+  "question": "What does this sign mean?",
   "options": [
-   "A. 60 mph",
-   "B. 80 mph",
-   "C. 70 mph",
-   "D. 50 mph"
+   "A. No left turn",
+   "B. No right turn",
+   "C. No U-turns",
+   "D. No stopping"
   ],
   "correct": "C",
   "difficulty": "easy",
-  "explanation": "A red-ringed circle with a number in it gives the maximum speed limit in mph.",
+  "explanation": "A red circle with a red slash through a U-turn arrow is a prohibition sign: you must not make a U-turn here.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
-  "image": "assets/signs/speed-limit-70.svg",
-  "imageAlt": "White circular sign with a red ring and the number 70",
-  "hint": "This red-ringed number is the maximum for a car on a motorway."
+  "image": "assets/signs/no-u-turn.webp",
+  "imageAlt": "White circular sign with a red ring and a red diagonal slash across a black U-turn arrow",
+  "hint": "A red ring with a slash through an arrow prohibits that manoeuvre."
  },
  {
   "id": "Q314",

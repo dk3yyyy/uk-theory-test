@@ -1,7 +1,7 @@
 // Clearway UK - Service Worker
 // Cache-first for the app shell, sign images and question data.
 
-const CACHE_NAME = 'clearway-v25';
+const CACHE_NAME = 'clearway-v26';
 const BASE = '/uk-theory-test/';
 
 const APP_SHELL = [
@@ -62,7 +62,7 @@ const SIGN_ASSETS = [
   't-junction.webp',
   'traffic-signals.webp',
   'wild-animals.webp',
-  'speed-limit-70.svg',
+  'no-u-turn.webp',
 ]].map(name => BASE + 'assets/signs/' + name);
 
 self.addEventListener('install', event => {
