@@ -210,24 +210,46 @@
     }
 
     // Deep links: #rule-127
-    function goToHash() {
-      const m = /^#rule-?(.+)$/i.exec(location.hash || '');
-      if (!m) return;
+    let userInteracted = false;
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(ev =>
+      window.addEventListener(ev, () => { userInteracted = true; }, { passive: true }));
+
+    function scrollToRule(rule) {
+      const el = document.getElementById('rule-' + rule);
+      if (!el) return;
+      const navH = (document.querySelector('.nav') || { offsetHeight: 0 }).offsetHeight;
+      const searchH = (document.querySelector('.hc-search') || { offsetHeight: 0 }).offsetHeight;
+      const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      const y = Math.max(0, Math.min(maxY, el.getBoundingClientRect().top + window.scrollY - navH - searchH - 14));
+      window.scrollTo(0, y);
+    }
+
+    function targetFromHash() {
+      const m = /^#rule-?([a-z0-9]+)$/i.exec(location.hash || '');
+      if (!m) return null;
       const num = decodeURIComponent(m[1]).toUpperCase();
-      const hit = all.find(r => r.rule.toUpperCase() === num);
+      return all.find(r => r.rule.toUpperCase() === num) || null;
+    }
+
+    function goToHash() {
+      const hit = targetFromHash();
       if (!hit) return;
       if (qEl.value.trim()) { qEl.value = ''; draw(''); }
       const el = document.getElementById('rule-' + hit.rule);
-      if (el) {
-        // style.css uses scroll-behavior: smooth, which crawls over a 300-rule page;
-        // jump straight to the rule instead.
-        const navH = (document.querySelector('.nav') || { offsetHeight: 0 }).offsetHeight;
-        const searchH = (document.querySelector('.hc-search') || { offsetHeight: 0 }).offsetHeight;
-        const y = el.getBoundingClientRect().top + window.scrollY - navH - searchH - 14;
-        window.scrollTo({ top: y, behavior: 'instant' });
-        el.style.boxShadow = '0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent)';
-        setTimeout(() => { el.style.boxShadow = ''; }, 2500);
-      }
+      if (!el) return;
+      scrollToRule(hit.rule);
+      el.style.boxShadow = '0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent)';
+      setTimeout(() => { el.style.boxShadow = ''; }, 2500);
+    }
+
+    // The page keeps moving while it loads (fonts, layout), and iOS Safari can land
+    // far from the anchor. Re-align a few times, but stop once the reader scrolls.
+    let hashAligned = false;
+    function settleHash() {
+      if (!location.hash) return;
+      if (userInteracted && hashAligned) return;
+      const hit = targetFromHash();
+      if (hit) { scrollToRule(hit.rule); hashAligned = true; }
     }
 
     let t;
@@ -236,7 +258,12 @@
 
     drawJump();
     draw('');
-    if (location.hash) setTimeout(goToHash, 50);
+    if (location.hash) {
+      goToHash();
+      window.addEventListener('load', settleHash);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(settleHash).catch(() => {});
+      [150, 400, 900, 1800, 3000].forEach(ms => setTimeout(settleHash, ms));
+    }
   </script>
 </body>
 </html>
