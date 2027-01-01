@@ -1,3 +1,12 @@
+
+function hcRuleNote(rule) {
+  // "Rule 127" / "Rules 269-270" link to the in-site Highway Code; others stay plain text.
+  const m = /^Rules? (\d+)/.exec(rule || '');
+  const label = `Highway Code: <strong>${rule}</strong>`;
+  if (!m) return `<p class="hc-rule">📖 ${label}</p>`;
+  return `<p class="hc-rule">📖 <a href="highway-code.html#rule-${m[1]}">${label}</a> <span class="hc-rule-hint">read the rule</span></p>`;
+}
+
 // Clearway UK - Quiz Logic
 // Requires: questions.js, storage.js, analytics.js
 
@@ -256,7 +265,7 @@ function renderQuestion(session, container) {
       <div class="explanation-inner">
         <div class="explanation-result" id="explanation-result"></div>
         <p class="explanation-text">${q.explanation}</p>
-        ${q.hcRule ? `<p class="hc-rule">📖 Highway Code: <strong>${q.hcRule}</strong></p>` : ''}
+        ${q.hcRule ? hcRuleNote(q.hcRule) : ''}
         <div class="explanation-actions">
           <button class="btn-bookmark" id="btn-bookmark" aria-label="Bookmark this question">
             <span id="bookmark-icon">🔖</span> Bookmark

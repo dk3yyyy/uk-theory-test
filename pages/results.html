@@ -202,6 +202,13 @@
   <script src="../assets/js/storage.js"></script>
   <script src="../assets/js/quiz.js"></script>
   <script>
+    function hcReviewRule(rule) {
+      const m = /^Rules? (\d+)/.exec(rule || '');
+      const label = `Highway Code: <strong>${rule}</strong>`;
+      if (!m) return `<div class="review-hc">📖 ${label}</div>`;
+      return `<div class="review-hc">📖 <a href="highway-code.html#rule-${m[1]}">${label}</a></div>`;
+    }
+
     // ── Dark Mode ─────────────────────────────────────────────
     const btnTheme = document.getElementById('btn-theme');
     function applyTheme(dark) {
@@ -433,7 +440,7 @@
             <div class="review-explanation">
               ${q.hint ? `<div class="review-hint">💡 ${q.hint}</div>` : ''}
               ${q.explanation}
-              ${q.hcRule ? `<div class="review-hc">📖 Highway Code: <strong>${q.hcRule}</strong></div>` : ''}
+              ${q.hcRule ? hcReviewRule(q.hcRule) : ''}
             </div>
           </div>`;
       }).join('');

@@ -14,7 +14,7 @@ mkdir -p "$output/data"
 
 cp index.html index.compare.html manifest.json sw.js favicon.svg preview.svg robots.txt sitemap.xml _headers "$output/"
 cp -R assets pages compare "$output/"
-cp data/questions.js data/questions.json "$output/data/"
+cp data/questions.js data/questions.json data/highway-code.js data/highway-code.json "$output/data/"
 printf '' > "$output/.nojekyll"
 
 for forbidden in tests docs src source scripts .github run-tests.js README.md CONTRIBUTING.md SECURITY.md; do

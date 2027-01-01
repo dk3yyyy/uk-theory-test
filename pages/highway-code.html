@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search the full Highway Code on Clearway UK: every rule from 1 to 307, with links to the official GOV.UK text.">
+  <meta name="theme-color" content="#0b1f3a">
+  <title>The Highway Code - Clearway UK</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <style>
+    .hc-search {
+      position: sticky; top: 64px; z-index: 20;
+      background: var(--bg); padding: 12px 0 12px; margin-bottom: 4px;
+    }
+    .hc-search input {
+      width: 100%; font: inherit; font-size: 1rem; padding: 13px 16px;
+      border-radius: 12px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text);
+    }
+    .hc-search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+    .hc-meta { font-size: .84rem; color: var(--text-muted); margin: 8px 2px 0; display: flex; flex-wrap: wrap; gap: 4px 10px; justify-content: space-between; }
+    .hc-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 26px; }
+    .hc-jump button {
+      font: inherit; font-size: .82rem; padding: 7px 12px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      cursor: pointer;
+    }
+    .hc-jump button:hover { border-color: var(--accent); }
+    .hc-jump button.is-active { background: var(--accent); border-color: var(--accent); color: var(--ink); font-weight: 700; }
+    .hc-section { margin-bottom: 34px; }
+    .hc-section h2 { font-size: 1.05rem; letter-spacing: .01em; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    .hc-rule {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px 18px; margin-bottom: 10px; scroll-margin-top: 150px;
+    }
+    .hc-rule:target { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); }
+    .hc-rule-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+    .hc-rule-num { font-weight: 800; font-size: .95rem; letter-spacing: .01em; color: var(--accent); }
+    .hc-rule-sub { font-size: .76rem; color: var(--text-muted); }
+    .hc-rule p { margin: 0 0 8px; font-size: .93rem; line-height: 1.6; }
+    .hc-rule ul { margin: 0 0 8px; padding-left: 20px; }
+    .hc-rule li { font-size: .93rem; line-height: 1.55; margin-bottom: 4px; }
+    .hc-rule a.hc-official { font-size: .78rem; color: var(--text-muted); text-decoration: none; border-bottom: 1px dotted var(--border); }
+    .hc-rule a.hc-official:hover { color: var(--text); border-color: var(--accent); }
+    .hc-empty { padding: 28px 4px; color: var(--text-muted); }
+    .hc-empty a { color: var(--accent); }
+    @media (max-width: 640px) {
+      .hc-search { top: 56px; }
+      .hc-rule { padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo" aria-label="Clearway UK home">
+        <span>🚗</span>
+        <span>Clear<span class="logo-accent">way</span> UK</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="highway-code.html" class="active" aria-current="page">Highway Code</a></li>
+        <li><a href="dashboard.html">Progress</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-theme" id="btn-theme" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container" style="padding-top: 32px; padding-bottom: 48px;">
+
+      <div class="mb-24">
+        <h1 style="font-size: 1.8rem; margin-bottom: 4px;">The Highway Code</h1>
+        <p class="text-muted" style="font-size: 0.92rem; margin: 0;">
+          All 307 rules (plus hierarchy rules H1–H3), copied from the official GOV.UK text so you can read the
+          source behind any answer without leaving the site. If in doubt, follow the official page.
+        </p>
+      </div>
+
+      <div class="hc-search">
+        <label for="hc-q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Search the Highway Code</label>
+        <input id="hc-q" type="search" placeholder="Search by rule number or words — e.g. 195, zebra, clearway, amber" autocomplete="off">
+        <div class="hc-meta">
+          <span id="hc-count">310 rules</span>
+          <span>Official text: <a href="https://www.gov.uk/guidance/the-highway-code" target="_blank" rel="noopener" style="color:var(--accent);">gov.uk/guidance/the-highway-code</a> · OGL v3.0</span>
+        </div>
+      </div>
+
+      <div class="hc-jump" id="hc-jump" aria-label="Jump to a section"></div>
+
+      <div id="hc-list" aria-live="polite"></div>
+
+      <div class="hc-empty" id="hc-empty" hidden>
+        No rule matches that. <a id="hc-govlink" href="https://www.gov.uk/guidance/the-highway-code" target="_blank" rel="noopener">Try the official Highway Code on GOV.UK</a>.
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <p>Highway Code text © Crown copyright, licensed under the Open Government Licence v3.0. Clearway UK is not affiliated with the DVSA or the Department for Transport.</p>
+  </footer>
+
+  <script src="../data/highway-code.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script>
+    // Theme (same storage key as the rest of the site)
+    const btnTheme = document.getElementById('btn-theme');
+    function applyTheme(dark) {
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      btnTheme.textContent = dark ? '☀️' : '🌙';
+    }
+    const savedDark = Storage.getSetting('darkMode');
+    applyTheme(savedDark !== null ? savedDark : window.matchMedia('(prefers-color-scheme: dark)').matches);
+    btnTheme.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      applyTheme(!isDark);
+      Storage.saveSetting('darkMode', !isDark);
+    });
+
+    const DATA = window.HIGHWAY_CODE || { sections: [] };
+    const listEl = document.getElementById('hc-list');
+    const emptyEl = document.getElementById('hc-empty');
+    const countEl = document.getElementById('hc-count');
+    const qEl = document.getElementById('hc-q');
+    const jumpEl = document.getElementById('hc-jump');
+
+    // Flatten with a search haystack
+    const all = [];
+    DATA.sections.forEach((sec, si) => {
+      sec.rules.forEach(r => {
+        all.push({
+          rule: r.rule, anchor: r.anchor, sub: r.heading || '', paragraphs: r.paragraphs || [],
+          url: r.url, section: sec.title, sectionIndex: si,
+          hay: ('rule ' + r.rule + ' ' + (r.heading || '') + ' ' + (r.paragraphs || []).join(' ')).toLowerCase()
+        });
+      });
+    });
+    countEl.textContent = all.length + ' rules';
+
+    function render(rule) {
+      const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      const paras = rule.paragraphs;
+      let html = '';
+      let bullets = [];
+      const flush = () => {
+        if (bullets.length) { html += '<ul>' + bullets.map(b => '<li>' + esc(b) + '</li>').join('') + '</ul>'; bullets = []; }
+      };
+      paras.forEach(p => {
+        if (p.startsWith('• ')) bullets.push(p.slice(2));
+        else { flush(); html += '<p>' + esc(p) + '</p>'; }
+      });
+      flush();
+      return `<article class="hc-rule" id="rule-${esc(rule.rule)}">
+        <div class="hc-rule-head">
+          <span class="hc-rule-num">Rule ${esc(rule.rule)}</span>
+          ${rule.sub ? `<span class="hc-rule-sub">${esc(rule.sub)}</span>` : ''}
+        </div>
+        ${html}
+        <a class="hc-official" href="${esc(rule.url)}" target="_blank" rel="noopener">Read this rule on GOV.UK ↗</a>
+      </article>`;
+    }
+
+    function draw(query) {
+      const q = (query || '').trim().toLowerCase();
+      const terms = q ? q.split(/\s+/) : [];
+      const hits = terms.length ? all.filter(r => terms.every(t => r.hay.includes(t))) : all;
+      if (!hits.length) {
+        listEl.innerHTML = '';
+        emptyEl.hidden = false;
+        document.getElementById('hc-govlink').href = 'https://www.google.com/search?q=site:gov.uk+highway+code+' + encodeURIComponent(q);
+        countEl.textContent = '0 rules';
+        return;
+      }
+      emptyEl.hidden = true;
+      countEl.textContent = hits.length + (hits.length === 1 ? ' rule' : ' rules');
+      const bySection = new Map();
+      hits.forEach(h => {
+        if (!bySection.has(h.section)) bySection.set(h.section, []);
+        bySection.get(h.section).push(h);
+      });
+      let out = '';
+      bySection.forEach((rules, section) => {
+        out += `<section class="hc-section"><h2>${section}</h2>` + rules.map(render).join('') + '</section>';
+      });
+      listEl.innerHTML = out;
+    }
+
+    // Section jump chips
+    function drawJump() {
+      jumpEl.innerHTML = DATA.sections.map((s, i) =>
+        `<button type="button" data-i="${i}">${s.title.replace(/\s*\(.*?\)\s*$/, '').replace(/Rules for |Rules about /, '')}</button>`
+      ).join('');
+      jumpEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        qEl.value = '';
+        draw('');
+        const sec = listEl.querySelectorAll('.hc-section')[Number(b.dataset.i)];
+        if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        jumpEl.querySelectorAll('button').forEach(x => x.classList.remove('is-active'));
+        b.classList.add('is-active');
+      }));
+    }
+
+    // Deep links: #rule-127
+    function goToHash() {
+      const m = /^#rule-?(.+)$/i.exec(location.hash || '');
+      if (!m) return;
+      const num = decodeURIComponent(m[1]).toUpperCase();
+      const hit = all.find(r => r.rule.toUpperCase() === num);
+      if (!hit) return;
+      if (qEl.value.trim()) { qEl.value = ''; draw(''); }
+      const el = document.getElementById('rule-' + hit.rule);
+      if (el) {
+        // style.css uses scroll-behavior: smooth, which crawls over a 300-rule page;
+        // jump straight to the rule instead.
+        const navH = (document.querySelector('.nav') || { offsetHeight: 0 }).offsetHeight;
+        const searchH = (document.querySelector('.hc-search') || { offsetHeight: 0 }).offsetHeight;
+        const y = el.getBoundingClientRect().top + window.scrollY - navH - searchH - 14;
+        window.scrollTo({ top: y, behavior: 'instant' });
+        el.style.boxShadow = '0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent)';
+        setTimeout(() => { el.style.boxShadow = ''; }, 2500);
+      }
+    }
+
+    let t;
+    qEl.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => draw(qEl.value), 120); });
+    window.addEventListener('hashchange', goToHash);
+
+    drawJump();
+    draw('');
+    if (location.hash) setTimeout(goToHash, 50);
+  </script>
+</body>
+</html>
