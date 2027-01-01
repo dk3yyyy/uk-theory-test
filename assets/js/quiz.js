@@ -311,7 +311,6 @@ function showAnswer(session, chosen, container) {
 function updateBookmarkButton(btn, questionId) {
   const isMarked = Storage.isBookmarked(questionId);
   btn.classList.toggle('active', isMarked);
-  btn.querySelector('#bookmark-icon').textContent = isMarked ? '🔖' : '🔖';
   btn.textContent = isMarked ? '🔖 Bookmarked' : '🔖 Bookmark';
 }
 

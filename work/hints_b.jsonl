@@ -62,7 +62,7 @@
 {"id": "Q164", "hint": "Rule 172: traffic on the road you are joining keeps its priority, so vehicles emerging must give way."}
 {"id": "Q165", "hint": "Rule 185: you yield to traffic already circulating, not to vehicles still waiting to enter it."}
 {"id": "Q166", "hint": "Rule 264: it is occupying a lane you do not need while the lane to your left runs clear, not simply speeding."}
-{"id": "Q167", "hint": "Street lamps less than 200 yards apart mark a built-up area, where the default limit is 30 mph unless signs say otherwise."}
+{"id": "Q167", "hint": "Remember the 200-yard street-lamp rule, and that Wales has a lower default on these roads than England and Scotland."}
 {"id": "Q168", "hint": "Rule 170: creep forward to gain a view before committing, and never move on another driver flashing or waving you out."}
 {"id": "Q169", "hint": "Rule 186: for an exit beyond twelve o clock, choose the lane that keeps you on the correct side of the ring."}
 {"id": "Q170", "hint": "Rule 128: a continuous centre line marks a stretch where crossing is banned, however clear the road may look."}
@@ -98,4 +98,4 @@
 {"id": "Q200", "hint": "Wavy skid marks under a car mean grip may be poor, so ease off the accelerator and steer smoothly."}
 {"id": "Q201", "hint": "Rule 174: entry needs a clear exit, with one narrow exception for right-turning traffic held by oncoming vehicles."}
 {"id": "Q202", "hint": "Rule 140: a blue circle is an instruction, so a cycle symbol here means the route is for bikes alone."}
-{"id": "Q203", "hint": "An urban clearway bans stopping in the hours shown, but picking up and setting down passengers is allowed."}
+{"id": "Q203", "hint": "There is one narrow exception: people getting in or out of a vehicle."}

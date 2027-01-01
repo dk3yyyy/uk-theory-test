@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="Traffic signals sign">
   <path d="M100 15 L186 164 L14 164 Z" fill="#ffffff" stroke="#C8102E" stroke-width="15" stroke-linejoin="round"/>
-  <rect x="82" y="54" width="36" height="74" rx="7" fill="#000000"/>
-  <circle cx="100" cy="70" r="9" fill="#C8102E"/>
-  <circle cx="100" cy="90" r="9" fill="#F2A900"/>
-  <circle cx="100" cy="110" r="9" fill="#00A651"/>
+  <rect x="84" y="66" width="32" height="84" rx="6" fill="#000000"/>
+  <circle cx="100" cy="84" r="9" fill="#C8102E"/>
+  <circle cx="100" cy="108" r="9" fill="#F2A900"/>
+  <circle cx="100" cy="132" r="9" fill="#00A651"/>
 
 </svg>

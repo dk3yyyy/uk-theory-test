@@ -6,7 +6,7 @@ const STORAGE_KEY = 'clearway_uk';
 const DEFAULT_STATE = {
   progress: {}, // { [category]: { attempted: 0, correct: 0, lastAttempted: null } }
   bookmarks: [],
-  settings: { darkMode: false, autoAdvance: false, timerEnabled: false },
+  settings: { darkMode: false, autoAdvance: false, timerEnabled: true },
   sessions: [] // [{ date, score, totalQuestions, categories, timeTaken }]
 };
 

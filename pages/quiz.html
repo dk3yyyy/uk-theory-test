@@ -182,8 +182,9 @@
       renderCurrentQuestion();
 
       // Start timer for mock tests if enabled
-      if (config.mode === 'mock') {
+      if (config.mode === 'mock' && settings.timerEnabled !== false) {
         const timerEl = document.getElementById('timer-display');
+        timerEl.textContent = Quiz.formatTime(session.timeRemaining);
         session.startTimer(
           (remaining) => {
             timerEl.textContent = Quiz.formatTime(remaining);

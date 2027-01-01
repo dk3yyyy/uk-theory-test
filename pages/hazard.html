@@ -202,7 +202,7 @@
     const clip = CLIPS[clipIndex];
     const t = (performance.now() - t0) / 1000;
     clicks.push(t);   // a 6th click is recorded: more than 5 makes the clip score 0
-    if (clicks.length === MAX_CLICKS) setHud();
+    setHud();
     // immediate feedback ring where the click landed
     clickMarks.push({ t, at: performance.now() });
   }

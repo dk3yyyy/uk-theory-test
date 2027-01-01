@@ -1023,3 +1023,12 @@ main { flex: 1; padding-bottom: 40px; }
 /* Mock test: selected option while feedback is withheld */
 .option-btn.selected { border-color: #3b82f6; background: rgba(59,130,246,.14); }
 .option-btn:disabled { cursor: default; opacity: .92; }
+
+/* Touch targets: keep small controls at least 44px on touch screens */
+.btn-theme { min-width: 44px; min-height: 44px; }
+.footer a { display: inline-block; padding: 6px 2px; }
+@media (max-width: 640px) {
+  .option-btn { min-height: 48px; }
+  .btn, .btn-next { min-height: 44px; }
+  .btn-hint { min-height: 40px; }
+}

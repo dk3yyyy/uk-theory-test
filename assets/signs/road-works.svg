@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="Road works sign">
   <path d="M100 15 L186 164 L14 164 Z" fill="#ffffff" stroke="#C8102E" stroke-width="15" stroke-linejoin="round"/>
-  <path d="M70 112 Q86 96 102 112 Z" fill="#000000"/>
-  <circle cx="118" cy="54" r="7.5" fill="#000000"/>
-  <path d="M118 63 L108 88" stroke="#000000" stroke-width="12" fill="none"/>
-  <path d="M108 88 L102 112" stroke="#000000" stroke-width="8" fill="none"/>
-  <path d="M108 88 L118 110" stroke="#000000" stroke-width="8" fill="none"/>
-  <path d="M114 68 L98 82" stroke="#000000" stroke-width="6" fill="none"/>
-  <path d="M97 72 L84 104" stroke="#000000" stroke-width="5" fill="none"/>
-  <path d="M78 100 L92 100 L94 113 L80 113 Z" fill="#000000"/>
+  <path d="M62 140 Q84 118 106 140 Z" fill="#000000"/>
+  <circle cx="114" cy="74" r="7" fill="#000000"/>
+  <path d="M114 83 L108 106" stroke="#000000" stroke-width="12" fill="none"/>
+  <path d="M108 106 L100 140" stroke="#000000" stroke-width="8" fill="none"/>
+  <path d="M108 106 L118 138" stroke="#000000" stroke-width="8" fill="none"/>
+  <path d="M110 90 L96 104" stroke="#000000" stroke-width="6" fill="none"/>
+  <path d="M96 92 L84 128" stroke="#000000" stroke-width="5" fill="none"/>
+  <path d="M78 124 L92 124 L94 137 L80 137 Z" fill="#000000"/>
 
 </svg>

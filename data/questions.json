@@ -2991,7 +2991,7 @@
   "id": "Q167",
   "category": "rules-of-the-road",
   "subcategory": "speed-limits",
-  "question": "What is the default speed limit in a built-up area with street lighting?",
+  "question": "What is the default speed limit in a built-up area with street lighting in England or Scotland?",
   "options": [
    "A. 20 mph",
    "B. 30 mph",
@@ -3000,10 +3000,10 @@
   ],
   "correct": "B",
   "difficulty": "easy",
-  "explanation": "In built-up areas with street lighting (lamp posts less than 200 yards apart), the default speed limit is 30 mph unless otherwise signed. Many areas now have 20 mph zones — always look for signs.",
+  "explanation": "In England and Scotland, built-up areas with street lighting (lamps less than 200 yards apart) have a default limit of 30 mph unless signs say otherwise. In Wales the default on restricted roads is 20 mph.",
   "hcRule": "Rule 124",
   "imageUrl": null,
-  "hint": "Street lamps less than 200 yards apart mark a built-up area, where the default limit is 30 mph unless signs say otherwise."
+  "hint": "Remember the 200-yard street-lamp rule, and that Wales has a lower default on these roads than England and Scotland."
  },
  {
   "id": "Q168",
@@ -3325,7 +3325,7 @@
   "correct": "B",
   "difficulty": "easy",
   "explanation": "Blue circles give positive instructions you must follow. A white arrow pointing up means ahead only: at the junction you must go straight on. A one-way street is a blue rectangle, not a circle.",
-  "hcRule": "Rule 74",
+  "hcRule": "Traffic signs",
   "imageUrl": null,
   "hint": "A blue circle gives a positive instruction, so the arrow shows the only direction you may take at the junction."
  },
@@ -3397,7 +3397,7 @@
   "correct": "B",
   "difficulty": "medium",
   "explanation": "The no-overtaking sign is a white circle with a red border showing two cars side by side. You must not overtake while it applies.",
-  "hcRule": "Rule 74",
+  "hcRule": "Traffic signs",
   "imageUrl": null,
   "hint": "Think about which prohibition is shown by a red-ringed sign carrying two vehicles side by side."
  },
@@ -3450,7 +3450,7 @@
   ],
   "correct": "B",
   "difficulty": "medium",
-  "explanation": "The triangle showing a train without a barrier or gate warns of an unguarded level crossing. A train behind a fence means a crossing with a barrier or gate.",
+  "explanation": "The triangle showing a train with no barrier or gate warns of an unguarded level crossing. A gate or fence on the sign means a crossing with a barrier or gate. Stop, look and listen for trains before crossing.",
   "hcRule": "Rule 291",
   "imageUrl": null,
   "hint": "Rule 291: slow down and be ready to stop at any level crossing, and never cross while the warning shows."
@@ -3523,7 +3523,7 @@
   "correct": "B",
   "difficulty": "medium",
   "explanation": "Two-way traffic ahead: oncoming vehicles will share the road, often after a one-way section or over a narrow bridge. Keep left and be ready to slow.",
-  "hcRule": "Rule 74",
+  "hcRule": "Traffic signs",
   "imageUrl": null,
   "hint": "Opposing vertical arrows warn of traffic running both ways, often just after a one-way stretch."
  },
@@ -3651,25 +3651,25 @@
   "explanation": "On an urban clearway you must not stop during the hours shown, except briefly to let passengers out or in (Rule 240). Loading can also be restricted on the ground.",
   "hcRule": "Rule 240",
   "imageUrl": null,
-  "hint": "An urban clearway bans stopping in the hours shown, but picking up and setting down passengers is allowed."
+  "hint": "There is one narrow exception: people getting in or out of a vehicle."
  },
  {
   "id": "Q204",
   "category": "road-signs",
-  "subcategory": "information-signs",
-  "question": "What does a blue rectangular sign with a white letter 'P' mean?",
+  "subcategory": "road-markings",
+  "question": "What do double solid white lines in the middle of the road mean?",
   "options": [
-   "A. No parking at any time",
-   "B. Parking is permitted in the area indicated",
-   "C. Play street ahead",
-   "D. Pedestrian zone only"
+   "A. You may cross them to overtake whenever the road is clear",
+   "B. You must not cross or straddle them, except to pass a stationary vehicle, pass a pedal cycle or horse, or turn into a property",
+   "C. They mark the edge of a cycle lane",
+   "D. They separate opposing lanes only on motorways"
   ],
   "correct": "B",
   "difficulty": "hard",
-  "explanation": "A blue sign with a white 'P' shows parking is permitted. Any restrictions, such as a time limit or permit bay, are shown on the same sign or a plate beneath it.",
-  "hcRule": "Rule 74",
+  "explanation": "Where the line nearest you is solid, you must not cross or straddle it. The few exceptions are passing a stationary vehicle, overtaking a pedal cycle, horse or road maintenance vehicle travelling at 10 mph or less, or turning into premises (Rule 127).",
+  "hcRule": "Rule 127",
   "imageUrl": null,
-  "hint": "Blue rectangles give information; the white P on this one says parking is allowed."
+  "hint": "Double solid lines give almost no freedom to cross them — only a narrow set of exceptions applies."
  },
  {
   "id": "Q205",
@@ -5361,7 +5361,7 @@
   "explanation": "Easing off the accelerator well before a red light lets the engine slow the car in gear, which cuts fuel to the engine. Hard braking then accelerating back up to speed uses far more fuel.",
   "hcRule": "Rule 123",
   "imageUrl": null,
-  "hint": "Think about easing off early and letting the engine slow the car instead of braking late."
+  "hint": "Think about lifting off early instead of braking late and accelerating again."
  },
  {
   "id": "Q299",
@@ -5924,7 +5924,7 @@
   ],
   "correct": "B",
   "difficulty": "easy",
-  "explanation": "The train shown inside a fence warns of a crossing with a barrier or gate. Stop when the lights show and never join the crossing until the way out is clear.",
+  "explanation": "The gate or fence shown on the sign warns of a level crossing with a barrier or gate ahead. Stop when the lights show and never join the crossing until the way out is clear.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/level-crossing-with-barrier.svg",
