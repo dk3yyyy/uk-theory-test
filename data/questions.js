@@ -5852,8 +5852,8 @@ const QUESTIONS = [
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/school-crossing.webp",
-  "imageAlt": "Red-bordered warning triangle showing two children walking",
-  "hint": "Two small figures walking — think about who may be crossing."
+  "imageAlt": "Red-bordered warning triangle showing two children running, one leading the other by the hand",
+  "hint": "Two small figures running — think about who may be crossing."
  },
  {
   "id": "Q324",
