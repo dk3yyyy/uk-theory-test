@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="../assets/icons/icon-192.png">
   <meta name="description" content="Your progress: overall accuracy, category breakdown, bookmarks and session history.">
   <title>Progress dashboard — UK driving theory practice — Clearway UK</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
   <link rel="manifest" href="../manifest.json">
   <style>
     .session-row {
@@ -163,7 +163,7 @@
               <tr>
                 <th>Category</th>
                 <th class="hide-mobile">Answered</th>
-                <th>Correct</th>
+                <th class="hide-mobile">Correct</th>
                 <th>Accuracy</th>
                 <th>Progress</th>
               </tr>
@@ -184,7 +184,7 @@
             <label class="flex-between" style="cursor: pointer; gap: 16px;">
               <div>
                 <div class="font-bold" style="margin-bottom: 2px;">Auto-advance</div>
-                <div class="text-muted" style="font-size: 0.825rem;">Automatically move to next question after 2s</div>
+                <div class="text-muted" style="font-size: 0.825rem;">Automatically move to next question after about 2 seconds</div>
               </div>
               <input type="checkbox" id="toggle-auto" aria-label="Auto-advance" style="width: 20px; height: 20px; cursor: pointer; accent-color: var(--yellow);">
             </label>
@@ -248,10 +248,10 @@
     <p>Not affiliated with or endorsed by DVSA. Questions written against the Highway Code and DVSA syllabus. Road-sign images © Crown copyright, reproduced under the Open Government Licence v3.0.</p>
   </footer>
 
-  <script src="../data/questions.js?v=28"></script>
-  <script src="../assets/js/storage.js?v=28"></script>
-  <script src="../assets/js/analytics.js?v=28"></script>
-  <script src="../assets/js/quiz.js?v=28"></script>
+  <script src="../data/questions.js?v=29"></script>
+  <script src="../assets/js/storage.js?v=29"></script>
+  <script src="../assets/js/analytics.js?v=29"></script>
+  <script src="../assets/js/quiz.js?v=29"></script>
   <script>
     // ── Dark Mode ─────────────────────────────────────────────
     const btnTheme = document.getElementById('btn-theme');
@@ -301,7 +301,7 @@
       if (!weakCats.length) {
         weakBox.innerHTML = `
           <h3 style="margin-bottom:6px;">Weak-topic revision</h3>
-          <p class="text-muted" style="font-size:0.9rem;">Complete a few category quizzes or a mock test. Clearway will detect topics below 70% and build a revision session from localStorage.</p>
+          <p class="text-muted" style="font-size:0.9rem;">Complete a few category quizzes or a mock test. Clearway will detect topics below 70% and offer a revision session for them.</p>
         `;
         return;
       }
@@ -312,7 +312,7 @@
       }).join('');
       weakBox.innerHTML = `
         <h3 style="margin-bottom:6px;">Weak-topic revision ready</h3>
-        <p class="text-muted" style="font-size:0.9rem;">Your lowest-scoring DVSA categories are saved locally. Practice these first for the fastest score improvement.</p>
+        <p class="text-muted" style="font-size:0.9rem;">Your lowest-scoring topics are saved locally. Practice these first for the fastest score improvement.</p>
         <div class="weak-topic-list">${pills}</div>
         <a href="quiz.html?mode=weak" class="btn primary">Start weak-topic revision</a>
       `;
@@ -342,7 +342,7 @@
           <tr>
             <td><a href="quiz.html?mode=category&category=${cat.slug}" style="color: var(--text); text-decoration: none;">${cat.icon} ${cat.label}</a></td>
             <td class="hide-mobile">${p.attempted}</td>
-            <td>${p.correct || 0}</td>
+            <td class="hide-mobile">${p.correct || 0}</td>
             <td class="font-bold ${acc === null ? 'text-muted' : acc >= 70 ? 'text-success' : 'text-error'}">${acc !== null ? acc + '%' : ' - '}</td>
             <td>
               <div class="mini-bar-wrap">
@@ -405,7 +405,7 @@
       el.innerHTML = sessions.map(s => {
         const pct = s.totalQuestions ? Math.round((s.score / s.totalQuestions) * 100) : 0;
         const date = new Date(s.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-        const modeLabel = { mock: 'Mock Test', weak: 'Weak Areas', bookmarks: 'Bookmarks' }[s.mode] || 'Category';
+        const modeLabel = { mock: 'Mock Test', weak: 'Weak Areas', bookmarks: 'Bookmarks', review: 'Review incorrect' }[s.mode] || 'Category';
         return `
           <div class="session-row">
             <span class="session-date">${date}</span>

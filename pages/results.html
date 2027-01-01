@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="../assets/icons/icon-192.png">
   <meta name="description" content="Your quiz results: score, pass or fail, category breakdown and next steps.">
   <title>Your results — UK driving theory practice — Clearway UK</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
   <link rel="manifest" href="../manifest.json">
   <style>
     /* ── Review Answers ── */
@@ -226,9 +226,9 @@
     <p>Not affiliated with or endorsed by DVSA. Questions written against the Highway Code and DVSA syllabus. Road-sign images © Crown copyright, reproduced under the Open Government Licence v3.0.</p>
   </footer>
 
-  <script src="../data/questions.js?v=28"></script>
-  <script src="../assets/js/storage.js?v=28"></script>
-  <script src="../assets/js/quiz.js?v=28"></script>
+  <script src="../data/questions.js?v=29"></script>
+  <script src="../assets/js/storage.js?v=29"></script>
+  <script src="../assets/js/quiz.js?v=29"></script>
   <script>
     function hcReviewRule(rule) {
       const m = /^Rules? (\d+)/.exec(rule || '');
@@ -306,8 +306,8 @@
       `;
 
       // ── Weakest Areas ──
-      const weakest = Quiz.getWeakestCategories(s.answers || [], 3);
-      if (weakest.length > 0 && weakest[0].accuracy < 80) {
+      const weakest = Quiz.getWeakestCategories(s.answers || [], 3).filter(w => w.accuracy < 80);
+      if (weakest.length > 0) {
         const weakEl = document.getElementById('weak-areas');
         weakEl.innerHTML = `
           <div class="weakest-card" aria-labelledby="weak-heading">
@@ -398,7 +398,7 @@
     }
 
     function getResultTitle(pct, isMock, passed) {
-      if (isMock) return passed ? 'You passed! 🎉' : 'Not quite - keep going!';
+      if (isMock) return passed ? 'You passed! 🎉' : 'Not quite — keep going!';
       if (pct >= 90) return 'Excellent work! 🌟';
       if (pct >= 70) return 'Good effort! 👍';
       if (pct >= 50) return 'Keep practising 💪';
@@ -408,7 +408,7 @@
     function getResultSub(pct, isMock, passed) {
       if (isMock) {
         return passed
-          ? 'You scored above the 86% pass mark. You\'re well prepared!'
+          ? 'You scored at or above the 86% pass mark. You\'re well prepared!'
           : 'The DVSA pass mark is 43/50 (86%). Review the weak areas below and try again.';
       }
       if (pct >= 70) return 'You\'re making great progress with this topic.';

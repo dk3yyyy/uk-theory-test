@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Clearway UK">
   <meta property="og:title" content="Clearway UK — Free UK Driving Theory Test Practice">
-  <meta property="og:description" content="Free UK theory test practice: 335 original questions across the 15 DVSA topics, hints, road-sign pictures, a 50-question timed mock exam and hazard perception practice. No sign-up.">
+  <meta property="og:description" content="Free UK theory test practice: 335 practice questions across 15 topics, hints, road-sign pictures, a 50-question timed mock test and hazard perception practice. No sign-up.">
   <meta property="og:url" content="https://dk3yyyy.github.io/uk-theory-test/">
   <meta property="og:image" content="https://dk3yyyy.github.io/uk-theory-test/preview.png">
   <meta property="og:image:type" content="image/png">
@@ -20,15 +20,15 @@
   <meta property="og:image:alt" content="Clearway UK — free UK driving theory test practice">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Clearway UK — Free UK Driving Theory Test Practice">
-  <meta name="twitter:description" content="Free UK theory test practice: 335 original questions across the 15 DVSA topics, hints, road-sign pictures, a 50-question timed mock exam and hazard perception practice. No sign-up.">
+  <meta name="twitter:description" content="Free UK theory test practice: 335 practice questions across 15 topics, hints, road-sign pictures, a 50-question timed mock test and hazard perception practice. No sign-up.">
   <meta name="twitter:image" content="https://dk3yyyy.github.io/uk-theory-test/preview.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
-  <meta name="description" content="Free UK theory test practice: 335 original questions across the 15 DVSA topics, hints, road-sign pictures, a 50-question timed mock exam and hazard perception practice. No sign-up.">
+  <meta name="description" content="Free UK theory test practice: 335 practice questions across 15 topics, hints, road-sign pictures, a 50-question timed mock test and hazard perception practice. No sign-up.">
   <link rel="sitemap" type="application/xml" href="sitemap.xml">
   <meta name="robots" content="index, follow">
   <title>Clearway UK — Free UK Driving Theory Test Practice</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=28">
+  <link rel="stylesheet" href="assets/css/style.css?v=29">
   <link rel="manifest" href="manifest.json">
   <style>
     /* Landing-page-only theme: a quieter palette layered over the app styles. */
@@ -91,6 +91,13 @@
     .lp-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
     .lp-links + .lp-actions { margin-left: 0; }
     @media (min-width: 760px) { .lp-links { display: flex; } }
+    .lp-menu { display: none; position: relative; margin-left: auto; }
+    @media (max-width: 759.98px) { .lp-menu { display: block; } }
+    .lp-menu summary { list-style: none; cursor: pointer; border: 1px solid var(--line); border-radius: 10px; padding: 8px 11px; font-size: .95rem; color: var(--slate); }
+    .lp-menu summary::-webkit-details-marker { display: none; }
+    .lp-menu ul { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; margin: 0; padding: 8px; min-width: 200px; list-style: none; display: grid; gap: 2px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.12); }
+    .lp-menu a { display: block; padding: 9px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: .92rem; }
+    .lp-menu + .lp-actions { margin-left: 8px; }
 
     .lp-theme {
       width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line);
@@ -162,7 +169,7 @@
       display: grid; place-items: center; background: var(--paper);
       border-radius: 10px; padding: 16px; margin-bottom: 14px;
     }
-    .lp-sample-sign img { width: 104px; height: 104px; }
+    .lp-sample-sign img { width: 104px; height: auto; }
     .lp-sample q {
       display: block; quotes: none; font-size: 1rem; line-height: 1.5;
       color: var(--ink); font-weight: 600; margin-bottom: 12px;
@@ -301,6 +308,15 @@
         <li><a href="pages/dashboard.html">Progress</a></li>
         <li><a href="pages/highway-code.html">Highway Code</a></li>
       </ul></nav>
+      <details class="lp-menu">
+        <summary aria-label="Open menu">☰</summary>
+        <ul>
+          <li><a href="pages/categories.html">Practice</a></li>
+          <li><a href="pages/hazard.html">Hazard perception</a></li>
+          <li><a href="pages/dashboard.html">Progress</a></li>
+          <li><a href="pages/highway-code.html">Highway Code</a></li>
+        </ul>
+      </details>
       <div class="lp-actions">
         <button type="button" class="lp-theme" id="btn-theme" aria-label="Switch colour theme" title="Switch colour theme">
           <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
@@ -314,11 +330,11 @@
   <main>
     <section class="lp-hero">
       <div>
-        <span class="lp-eyebrow">DVSA syllabus · 15 topics</span>
+        <span class="lp-eyebrow">Highway Code · 15 practice topics</span>
         <h1>Practise the theory test<br>the way it is <span>asked.</span></h1>
         <p class="lp-lede">
-          Clearway UK is a free set of original questions written against the Highway Code,
-          with a hint on every question, real road signs and a timed mock exam that scores
+          Clearway UK is a free set of 335 practice questions written against the Highway Code,
+          with a hint on every question, real road signs and a timed mock test that scores
           exactly like the one at the test centre.
         </p>
         <div class="lp-ctas">
@@ -347,16 +363,16 @@
         <div class="lp-sample-opt"><b>B</b><span>50 mph</span></div>
         <div class="lp-sample-opt is-right"><b>C</b><span>60 mph</span><i>correct</i></div>
         <div class="lp-sample-opt"><b>D</b><span>70 mph</span></div>
-        <p class="lp-sample-note">Every answer comes with a short reason and the Highway Code rule it rests on.</p>
+        <p class="lp-sample-note">Every answer comes with a short reason and, where one applies, a link to the Highway Code rule behind it.</p>
       </aside>
     </section>
 
     <section class="lp-facts" aria-label="What is in the site">
       <div class="lp-facts-inner">
         <div class="lp-fact"><span class="n" id="q-count">335</span><span class="l">questions</span></div>
-        <div class="lp-fact"><span class="n">15</span><span class="l">DVSA topics</span></div>
-        <div class="lp-fact"><span class="n">43/50</span><span class="l">pass mark, as at the centre</span></div>
-        <div class="lp-fact"><span class="n">£0</span><span class="l">no account needed</span></div>
+        <div class="lp-fact"><span class="n">15</span><span class="l">practice topics</span></div>
+        <div class="lp-fact"><span class="n">43/50</span><span class="l">pass mark (86%)</span></div>
+        <div class="lp-fact"><span class="n">£0</span><span class="l">free to use</span></div>
       </div>
     </section>
 
@@ -368,7 +384,7 @@
 
       <div class="lp-cards">
         <a href="pages/quiz.html?mode=mock" class="lp-card lp-card--mock">
-          <span class="k">Mock exam</span>
+          <span class="k">Mock test</span>
           <h3>50 questions · 57 minutes</h3>
           <p>No feedback while you work. Answers, reasons and hints are shown at the end, against the 43/50 pass mark.</p>
           <ul class="lp-rules">
@@ -386,7 +402,7 @@
           <h3>By topic</h3>
           <p>Fifteen topics, instant feedback, and the right answer shown the moment you get one wrong.</p>
           <ul class="lp-rules lp-rules--light">
-            <li>Hints that never give the answer</li>
+            <li>A hint on every question to steer your thinking</li>
             <li>31 road signs with pictures</li>
           </ul>
           <span class="go">Choose a topic
@@ -397,7 +413,7 @@
         <a href="pages/quiz.html?mode=weak" class="lp-card" id="card-weak">
           <span class="k">Weak areas</span>
           <h3>What you keep getting wrong</h3>
-          <p>A drill built from your own wrong answers, so you spend time where it counts.</p>
+          <p>A drill built from the topics you score lowest on, so you spend time where it counts.</p>
           <span class="go">Start a drill
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </span>
@@ -406,7 +422,7 @@
         <a href="pages/hazard.html" class="lp-card">
           <span class="k">Hazard perception</span>
           <h3>Spot the moment it develops</h3>
-          <p>Five simulated clips with the same 5-point scoring window, and the five-click rule.</p>
+          <p>Five simulated clips with a 5-point scoring window and a cap of five clicks per clip.</p>
           <span class="go">Open the clips
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </span>
@@ -415,7 +431,7 @@
         <a href="pages/dashboard.html" class="lp-card lp-card--wide">
           <span class="k">Progress</span>
           <h3>See where you stand</h3>
-          <p>Accuracy by topic, best mock score, streaks and the questions to revisit.</p>
+          <p>Accuracy by topic, mock results, streaks and the questions to revisit.</p>
           <span class="go">Open the dashboard
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </span>
@@ -439,9 +455,9 @@
       <div>
         <h2 id="about-heading" style="font-size:1.45rem;letter-spacing:-.015em;margin:0 0 14px;">About Clearway UK</h2>
         <p>
-          Every question is <strong>original</strong> and written against the Highway Code and the
-          DVSA's 15-point syllabus. Nothing is copied from a commercial question bank, and there
-          is nothing to sign up for.
+          The question bank is adapted and expanded from the open-source, MIT-licensed
+          passmate-uk set, then checked against the Highway Code, with new questions and
+          explanations added here. There is nothing to sign up for.
         </p>
         <p>
           It is an independent revision tool. It is not affiliated with or endorsed by the DVSA,
@@ -451,11 +467,11 @@
       <ul class="lp-points">
         <li>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-          A hint on every question, which never gives the answer away
+          A hint on every question to steer you toward the right reasoning
         </li>
         <li>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-          31 road signs drawn as vector images, so they stay sharp at any size
+          31 road signs using the Department for Transport's official images
         </li>
         <li>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
@@ -472,10 +488,13 @@
         <a href="pages/highway-code.html">Highway Code</a>
         &nbsp;·&nbsp;<a href="https://www.gov.uk/theory-test" target="_blank" rel="noopener">DVSA theory test</a>
       </p>
+      <p style="margin:6px 0 0;">Road-sign images © Crown copyright, reproduced under the
+        <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.
+      </p>
     </div>
   </footer>
 
-  <script src="assets/js/storage.js?v=28"></script>
+  <script src="assets/js/storage.js?v=29"></script>
   <script>
     // Theme
     const btnTheme = document.getElementById('btn-theme');

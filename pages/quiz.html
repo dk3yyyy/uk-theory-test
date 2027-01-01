@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="../assets/icons/icon-192.png">
   <meta name="description" content="Answer UK theory test practice questions with instant feedback, hints, explanations and links into the Highway Code.">
   <title>Theory test quiz — UK driving theory practice — Clearway UK</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
   <link rel="manifest" href="../manifest.json">
   <style>
     .quiz-top-bar {
@@ -123,10 +123,10 @@
 
   <div class="toast" id="toast" role="alert" aria-live="polite"></div>
 
-  <script src="../data/questions.js?v=28"></script>
-  <script src="../assets/js/storage.js?v=28"></script>
-  <script src="../assets/js/analytics.js?v=28"></script>
-  <script src="../assets/js/quiz.js?v=28"></script>
+  <script src="../data/questions.js?v=29"></script>
+  <script src="../assets/js/storage.js?v=29"></script>
+  <script src="../assets/js/analytics.js?v=29"></script>
+  <script src="../assets/js/quiz.js?v=29"></script>
   <script>
     // ── Dark Mode ─────────────────────────────────────────────
     const btnTheme = document.getElementById('btn-theme');
@@ -433,6 +433,8 @@
         totalQuestions: session.questions.length,
         timeTaken: session.elapsed,
         mode: session.mode,
+        category: config.category || null,
+        count: config.count || null,
         answers: session.answers,
         passed: Quiz.calcPassFail(session.score, session.questions.length, session.mode)
       }));
@@ -501,6 +503,11 @@
       const explanationVisible = document.getElementById('explanation-panel')?.classList.contains('visible');
 
       if (explanationVisible) {
+        // Leave controls alone: Enter/Space on Bookmark or a citation link must
+        // activate that control, not skip the question.
+        const ae = document.activeElement;
+        const onControl = ae && ae.closest && ae.closest('button, a[href], input, select, textarea, summary, [contenteditable="true"]');
+        if (onControl) return;
         // Enter / Space / ArrowRight = next question
         if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') {
           e.preventDefault();
@@ -553,11 +560,13 @@
       if (e.key === 'c' || e.key === 'C') { e.preventDefault(); handleAnswer('C'); return; }
       if (e.key === 'd' || e.key === 'D') { e.preventDefault(); handleAnswer('D'); return; }
 
-      // Space = reveal answer for first non-disabled option (or use Enter)
+      // Enter answers the focused option (falling back to the first enabled one)
       if (e.key === 'Enter') {
         e.preventDefault();
-        const firstEnabled = Array.from(optionBtns).find(b => !b.disabled);
-        if (firstEnabled) handleAnswer(firstEnabled.dataset.letter);
+        const ae = document.activeElement;
+        const focused = ae && ae.classList && ae.classList.contains('option-btn') && !ae.disabled ? ae : null;
+        const target = focused || Array.from(optionBtns).find(b => !b.disabled);
+        if (target) handleAnswer(target.dataset.letter);
         return;
       }
     });

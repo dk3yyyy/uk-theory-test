@@ -305,7 +305,7 @@ function showAnswer(session, chosen, container) {
   const panel = container.querySelector('#explanation-panel');
   const result = container.querySelector('#explanation-result');
   panel.classList.remove('hidden');
-  result.textContent = isCorrect ? '✅ Correct!' : `❌ Incorrect - the answer was ${q.correct}`;
+  result.textContent = isCorrect ? '✅ Correct!' : `❌ Incorrect — the answer was ${q.correct}`;
   result.className = 'explanation-result ' + (isCorrect ? 'correct' : 'incorrect');
 
   // Bookmark button

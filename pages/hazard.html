@@ -26,10 +26,10 @@
   <link rel="apple-touch-icon" href="../assets/icons/icon-192.png">
   <meta name="description" content="Hazard perception practice for the UK theory test: spot the developing hazard in the scoring window.">
   <title>Hazard perception practice — UK driving theory test — Clearway UK</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
   <link rel="manifest" href="../manifest.json">
   <style>
-    .hz-wrap { max-width: 900px; margin: 0 auto; padding: 16px 0 64px; }
+    .hz-wrap { max-width: 900px; margin: 0 auto; padding-top: 16px; padding-bottom: 64px; }
     .hz-stage {
       position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px;
       overflow: hidden; background: #0b1220; border: 1px solid var(--border);
@@ -92,10 +92,11 @@
   <main class="container hz-wrap">
     <h1>Hazard perception</h1>
     <p class="hz-note" style="margin-bottom: 16px;">
-      Five simulated clips. Click the scene the moment you spot a hazard starting to develop.
+      Five simulated clips. Click or tap the scene the moment you spot a hazard starting to develop.
       Each clip has one scoring window worth 5 marks; a click before the hazard starts developing
-      scores nothing, and more than 5 clicks in a clip scores nothing. The real test uses 14 filmed
-      clips, 75 marks, 44 to pass, with 5 marks maximum per clip.
+      scores nothing. In this simulator, more than 5 clicks in a clip scores nothing. The real test
+      uses 14 filmed clips containing 15 developing hazards (one clip has two), 5 marks per hazard,
+      75 marks in total and 44 to pass. Clicking continuously or in a pattern scores nothing.
     </p>
 
     <div class="hz-stage" id="stage">
@@ -115,7 +116,7 @@
     </div>
 
     <div class="hz-actions">
-      <span class="hz-kbd">Click or <span class="hz-kbd">Space</span> to flag a hazard</span>
+      <span class="hz-kbd">Click, tap or press <span class="hz-kbd">Space</span> to flag a hazard</span>
       <button type="button" class="btn ghost" id="btn-restart">Restart all clips</button>
     </div>
 
@@ -227,14 +228,19 @@
     if (state === 'playing') raf = requestAnimationFrame(loop);
   }
 
-  function registerClick() {
+  function registerClick(clientX, clientY) {
     if (state !== 'playing') return;
-    const clip = CLIPS[clipIndex];
     const t = (performance.now() - t0) / 1000;
     clicks.push(t);   // a 6th click is recorded: more than 5 makes the clip score 0
     setHud();
-    // immediate feedback ring where the click landed
-    clickMarks.push({ t, at: performance.now() });
+    // immediate feedback ring where the click landed (centre for the keyboard)
+    let x = W / 2, y = H / 2;
+    if (typeof clientX === 'number') {
+      const r = cv.getBoundingClientRect();
+      x = (clientX - r.left) * W / r.width;
+      y = (clientY - r.top) * H / r.height;
+    }
+    clickMarks.push({ t, at: performance.now(), x, y });
   }
   const clickMarks = [];
 
@@ -306,7 +312,7 @@
   document.getElementById('stage').addEventListener('click', (e) => {
     // Do not count clicks on overlay controls as hazard flags
     if (e.target.closest && e.target.closest('#overlay')) return;
-    registerClick();
+    registerClick(e.clientX, e.clientY);
   });
   window.addEventListener('keydown', (e) => {
     if (e.code === 'Space' && state === 'playing') { e.preventDefault(); registerClick(); }
@@ -321,12 +327,20 @@
       const age = (now - clickMarks[i].at) / 1000;
       if (age > 0.45) { clickMarks.splice(i, 1); continue; }
       const r = 12 + age * 90, a = Math.max(0, 1 - age / 0.45);
-      ctx.beginPath(); ctx.arc(W / 2, H / 2, r, 0, Math.PI * 2);
+      ctx.beginPath(); ctx.arc(clickMarks[i].x, clickMarks[i].y, r, 0, Math.PI * 2);
       ctx.strokeStyle = `rgba(245,200,66,${a})`; ctx.lineWidth = 4; ctx.stroke();
     }
   }
 
+  function fitCanvas() {
+    const dpr = Math.min(3, window.devicePixelRatio || 1);
+    const bw = Math.round(W * dpr), bh = Math.round(H * dpr);
+    if (cv.width !== bw || cv.height !== bh) { cv.width = bw; cv.height = bh; }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
   function drawFrame(clip, t) {
+    fitCanvas();
     const horizon = 232;
     // sky
     let sky = ctx.createLinearGradient(0, 0, 0, horizon);
@@ -377,15 +391,16 @@
     // car ahead sits in our lane, slowly closing
     const y = horizon + 118 - Math.sin(t * 0.1) * 4;
     const w = 132, h = 76;
-    drawCar(W / 2 - w / 2, y, w, h, false);
+    const carX = W / 2 - 180;   // UK nearside lane, left of the centre line
+    drawCar(carX, y, w, h, false);
     // brake lights come on at develop, stays on
     if (t >= d) {
       const k = Math.min(1, (t - d) / 0.25);
       ctx.fillStyle = `rgba(255,40,30,${0.55 + 0.45 * k})`;
-      ctx.beginPath(); ctx.arc(W / 2 - w / 2 + 16, y + h - 18, 8, 0, 6.3); ctx.fill();
-      ctx.beginPath(); ctx.arc(W / 2 + w / 2 - 16, y + h - 18, 8, 0, 6.3); ctx.fill();
+      ctx.beginPath(); ctx.arc(carX + 16, y + h - 18, 8, 0, 6.3); ctx.fill();
+      ctx.beginPath(); ctx.arc(carX + w - 16, y + h - 18, 8, 0, 6.3); ctx.fill();
       ctx.fillStyle = `rgba(255,40,30,${0.25 * k})`;
-      ctx.fillRect(W / 2 - w / 2 + 4, y + h - 28, w - 8, 22);
+      ctx.fillRect(carX + 4, y + h - 28, w - 8, 22);
     }
   }
 
@@ -405,12 +420,13 @@
   function drawCyclist(t, horizon) {
     const clip = CLIPS[clipIndex];
     const d = clip.develop;
-    // parked cars on the left
-    for (let i = 0; i < 3; i++) drawCar(W / 2 - 330 + i * 6, horizon + 170 - i * 28, 100 - i * 8, 62 - i * 5, true);
-    // cyclist ahead moving slowly, then swings out at develop
-    const baseX = W / 2 - 60 - t * 6;
+    // parked cars receding along the left kerb
+    const parked = [[130, horizon + 196, 100, 62], [165, horizon + 176, 84, 52], [190, horizon + 162, 70, 44]];
+    for (const [px, py, pw, ph] of parked) drawCar(px, py, pw, ph, true);
+    // cyclist ahead moving slowly in the nearside lane, then swings out at develop
+    const baseX = W / 2 - 150 - t * 6;
     const swing = Math.max(0, Math.min(1, (t - d) / 1.2));
-    const cx = baseX + swing * 120;
+    const cx = baseX + swing * 110;
     const cy = horizon + 152 - t * 1.2;
     drawBike(cx, cy, swing);
   }
@@ -449,10 +465,11 @@
     drawCar(W / 2 - 330, horizon + 150, 130, 76, true);
     const run = Math.max(0, Math.min(1, (t - d) / 1.5));
     if (t >= d) {
+      const groundY = horizon + 214;
       const bx = W / 2 - 186 + run * 170;
-      const by = horizon + 176 - run * 10;
+      const by = groundY - 9;               // ball resting on the road
       ctx.fillStyle = '#f5c842'; ctx.beginPath(); ctx.arc(bx, by, 9, 0, 6.3); ctx.fill();
-      drawPerson(bx + 6 + run * 34, by - 4, run);
+      drawPerson(bx + 34 + run * 30, groundY - 40, run);
     }
   }
 

@@ -19,7 +19,7 @@ const QUESTIONS = [
   "explanation": "You must not use a hand-held phone while driving. Pull over in a safe place before using your phone. Hands-free is legal but can still be a distraction.",
   "hcRule": "Rule 149",
   "imageUrl": null,
-  "hint": "Rule 149: taking a call at the wheel is an offence, so the call has to wait until you are out of the traffic."
+  "hint": "Taking a call at the wheel is an offence, so the call has to wait until you are out of the traffic."
  },
  {
   "id": "Q002",
@@ -55,7 +55,7 @@ const QUESTIONS = [
   "explanation": "If you feel tired, you should stop at a safe place and rest. Opening a window or loud music offer only very brief relief and are not safe solutions.",
   "hcRule": "Rule 91",
   "imageUrl": null,
-  "hint": "Rule 91: tiredness cannot be overcome by fresh air or music; only a proper rest restores alertness."
+  "hint": "Tiredness cannot be overcome by fresh air or music; only a proper rest restores alertness."
  },
  {
   "id": "Q004",
@@ -73,7 +73,7 @@ const QUESTIONS = [
   "explanation": "The Mirror-Signal-Manoeuvre routine requires you to check mirrors before braking or changing course, so you know what is happening behind you before reacting.",
   "hcRule": "Rule 161",
   "imageUrl": null,
-  "hint": "Rule 161: the Mirror-Signal-Manoeuvre routine puts the mirror check first, before any change of speed or course."
+  "hint": "The Mirror-Signal-Manoeuvre routine puts the mirror check first, before any change of speed or course."
  },
  {
   "id": "Q005",
@@ -91,7 +91,7 @@ const QUESTIONS = [
   "explanation": "Using a hand-held phone to read or send messages is illegal and one of the most dangerous distractions as it takes your eyes, hands, and concentration off the road.",
   "hcRule": "Rule 149",
   "imageUrl": null,
-  "hint": "Rule 149: taking your eyes and hands off the road for a phone is both illegal and the biggest distraction risk."
+  "hint": "Taking your eyes and hands off the road for a phone is both illegal and the biggest distraction risk."
  },
  {
   "id": "Q006",
@@ -109,7 +109,7 @@ const QUESTIONS = [
   "explanation": "Passengers who have just left a bus may cross the road without checking traffic. Be prepared to stop, particularly if the bus blocks your view of pedestrians.",
   "hcRule": "Rule 223",
   "imageUrl": null,
-  "hint": "Rule 223: the bus hides the pavement, so a passenger who has just got off may emerge where neither of you can see."
+  "hint": "The bus hides the pavement, so a passenger who has just got off may emerge where neither of you can see."
  },
  {
   "id": "Q007",
@@ -127,7 +127,7 @@ const QUESTIONS = [
   "explanation": "You should check your mirrors regularly and always before signalling, changing speed, or changing direction to ensure you are aware of what is behind you.",
   "hcRule": "Rule 161",
   "imageUrl": null,
-  "hint": "Rule 161: mirrors are for constant use, not one type of manoeuvre; build the checks into every action."
+  "hint": "Mirrors are for constant use, not one type of manoeuvre; build the checks into every action."
  },
  {
   "id": "Q008",
@@ -163,7 +163,7 @@ const QUESTIONS = [
   "explanation": "A correct driving position — seat adjusted, mirrors set, hands at 10-and-2 or 9-and-3 — gives you full control of the vehicle and good visibility in all directions.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: the right driving position is the one that gives you command of the car and a clear view."
+  "hint": "The right driving position is the one that gives you command of the car and a clear view."
  },
  {
   "id": "Q010",
@@ -181,7 +181,7 @@ const QUESTIONS = [
   "explanation": "Certain prescribed medications — including antihistamines, strong painkillers, and sedatives — can impair your ability to drive. Always check the label or ask your doctor.",
   "hcRule": "Rule 96",
   "imageUrl": null,
-  "hint": "Rule 96: drowsiness and blurred vision do not care whether the substance was prescribed; check before driving."
+  "hint": "Drowsiness and blurred vision do not care whether the substance was prescribed; check before driving."
  },
  {
   "id": "Q011",
@@ -199,7 +199,7 @@ const QUESTIONS = [
   "explanation": "Where your view is blocked, slow right down and creep forward until you can see safely into the junction. Never assume the road is clear.",
   "hcRule": "Rule 170",
   "imageUrl": null,
-  "hint": "Rule 170: a junction you cannot see into must be taken at a crawl, peering past the obstruction."
+  "hint": "A junction you cannot see into must be taken at a crawl, peering past the obstruction."
  },
  {
   "id": "Q012",
@@ -217,7 +217,7 @@ const QUESTIONS = [
   "explanation": "Near schools, children may step into the road unexpectedly. Reduce speed and be ready to stop. Be especially alert at school start and finish times.",
   "hcRule": "Rule 206",
   "imageUrl": null,
-  "hint": "Rule 206: children near a school are unpredictable and may step out without looking; ease off and cover the brake."
+  "hint": "Children near a school are unpredictable and may step out without looking; ease off and cover the brake."
  },
  {
   "id": "Q013",
@@ -235,7 +235,7 @@ const QUESTIONS = [
   "explanation": "Blind spots are areas around your vehicle not visible via mirrors. You should turn your head to check blind spots before changing lanes or pulling out.",
   "hcRule": "Rule 161",
   "imageUrl": null,
-  "hint": "Rule 161: mirrors do not cover everything; the gaps around the car are only revealed by a turn of the head."
+  "hint": "Mirrors do not cover everything; the gaps around the car are only revealed by a turn of the head."
  },
  {
   "id": "Q014",
@@ -271,7 +271,7 @@ const QUESTIONS = [
   "explanation": "Looking at a phone or screen while driving is extremely dangerous. Pull over in a safe place to sort navigation issues before continuing your journey.",
   "hcRule": "Rule 149",
   "imageUrl": null,
-  "hint": "Rule 149: screens and phones can wait; a lost signal is no reason to take your eyes off the road."
+  "hint": "Screens and phones can wait; a lost signal is no reason to take your eyes off the road."
  },
  {
   "id": "Q016",
@@ -307,7 +307,7 @@ const QUESTIONS = [
   "explanation": "A lifesaver is a final over-the-shoulder blind spot check done before a manoeuvre such as changing lanes, especially on motorcycles. It can prevent collisions with vehicles in your blind spot.",
   "hcRule": "Rule 161",
   "imageUrl": null,
-  "hint": "Rule 161: riders call it the lifesaver because it checks the blind spot mirrors miss before you commit to a move."
+  "hint": "Riders call it the lifesaver because it checks the blind spot mirrors miss before you commit to a move."
  },
  {
   "id": "Q018",
@@ -325,7 +325,7 @@ const QUESTIONS = [
   "explanation": "Very loud music can prevent you from hearing emergency sirens, horns from other drivers, or sounds indicating a problem with your vehicle.",
   "hcRule": "Rule 148",
   "imageUrl": null,
-  "hint": "Rule 148: you must stay able to hear what is happening around you, so keep in-car sound at a level that lets warnings through."
+  "hint": "You must stay able to hear what is happening around you, so keep in-car sound at a level that lets warnings through."
  },
  {
   "id": "Q019",
@@ -343,7 +343,7 @@ const QUESTIONS = [
   "explanation": "In fog, disappearing tail lights could mean the vehicle has stopped suddenly or turned sharply. React by slowing down immediately as your stopping distance may be insufficient.",
   "hcRule": "Rule 235",
   "imageUrl": null,
-  "hint": "Rule 235: in fog keep your stopping distance inside what you can see, and expect tail lights ahead to vanish without warning."
+  "hint": "In fog keep your stopping distance inside what you can see, and expect tail lights ahead to vanish without warning."
  },
  {
   "id": "Q020",
@@ -361,7 +361,7 @@ const QUESTIONS = [
   "explanation": "Low sun can be very dangerous, particularly at sunrise and sunset. Use your sun visor and sunglasses. Slow down if sun is directly in your eyes and you cannot see clearly.",
   "hcRule": "Rule 237",
   "imageUrl": null,
-  "hint": "Rule 237: low sun can hide a cyclist or a red light entirely; slow down if you cannot see clearly."
+  "hint": "Low sun can hide a cyclist or a red light entirely; slow down if you cannot see clearly."
  },
  {
   "id": "Q021",
@@ -379,7 +379,7 @@ const QUESTIONS = [
   "explanation": "Aggressive behaviour from other drivers should never be responded to in kind. Stay calm, maintain safe speed and distance, and let them pass when it is safe to do so.",
   "hcRule": "Rule 147",
   "imageUrl": null,
-  "hint": "Rule 147: an aggressive driver wants a reaction; denying one and letting them go is the safe response."
+  "hint": "An aggressive driver wants a reaction; denying one and letting them go is the safe response."
  },
  {
   "id": "Q022",
@@ -397,7 +397,7 @@ const QUESTIONS = [
   "explanation": "Road rage refers to aggressive or violent behaviour arising from driving disputes. It is dangerous, illegal, and can lead to accidents or criminal charges.",
   "hcRule": "Rule 147",
   "imageUrl": null,
-  "hint": "Rule 147: it is the aggressive or violent behaviour that grows out of disputes between drivers, not ordinary bad driving."
+  "hint": "It is the aggressive or violent behaviour that grows out of disputes between drivers, not ordinary bad driving."
  },
  {
   "id": "Q023",
@@ -451,7 +451,7 @@ const QUESTIONS = [
   "explanation": "The horn should only be used to warn other road users of your presence. It must not be used between 11:30pm and 7:00am in built-up areas, or when stationary (unless in danger).",
   "hcRule": "Rule 112",
   "imageUrl": null,
-  "hint": "Rule 112: the horn has one legitimate purpose, which is about being noticed, not about expressing feeling."
+  "hint": "The horn has one legitimate purpose, which is about being noticed, not about expressing feeling."
  },
  {
   "id": "Q026",
@@ -469,7 +469,7 @@ const QUESTIONS = [
   "explanation": "Retaliating with aggression escalates danger. Stay calm and continue driving safely. Everyone makes mistakes — aggressive responses can cause serious accidents.",
   "hcRule": "Rule 147",
   "imageUrl": null,
-  "hint": "Rule 147: a mistake by someone else is not a reason to raise your own risk; settle and carry on."
+  "hint": "A mistake by someone else is not a reason to raise your own risk; settle and carry on."
  },
  {
   "id": "Q027",
@@ -487,7 +487,7 @@ const QUESTIONS = [
   "explanation": "Learner drivers are still developing their skills and may drive slowly or hesitantly. Be patient and give them space — tailgating them increases their anxiety and the risk of an accident.",
   "hcRule": "Rule 147",
   "imageUrl": null,
-  "hint": "Rule 147: a learner needs room to make mistakes safely; pressure from behind makes them more likely."
+  "hint": "A learner needs room to make mistakes safely; pressure from behind makes them more likely."
  },
  {
   "id": "Q028",
@@ -505,7 +505,7 @@ const QUESTIONS = [
   "explanation": "Vehicles on a slip road must give way to traffic already on the motorway, but courteous drivers should help by moving over or adjusting speed to create a safe gap.",
   "hcRule": "Rule 259",
   "imageUrl": null,
-  "hint": "Rule 259: joining traffic must give way, but a courteous driver can make the join easier without braking sharply."
+  "hint": "Joining traffic must give way, but a courteous driver can make the join easier without braking sharply."
  },
  {
   "id": "Q029",
@@ -523,7 +523,7 @@ const QUESTIONS = [
   "explanation": "Pedestrians have priority on the pavement and crossing the road. Stop your manoeuvre and allow them to pass safely before continuing.",
   "hcRule": "Rule 206",
   "imageUrl": null,
-  "hint": "A footway is for people on foot, so your manoeuvre yields to anyone using it."
+  "hint": "A footway is for people on foot, so your manoeuvre give ways to anyone using it."
  },
  {
   "id": "Q030",
@@ -541,7 +541,7 @@ const QUESTIONS = [
   "explanation": "Sustained eye contact with an aggressive driver can be seen as a challenge and escalate the situation. Stay calm, look ahead, and drive away if possible.",
   "hcRule": "Rule 147",
   "imageUrl": null,
-  "hint": "Rule 147: confrontation feeds on engagement; a driver looking for a fight is best given none."
+  "hint": "Confrontation feeds on engagement; a driver looking for a fight is best given none."
  },
  {
   "id": "Q031",
@@ -559,7 +559,7 @@ const QUESTIONS = [
   "explanation": "Reacting aggressively to other drivers' mistakes dramatically increases crash risk. Letting it go and driving calmly is always the right choice.",
   "hcRule": "Rule 147",
   "imageUrl": null,
-  "hint": "Rule 147: let the incident go and rebuild a safe gap; retaliation only makes a crash more likely."
+  "hint": "Let the incident go and rebuild a safe gap; retaliation only makes a crash more likely."
  },
  {
   "id": "Q032",
@@ -577,7 +577,7 @@ const QUESTIONS = [
   "explanation": "Parking inconsiderately — blocking dropped kerbs, driveways, or bus stops — is inconsiderate and often illegal. Think about how your parking affects others.",
   "hcRule": "Rule 243",
   "imageUrl": null,
-  "hint": "Rule 243: parking is about the space you leave for other people, not just the space you take."
+  "hint": "Parking is about the space you leave for other people, not just the space you take."
  },
  {
   "id": "Q033",
@@ -613,7 +613,7 @@ const QUESTIONS = [
   "explanation": "Tailgating reduces your braking distance to dangerous levels and intimidates the driver in front, who may panic-brake. Always maintain the two-second rule (four seconds in wet conditions).",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: tailgating transfers risk to everyone; the gap is what buys you time, so protect it."
+  "hint": "Tailgating transfers risk to everyone; the gap is what buys you time, so protect it."
  },
  {
   "id": "Q035",
@@ -628,7 +628,7 @@ const QUESTIONS = [
   ],
   "correct": "B",
   "difficulty": "medium",
-  "explanation": "Driving while angry significantly impairs judgment and increases risk-taking. Wait until you feel calm before driving, or find an alternative way to travel.",
+  "explanation": "Driving while angry significantly impairs judgement and increases risk-taking. Wait until you feel calm before driving, or find an alternative way to travel.",
   "hcRule": "Rule 90",
   "imageUrl": null,
   "hint": "Anger distorts judgement, so delay the journey until it has faded or travel another way."
@@ -667,7 +667,7 @@ const QUESTIONS = [
   "explanation": "Flashing headlights is officially only for warning of your presence. Other uses can be misinterpreted — you should never signal to another driver that it is safe to overtake.",
   "hcRule": "Rule 110",
   "imageUrl": null,
-  "hint": "Rule 110: the headlights flash has a single official meaning, warning of presence, and offers no invitation."
+  "hint": "The headlights flash has a single official meaning, warning of presence, and offers no invitation."
  },
  {
   "id": "Q038",
@@ -685,7 +685,7 @@ const QUESTIONS = [
   "explanation": "Give drivers a moment before sounding your horn. Aggressive responses to minor delays are unnecessary and increase stress for everyone.",
   "hcRule": "Rule 147",
   "imageUrl": null,
-  "hint": "Rule 147: a stalled queue at green is usually inattention, not defiance; give it a moment before using the horn."
+  "hint": "A stalled queue at green is usually inattention, not defiance; give it a moment before using the horn."
  },
  {
   "id": "Q039",
@@ -703,7 +703,7 @@ const QUESTIONS = [
   "explanation": "Maintaining a two-second gap shows consideration for the driver ahead and gives you time to react. Tailgating is both dangerous and intimidating.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: the two-second gap is a measure of consideration as much as of physics."
+  "hint": "The two-second gap is a measure of consideration as much as of physics."
  },
  {
   "id": "Q040",
@@ -721,7 +721,7 @@ const QUESTIONS = [
   "explanation": "If threatened by an aggressive driver, keep windows up, doors locked, and do not engage. Move away if safely possible. Call 999 if you are in danger.",
   "hcRule": "Rule 147",
   "imageUrl": null,
-  "hint": "Rule 147: keep the car sealed and your composure, and if a threat develops dial emergency services once it is safe."
+  "hint": "Keep the car sealed and your composure, and if a threat develops dial emergency services once it is safe."
  },
  {
   "id": "Q041",
@@ -739,7 +739,7 @@ const QUESTIONS = [
   "explanation": "At 30 mph, the thinking distance is 9 m and braking distance is 14 m, giving an overall stopping distance of 23 metres (about six car lengths).",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: add the thinking distance to the braking distance for 30 mph."
+  "hint": "Add the thinking distance to the braking distance for 30 mph."
  },
  {
   "id": "Q042",
@@ -757,7 +757,7 @@ const QUESTIONS = [
   "explanation": "At 70 mph the thinking distance is 21m and braking distance 75m, giving 96 metres overall — equivalent to 24 car lengths.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: at 70 mph thinking is 21 m and braking 75 m, giving the overall figure in metres."
+  "hint": "At 70 mph thinking is 21 m and braking 75 m, giving the overall figure in metres."
  },
  {
   "id": "Q043",
@@ -775,7 +775,7 @@ const QUESTIONS = [
   "explanation": "In wet conditions braking distances roughly double, so the gap should be at least four seconds. In ice or snow, it may need to be ten times longer.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: wet roads roughly double braking distance, so the time gap has to grow to match."
+  "hint": "Wet roads roughly double braking distance, so the time gap has to grow to match."
  },
  {
   "id": "Q044",
@@ -793,7 +793,7 @@ const QUESTIONS = [
   "explanation": "At 60 mph the braking distance is 55 metres (thinking distance is 18m, total = 73m). Remember, this assumes good brakes, tyres and a dry road.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: separate thinking from braking. The braking element is the larger share of the 73 m total at 60 mph."
+  "hint": "Separate thinking from braking. The braking element is the larger share of the 73 m total at 60 mph."
  },
  {
   "id": "Q045",
@@ -811,7 +811,7 @@ const QUESTIONS = [
   "explanation": "Thinking distance increases by 3 metres for every 10 mph. At 50 mph, thinking distance = 15 metres. Total stopping distance at 50 mph is 53 metres.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: thinking distance grows by 3 m for each 10 mph, so scale up from the 30 mph figure."
+  "hint": "Thinking distance grows by 3 m for each 10 mph, so scale up from the 30 mph figure."
  },
  {
   "id": "Q046",
@@ -883,7 +883,7 @@ const QUESTIONS = [
   "explanation": "Aquaplaning occurs when tyres ride on a film of water rather than the road. You lose control of steering and braking. Ease off the accelerator gently — do not brake sharply.",
   "hcRule": "Rule 227",
   "imageUrl": null,
-  "hint": "Rule 227: standing water can separate rubber from road; the fix is to ease off the accelerator, never brake hard."
+  "hint": "Standing water can separate rubber from road; the fix is to ease off the accelerator, never brake hard."
  },
  {
   "id": "Q050",
@@ -901,7 +901,7 @@ const QUESTIONS = [
   "explanation": "Tyre tread channels water away from the contact patch. Worn tyres cannot disperse water effectively, dramatically increasing braking distances in wet conditions.",
   "hcRule": "Rule 227",
   "imageUrl": null,
-  "hint": "Rule 227: ask what tread is for, then think in which weather that function matters most."
+  "hint": "Ask what tread is for, then think in which weather that function matters most."
  },
  {
   "id": "Q051",
@@ -937,7 +937,7 @@ const QUESTIONS = [
   "explanation": "The two-second rule applies on motorways too. In poor weather or when following large vehicles, double this gap. The gap should be visible past the vehicle in front.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: the standard dry-weather gap is measured in seconds and does not change just because you are on a motorway."
+  "hint": "The standard dry-weather gap is measured in seconds and does not change just because you are on a motorway."
  },
  {
   "id": "Q053",
@@ -955,7 +955,7 @@ const QUESTIONS = [
   "explanation": "Braking distance increases with the SQUARE of speed. Doubling your speed from 30 to 60 mph quadruples your braking distance — from 14m to 55m.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: braking energy climbs with the square of speed, not in a straight line."
+  "hint": "Braking energy climbs with the square of speed, not in a straight line."
  },
  {
   "id": "Q054",
@@ -991,7 +991,7 @@ const QUESTIONS = [
   "explanation": "Maintaining a sufficient following distance gives you the space and time to react and stop. Even with good brakes, too small a gap at speed makes a crash inevitable.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: stopping in time depends on the gap you chose before the emergency, not on reflexes alone."
+  "hint": "Stopping in time depends on the gap you chose before the emergency, not on reflexes alone."
  },
  {
   "id": "Q056",
@@ -1045,7 +1045,7 @@ const QUESTIONS = [
   "explanation": "Pick a fixed point (bridge, lamp post, road marking). When the car in front passes it, count two seconds. If you reach that point before finishing, you are too close.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: pick a fixed roadside marker and count seconds from the moment the car ahead passes it."
+  "hint": "Pick a fixed roadside marker and count seconds from the moment the car ahead passes it."
  },
  {
   "id": "Q059",
@@ -1063,7 +1063,7 @@ const QUESTIONS = [
   "explanation": "At 20 mph: thinking distance 6m + braking distance 6m = 12m total. This is why 20 mph zones are used near schools and residential areas.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: at 20 mph thinking distance is 6 m and braking adds the same again."
+  "hint": "At 20 mph thinking distance is 6 m and braking adds the same again."
  },
  {
   "id": "Q060",
@@ -1081,7 +1081,7 @@ const QUESTIONS = [
   "explanation": "Without ABS, holding the brake too hard locks the wheels, causing loss of steering. Cadence braking (rapid pumping) prevents lock-up. With ABS, press firmly and hold.",
   "hcRule": "Rule 120",
   "imageUrl": null,
-  "hint": "Rule 120 covers ABS; without it a locked wheel cannot steer, so think about releasing and reapplying pressure."
+  "hint": "Without anti-lock brakes, a locked wheel cannot steer. What can you do with the pedal to stop lock-up?"
  },
  {
   "id": "Q061",
@@ -1117,7 +1117,7 @@ const QUESTIONS = [
   "explanation": "Children near parked vehicles — especially an ice cream van — may dash into the road impulsively. Slow down significantly and be ready to stop.",
   "hcRule": "Rule 206",
   "imageUrl": null,
-  "hint": "Rule 206: an ice cream van draws children; treat the pavement beside it as likely to spill into the road."
+  "hint": "An ice cream van draws children; treat the pavement beside it as likely to spill into the road."
  },
  {
   "id": "Q063",
@@ -1135,7 +1135,7 @@ const QUESTIONS = [
   "explanation": "A motorcyclist repeatedly checking mirrors is likely preparing to manoeuvre. Ease off and give them space to do so safely.",
   "hcRule": "Rule 211",
   "imageUrl": null,
-  "hint": "Rule 211: a rider checking mirrors on repeat is getting ready to move; plan for it and give room."
+  "hint": "A rider checking mirrors on repeat is getting ready to move; plan for it and give room."
  },
  {
   "id": "Q064",
@@ -1171,13 +1171,13 @@ const QUESTIONS = [
   "explanation": "Animals are unpredictable. A dog near the road may suddenly dart across. Slow down and be prepared to stop.",
   "hcRule": "Rule 214",
   "imageUrl": null,
-  "hint": "Rule 214: never assume an animal will stay put; slow down and be ready to stop for it."
+  "hint": "Never assume an animal will stay put; slow down and be ready to stop for it."
  },
  {
   "id": "Q066",
   "category": "hazard-awareness",
   "subcategory": "static-hazards",
-  "question": "What hazard does a road with surface water present?",
+  "question": "What hazard does surface water on the road present?",
   "options": [
    "A. Bright reflection may dazzle you",
    "B. Damaged road markings",
@@ -1189,7 +1189,7 @@ const QUESTIONS = [
   "explanation": "Surface water can cause aquaplaning (loss of tyre contact) and greatly increases braking distances. Reduce speed and increase following distance.",
   "hcRule": "Rule 227",
   "imageUrl": null,
-  "hint": "Rule 227: standing water can lift tyres off the tarmac entirely; reduce speed before you reach it."
+  "hint": "Standing water can lift tyres off the tarmac entirely; reduce speed before you reach it."
  },
  {
   "id": "Q067",
@@ -1243,7 +1243,7 @@ const QUESTIONS = [
   "explanation": "A pedestrian looking the wrong way may step out in front of you. Anticipate this, slow down, and be ready to stop.",
   "hcRule": "Rule 170",
   "imageUrl": null,
-  "hint": "Rule 170: a pedestrian looking the wrong way has not seen you, so plan for them stepping out."
+  "hint": "A pedestrian looking the wrong way has not seen you, so plan for them stepping out."
  },
  {
   "id": "Q070",
@@ -1279,7 +1279,7 @@ const QUESTIONS = [
   "explanation": "Never act solely on another driver's signal — it may be incorrect or still engaged from a previous turn. Observe their actual movement before deciding what to do.",
   "hcRule": "Rule 170",
   "imageUrl": null,
-  "hint": "Rule 170: a signal is only an intention and can be wrong or left on; act on what the vehicle does, not what it shows."
+  "hint": "A signal is only an intention and can be wrong or left on; act on what the vehicle does, not what it shows."
  },
  {
   "id": "Q072",
@@ -1297,7 +1297,7 @@ const QUESTIONS = [
   "explanation": "After driving through water, your brakes may be temporarily less effective as water affects brake pads. After a ford, dry your brakes by applying light pressure gently.",
   "hcRule": "Rule 121",
   "imageUrl": null,
-  "hint": "Rule 121: water on brake components cuts their bite, so test gently once you are out of the ford."
+  "hint": "Water on brake components cuts their bite, so test gently once you are out of the ford."
  },
  {
   "id": "Q073",
@@ -1333,7 +1333,7 @@ const QUESTIONS = [
   "explanation": "Humpback bridges restrict your view beyond the crest. Slow right down and be prepared for oncoming vehicles. Give way to oncoming traffic if the bridge is narrow.",
   "hcRule": "",
   "imageUrl": null,
-  "hint": "A crest can hide oncoming traffic until it is very close; reduce speed and expect to yield."
+  "hint": "A crest can hide oncoming traffic until it is very close; reduce speed and expect to give way."
  },
  {
   "id": "Q075",
@@ -1351,7 +1351,7 @@ const QUESTIONS = [
   "explanation": "Long vehicles often swing wide to the right before making a tight left turn. If you attempt to pass on the left, you could be trapped between the lorry and the kerb.",
   "hcRule": "Rule 167",
   "imageUrl": null,
-  "hint": "Rule 167: a long vehicle turning left needs a wide sweep, so the gap on its inside closes fast."
+  "hint": "A long vehicle turning left needs a wide sweep, so the gap on its inside closes fast."
  },
  {
   "id": "Q076",
@@ -1387,7 +1387,7 @@ const QUESTIONS = [
   "explanation": "Drivers should give way to pedestrians waiting to cross and must give way once they have stepped onto a zebra crossing (Rule 195, Rule H2). Be patient and let them cross at their own pace.",
   "hcRule": "Rule 195",
   "imageUrl": null,
-  "hint": "Rule 195: give way to people waiting to cross, and always once they are on the crossing."
+  "hint": "Give way to people waiting to cross, and always once they are on the crossing."
  },
  {
   "id": "Q078",
@@ -1423,7 +1423,7 @@ const QUESTIONS = [
   "explanation": "At 30 mph your stopping distance is ~23 metres. With 30 metres, you should be able to stop if you react immediately. Brake firmly — do not swerve unless braking is impossible.",
   "hcRule": "Rule 126",
   "imageUrl": null,
-  "hint": "Rule 126: compare the 23 m figure for 30 mph with the 30 m you have, and think hard about swerving."
+  "hint": "Compare the 23 m figure for 30 mph with the 30 m you have, and think hard about swerving."
  },
  {
   "id": "Q080",
@@ -1459,7 +1459,7 @@ const QUESTIONS = [
   "explanation": "The Highway Code recommends leaving at least 1.5 metres when passing a cyclist at lower speeds, and more at higher speeds. Give them the same space you'd give a car.",
   "hcRule": "Rule 212",
   "imageUrl": null,
-  "hint": "Rule 212: the clearance for a cyclist is measured in metres, is more than one, and grows with speed."
+  "hint": "The clearance for a cyclist is measured in metres, is more than one, and grows with speed."
  },
  {
   "id": "Q082",
@@ -1477,7 +1477,7 @@ const QUESTIONS = [
   "explanation": "The Highway Code (Rule 195 and Rule H2) says you should give way to pedestrians waiting to cross at a zebra crossing, and you MUST give way once they have stepped onto it. Never wave or flash someone across.",
   "hcRule": "Rule 195",
   "imageUrl": null,
-  "hint": "Rule 195: you should give way to pedestrians waiting to cross, and MUST once they have stepped onto the crossing."
+  "hint": "You should give way to pedestrians waiting to cross, and MUST once they have stepped onto the crossing."
  },
  {
   "id": "Q083",
@@ -1495,7 +1495,7 @@ const QUESTIONS = [
   "explanation": "Motorcycles are narrow and can be hidden behind other vehicles or missed due to their size. Always look specifically for motorcycles — 'SMIDSY' (Sorry Mate I Didn't See You) is a common collision cause.",
   "hcRule": "Rule 211",
   "imageUrl": null,
-  "hint": "Rule 211: look specifically for the narrow outline; a bike can be hidden behind a pillar or a car bonnet."
+  "hint": "Look specifically for the narrow outline; a bike can be hidden behind a pillar or a car bonnet."
  },
  {
   "id": "Q084",
@@ -1513,7 +1513,7 @@ const QUESTIONS = [
   "explanation": "Horses can be frightened by engine noise and sudden movements. Pass wide and slowly. If the horse appears nervous, stop and switch off your engine.",
   "hcRule": "Rule 215",
   "imageUrl": null,
-  "hint": "Rule 215: a horse can react to engine noise and sudden movement, so give it room and time."
+  "hint": "A horse can react to engine noise and sudden movement, so give it room and time."
  },
  {
   "id": "Q085",
@@ -1531,7 +1531,7 @@ const QUESTIONS = [
   "explanation": "Cyclists may ride in the centre of a narrow lane to discourage unsafe overtaking. This is acceptable behaviour. Be patient and only overtake when you can leave sufficient space.",
   "hcRule": "Rule 213",
   "imageUrl": null,
-  "hint": "Rule 213: a cyclist in the middle of a narrow lane is positioning for safety, not obstructing you."
+  "hint": "A cyclist in the middle of a narrow lane is positioning for safety, not obstructing you."
  },
  {
   "id": "Q086",
@@ -1549,7 +1549,7 @@ const QUESTIONS = [
   "explanation": "A Pegasus crossing (also called an equestrian crossing) is designed for horse riders. It has higher push buttons so riders can activate the crossing without dismounting.",
   "hcRule": "Rule 199",
   "imageUrl": null,
-  "hint": "Rule 199: think of the horse-mounted variant of a crossing, with buttons placed for use from the saddle."
+  "hint": "Think of the horse-mounted variant of a crossing, with buttons placed for use from the saddle."
  },
  {
   "id": "Q087",
@@ -1567,7 +1567,7 @@ const QUESTIONS = [
   "explanation": "Motorcyclists adjust position within their lane to improve their view ahead and to avoid hazards such as potholes, drain covers, or turbulence from large vehicles.",
   "hcRule": "Rule 211",
   "imageUrl": null,
-  "hint": "Rule 211: a rider picks a line for visibility and surface quality, so the position can shift within the lane."
+  "hint": "A rider picks a line for visibility and surface quality, so the position can shift within the lane."
  },
  {
   "id": "Q088",
@@ -1603,7 +1603,7 @@ const QUESTIONS = [
   "explanation": "A toucan (two-can cross) crossing allows both pedestrians and cyclists to cross at the same time. It is often used where cycle paths cross roads.",
   "hcRule": "Rule 199",
   "imageUrl": null,
-  "hint": "Rule 199: the name suggests two users crossing together, so think cycles as well as walkers."
+  "hint": "The name suggests two users crossing together, so think cycles as well as walkers."
  },
  {
   "id": "Q090",
@@ -1621,7 +1621,7 @@ const QUESTIONS = [
   "explanation": "Stop and switch off your engine — the noise may panic the horses. Wait for the rider's signal before moving. This is a common equestrian crossing situation.",
   "hcRule": "Rule 215",
   "imageUrl": null,
-  "hint": "Rule 215: a nervous horse can be spooked by an idling engine, so wait for the rider to wave you past."
+  "hint": "A nervous horse can be spooked by an idling engine, so wait for the rider to wave you past."
  },
  {
   "id": "Q091",
@@ -1639,7 +1639,7 @@ const QUESTIONS = [
   "explanation": "Vehicles must stop at the first stop line and must not enter the cycle waiting area (ASL box). These zones allow cyclists to position ahead of traffic safely.",
   "hcRule": "Rule 178",
   "imageUrl": null,
-  "hint": "Rule 178: the box belongs to cycles; vehicles wait at the line before it, not inside it."
+  "hint": "The box belongs to cycles; vehicles wait at the line before it, not inside it."
  },
  {
   "id": "Q092",
@@ -1657,7 +1657,7 @@ const QUESTIONS = [
   "explanation": "Passengers leaving a bus may cross immediately from behind it, where they cannot see approaching traffic and drivers cannot see them. Slow down when passing a bus stop.",
   "hcRule": "Rule 223",
   "imageUrl": null,
-  "hint": "Rule 223: the bus blocks sightlines both ways, so someone stepping out cannot see you and you cannot see them."
+  "hint": "The bus blocks sightlines both ways, so someone stepping out cannot see you and you cannot see them."
  },
  {
   "id": "Q093",
@@ -1675,7 +1675,7 @@ const QUESTIONS = [
   "explanation": "The most common cause is car drivers failing to see motorcycles when pulling out of junctions. Motorcycles are narrow and can be obscured by other vehicles or missed due to inattention.",
   "hcRule": "Rule 211",
   "imageUrl": null,
-  "hint": "Rule 211: think SMIDSY, sorry mate I did not see you, and look twice for the narrow silhouette."
+  "hint": "Think SMIDSY, sorry mate I did not see you, and look twice for the narrow silhouette."
  },
  {
   "id": "Q094",
@@ -1693,7 +1693,7 @@ const QUESTIONS = [
   "explanation": "A cyclist who wobbles may be young, inexperienced, or reacting to a road surface defect. Give them extra space and do not pressure them by driving close behind.",
   "hcRule": "Rule 212",
   "imageUrl": null,
-  "hint": "Rule 212: a wobbly rider suggests poor control; treat the wobble as a sign to hang back and widen the gap."
+  "hint": "A wobbly rider suggests poor control; treat the wobble as a sign to hang back and widen the gap."
  },
  {
   "id": "Q095",
@@ -1711,7 +1711,7 @@ const QUESTIONS = [
   "explanation": "Puffin crossings have sensors on the traffic light post that detect pedestrians still crossing. The lights remain red until the crossing is clear, rather than using a fixed flashing amber phase.",
   "hcRule": "Rule 199",
   "imageUrl": null,
-  "hint": "Rule 199: unlike a pelican, a puffin reacts to people, so ask where its detectors must sit to see them."
+  "hint": "Unlike a pelican, a puffin reacts to people, so ask where its detectors must sit to see them."
  },
  {
   "id": "Q096",
@@ -1729,7 +1729,7 @@ const QUESTIONS = [
   "explanation": "Opening a car door into the path of a passing cyclist or motorcyclist can cause serious injury or death. Always check mirrors and blind spots before opening your door.",
   "hcRule": "Rule 239",
   "imageUrl": null,
-  "hint": "Rule 239: the Dutch reach exists because a door opened into traffic can kill a passing rider; look back first."
+  "hint": "The Dutch reach exists because a door opened into traffic can kill a passing rider; look back first."
  },
  {
   "id": "Q097",
@@ -1747,7 +1747,7 @@ const QUESTIONS = [
   "explanation": "Pass horses at a walking pace (about 10 mph or less) and as wide as possible. Sudden speed, noise, or flashing lights can startle a horse causing it to throw its rider.",
   "hcRule": "Rule 215",
   "imageUrl": null,
-  "hint": "Rule 215: a horse is easily startled, so arrive quietly and leave a wide berth as you go by."
+  "hint": "A horse is easily startled, so arrive quietly and leave a wide berth as you go by."
  },
  {
   "id": "Q098",
@@ -1765,7 +1765,7 @@ const QUESTIONS = [
   "explanation": "Cyclists travelling alongside you when you turn left are in serious danger of being hit. Check your left mirror and left blind spot before turning and give way to cyclists.",
   "hcRule": "Rule 182",
   "imageUrl": null,
-  "hint": "Rule 182: turning across a rider on your left cuts their line; check the near side and yield before you turn."
+  "hint": "Turning across a rider on your left cuts their line; check the near side and give way before you turn."
  },
  {
   "id": "Q099",
@@ -1819,7 +1819,7 @@ const QUESTIONS = [
   "explanation": "Large vehicles create turbulence. When overtaking, you may experience a sudden blast of wind as you emerge from the lorry's slipstream. Be prepared with a firm grip on the wheel.",
   "hcRule": "Rule 233",
   "imageUrl": null,
-  "hint": "Rule 233: in very windy weather, expect turbulence from large vehicles - hold the wheel firmly as you pass."
+  "hint": "In very windy weather, expect turbulence from large vehicles - hold the wheel firmly as you pass."
  },
  {
   "id": "Q102",
@@ -1837,7 +1837,7 @@ const QUESTIONS = [
   "explanation": "In many areas buses have priority when pulling out from stops (indicated by a 'Give way to buses' sign). Even where they don't have legal priority, giving way improves traffic flow.",
   "hcRule": "Rule 223",
   "imageUrl": null,
-  "hint": "Rule 223: a bus leaving a stop needs a gap; easing off costs you little and helps the flow."
+  "hint": "A bus leaving a stop needs a gap; easing off costs you little and helps the flow."
  },
  {
   "id": "Q103",
@@ -1855,7 +1855,7 @@ const QUESTIONS = [
   "explanation": "Pull over to the left as soon as it is safe to do so. Do not mount the kerb, block a junction, or stop on a no-stopping area. Act calmly and safely.",
   "hcRule": "Rule 219",
   "imageUrl": null,
-  "hint": "Rule 219: ease off, check your mirrors and signal, then let it pass without breaking any traffic law."
+  "hint": "Ease off, check your mirrors and signal, then let it pass without breaking any traffic law."
  },
  {
   "id": "Q104",
@@ -1873,7 +1873,7 @@ const QUESTIONS = [
   "explanation": "When a long vehicle turns, its rear wheels take a shorter path than the front (off-tracking). The tail may swing across the lane or kerb. Give lorries wide space at junctions.",
   "hcRule": "Rule 221",
   "imageUrl": null,
-  "hint": "Rule 221: a long vehicle follows a tighter curve than its cab, so do not nip alongside as it turns."
+  "hint": "A long vehicle follows a tighter curve than its cab, so do not nip alongside as it turns."
  },
  {
   "id": "Q105",
@@ -1891,7 +1891,7 @@ const QUESTIONS = [
   "explanation": "You must not break traffic laws to make way for emergency vehicles — you could cause an accident. Wait for the light to change, then move out of the way safely. If there is no safe option, stay where you are.",
   "hcRule": "Rule 219",
   "imageUrl": null,
-  "hint": "Rule 219: never cross a red light to make way, the law still applies while you wait for green."
+  "hint": "Never cross a red light to make way, the law still applies while you wait for green."
  },
  {
   "id": "Q106",
@@ -1909,7 +1909,7 @@ const QUESTIONS = [
   "explanation": "Following a large vehicle closely blocks your view of the road ahead and puts you in the driver's blind spot. Drop back so you can see past it and the driver can see you (Rule 222).",
   "hcRule": "Rule 222",
   "imageUrl": null,
-  "hint": "Rule 222: think about keeping back so you can see past a large vehicle and its driver can see you."
+  "hint": "Think about keeping back so you can see past a large vehicle and its driver can see you."
  },
  {
   "id": "Q107",
@@ -1927,7 +1927,7 @@ const QUESTIONS = [
   "explanation": "Amber beacons mark slow-moving or frequently stopping vehicles, such as bin lorries, road works vehicles and some agricultural vehicles. Slow down and be prepared to stop (Rule 225).",
   "hcRule": "Rule 225",
   "imageUrl": null,
-  "hint": "Rule 225: flashing amber beacons warn of a slow-moving or stationary vehicle, so approach with caution."
+  "hint": "Flashing amber beacons warn of a slow-moving or stationary vehicle, so approach with caution."
  },
  {
   "id": "Q108",
@@ -1945,7 +1945,7 @@ const QUESTIONS = [
   "explanation": "Only move in front of a lorry when you can see its FRONT in your rear-view mirror, meaning you have fully cleared it. Long vehicles require much more distance to pass.",
   "hcRule": "Rule 163",
   "imageUrl": null,
-  "hint": "Rule 163: an overtake is only finished when you have cleared the whole vehicle, not just its cab."
+  "hint": "An overtake is only finished when you have cleared the whole vehicle, not just its cab."
  },
  {
   "id": "Q109",
@@ -1963,7 +1963,7 @@ const QUESTIONS = [
   "explanation": "Emergency vehicles may run with lights but not always sirens, or the siren may not be audible inside your vehicle. Blue lights alone mean an emergency vehicle — give way.",
   "hcRule": "Rule 219",
   "imageUrl": null,
-  "hint": "Rule 219: blue beacons on their own mark an emergency vehicle, so assume it is responding and give it room."
+  "hint": "Blue beacons on their own mark an emergency vehicle, so assume it is responding and give it room."
  },
  {
   "id": "Q110",
@@ -1999,7 +1999,7 @@ const QUESTIONS = [
   "explanation": "Passengers crossing from behind a bus on the opposite carriageway may not be visible until they step into your path. Slow down and be ready to stop.",
   "hcRule": "Rule 206",
   "imageUrl": null,
-  "hint": "Rule 206: think about who could step out from in front of a stopped bus without seeing you."
+  "hint": "Think about who could step out from in front of a stopped bus without seeing you."
  },
  {
   "id": "Q112",
@@ -2017,7 +2017,7 @@ const QUESTIONS = [
   "explanation": "If pulling over before the bridge is not safe, cross first then pull over. The emergency vehicle may follow you over the bridge or use another route. Safety first — never reverse on a main road unnecessarily.",
   "hcRule": "Rule 219",
   "imageUrl": null,
-  "hint": "Rule 219: if there is nowhere safe to pull in before the bridge, cross it first and then get out of the way."
+  "hint": "Think about where you can safely stop — and what you should do if the bridge comes first."
  },
  {
   "id": "Q113",
@@ -2053,7 +2053,7 @@ const QUESTIONS = [
   "explanation": "Even out-of-service buses can stop unpredictably at depots or turning points. Always treat large vehicles with care, regardless of their service status.",
   "hcRule": "Rule 163",
   "imageUrl": null,
-  "hint": "Rule 163: an out of service bus is still a large vehicle that can move off or halt without much warning."
+  "hint": "An out of service bus is still a large vehicle that can move off or halt without much warning."
  },
  {
   "id": "Q115",
@@ -2071,7 +2071,7 @@ const QUESTIONS = [
   "explanation": "If a police vehicle signals you to pull over — either by lights, siren, or a loudhailer — you must stop as soon as it is safe to do so. Failure to do so is a criminal offence.",
   "hcRule": "Rule 219",
   "imageUrl": null,
-  "hint": "Rule 219: any police signal, whether lights, siren or loudhailer, means stop as soon as it is safe."
+  "hint": "Any police signal, whether lights, siren or loudhailer, means stop as soon as it is safe."
  },
  {
   "id": "Q116",
@@ -2089,7 +2089,7 @@ const QUESTIONS = [
   "explanation": "Green flashing beacons are used by doctors responding to emergency calls. Treat with similar consideration to other emergency vehicles, giving way when safe.",
   "hcRule": "Rule 219",
   "imageUrl": null,
-  "hint": "Rule 219: green beacons mark medical responders on a call, distinct from the blue used by emergency services."
+  "hint": "Green beacons are not for the emergency services usually summoned by blue lights. Who else uses them?"
  },
  {
   "id": "Q117",
@@ -2143,7 +2143,7 @@ const QUESTIONS = [
   "explanation": "Coastguard and mountain rescue vehicles use blue flashing beacons — the same as police, fire, and ambulance. Give way and treat them the same as other emergency vehicles.",
   "hcRule": "Rule 219",
   "imageUrl": null,
-  "hint": "Rule 219: coastguard and mountain rescue are emergency services, so their beacons use the emergency colour."
+  "hint": "Coastguard and mountain rescue are emergency services, so their beacons use the emergency colour."
  },
  {
   "id": "Q120",
@@ -2161,7 +2161,7 @@ const QUESTIONS = [
   "explanation": "Refuse lorries stop frequently, often without warning. Allow a larger following distance and be prepared for sudden stops. Overtake only when it is safe and legal to do so.",
   "hcRule": "Rule 163",
   "imageUrl": null,
-  "hint": "Rule 163: bin lorries halt every few hundred metres, so hold back where the driver can see you."
+  "hint": "Bin lorries halt every few hundred metres, so hold back where the driver can see you."
  },
  {
   "id": "Q121",
@@ -2179,7 +2179,7 @@ const QUESTIONS = [
   "explanation": "Car tyres must have a minimum tread depth of 1.6 mm across the central three-quarters of the tyre and around the entire circumference. Driving with illegal tyres risks a fine and 3 penalty points per tyre.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: every tyre needs a legal minimum tread across the central three-quarters and all the way round."
+  "hint": "Every tyre needs a legal minimum tread across the central three-quarters and all the way round."
  },
  {
   "id": "Q122",
@@ -2197,7 +2197,7 @@ const QUESTIONS = [
   "explanation": "You must use headlights between sunset and sunrise, and whenever visibility is seriously reduced (typically when you cannot see more than 100 metres ahead).",
   "hcRule": "Rule 113",
   "imageUrl": null,
-  "hint": "Rule 113: lights are required after sunset and any time you cannot see far ahead, not just in the dark."
+  "hint": "Lights are required after sunset and any time you cannot see far ahead, not just in the dark."
  },
  {
   "id": "Q123",
@@ -2215,7 +2215,7 @@ const QUESTIONS = [
   "explanation": "Test your brakes at low speed at the start of any journey. The pedal should feel firm, not spongy or travel too far. Any concerns should be investigated by a mechanic immediately.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: try the brakes gently as you first move off and treat a spongy or long pedal as a fault."
+  "hint": "Try the brakes gently as you first move off and treat a spongy or long pedal as a fault."
  },
  {
   "id": "Q124",
@@ -2251,7 +2251,7 @@ const QUESTIONS = [
   "explanation": "Underinflated tyres flex more, generating heat, wearing faster, and reducing contact patch efficiency. Stopping distances increase and handling becomes less predictable.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: soft tyres flex and overheat, so they grip less, wear faster and stretch stopping distance."
+  "hint": "Soft tyres flex and overheat, so they grip less, wear faster and stretch stopping distance."
  },
  {
   "id": "Q126",
@@ -2269,7 +2269,7 @@ const QUESTIONS = [
   "explanation": "Rear fog lights should be used only when visibility is seriously reduced — generally when you cannot see more than 100 metres. Using them unnecessarily can dazzle following drivers.",
   "hcRule": "Rule 226",
   "imageUrl": null,
-  "hint": "Rule 226: fog lamps are only for seriously reduced visibility, so switch them off once the view clears."
+  "hint": "Fog lamps are only for seriously reduced visibility, so switch them off once the view clears."
  },
  {
   "id": "Q127",
@@ -2323,7 +2323,7 @@ const QUESTIONS = [
   "explanation": "Switch to dipped headlights when you can see oncoming vehicles or the tail lights of a vehicle you are following to avoid dazzling them. Use full beam only on unlit roads when no one is nearby.",
   "hcRule": "Rule 114",
   "imageUrl": null,
-  "hint": "Rule 114: dip your beam whenever it could dazzle, whether the traffic is coming towards you or ahead."
+  "hint": "Dip your beam whenever it could dazzle, whether the traffic is coming towards you or ahead."
  },
  {
   "id": "Q130",
@@ -2341,7 +2341,7 @@ const QUESTIONS = [
   "explanation": "A brake warning light (often an exclamation mark in a circle) can indicate low brake fluid, worn brake pads, or that the handbrake is on. Stop safely and investigate before continuing.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: a red lamp showing an exclamation mark or the word BRAKE relates to the braking system."
+  "hint": "A red lamp showing an exclamation mark or the word BRAKE relates to the braking system."
  },
  {
   "id": "Q131",
@@ -2359,7 +2359,7 @@ const QUESTIONS = [
   "explanation": "Tyre pressure should be checked at least monthly and before any long journey, using an accurate gauge when the tyres are cold. Refer to the vehicle manual for correct pressures.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: pressure falls gradually unnoticed, so check cold at a regular interval and ahead of any big run."
+  "hint": "Pressure falls gradually unnoticed, so check cold at a regular interval and ahead of any big run."
  },
  {
   "id": "Q132",
@@ -2395,7 +2395,7 @@ const QUESTIONS = [
   "explanation": "A bulge in the sidewall indicates internal structural damage, usually from a kerb strike or pothole. The tyre can fail catastrophically at speed. Stop driving and replace the tyre.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: a bulge means the casing is damaged inside and could burst, so do not drive on that tyre."
+  "hint": "A bulge means the casing is damaged inside and could burst, so do not drive on that tyre."
  },
  {
   "id": "Q134",
@@ -2431,7 +2431,7 @@ const QUESTIONS = [
   "explanation": "Modern coolants are dyed green, blue, red, or orange for identification. Healthy coolant is clear and coloured. Brown or rusty coolant indicates contamination and should be changed.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: coolant is dyed to show its type, so bright and clean is fine while muddy brown is not."
+  "hint": "Coolant is dyed to show its type, so bright and clean is fine while muddy brown is not."
  },
  {
   "id": "Q136",
@@ -2449,7 +2449,7 @@ const QUESTIONS = [
   "explanation": "Space-saver (temporary) spare tyres are not designed for extended use and carry a maximum speed limit, usually marked on the tyre. Typically 50 mph. Replace with a full tyre as soon as possible.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: temporary spares carry a lower maximum speed, so check the tyre or handbook before using one."
+  "hint": "Temporary spares carry a lower maximum speed, so check the tyre or handbook before using one."
  },
  {
   "id": "Q137",
@@ -2467,7 +2467,7 @@ const QUESTIONS = [
   "explanation": "Hazard lights while moving can prevent other drivers from seeing your indicators and may incorrectly suggest you are stationary. Only use them to warn of danger, not as a thank-you signal.",
   "hcRule": "Rule 116",
   "imageUrl": null,
-  "hint": "Rule 116: hazard flashers override the indicators, leaving other drivers unsure which way you intend to go."
+  "hint": "Hazard flashers override the indicators, leaving other drivers unsure which way you intend to go."
  },
  {
   "id": "Q138",
@@ -2485,7 +2485,7 @@ const QUESTIONS = [
   "explanation": "Plain water freezes and can crack the washer bottle and tubes. Use a proper screenwash with antifreeze additive. In winter, increase the concentration to handle sub-zero temperatures.",
   "hcRule": "Rule 229",
   "imageUrl": null,
-  "hint": "Rule 229: untreated water freezes in the pipes and on the glass, so use a screenwash rated for sub-zero."
+  "hint": "Untreated water freezes in the pipes and on the glass, so use a screenwash rated for sub-zero."
  },
  {
   "id": "Q139",
@@ -2503,7 +2503,7 @@ const QUESTIONS = [
   "explanation": "A vehicle that pulls to one side when braking may have a seized brake caliper, uneven tyre pressure, or worn suspension. This is a safety issue that requires mechanical inspection.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: braking pulling unevenly to one side points to a fault, so have it checked rather than correct it."
+  "hint": "Braking pulling unevenly to one side points to a fault, so have it checked rather than correct it."
  },
  {
   "id": "Q140",
@@ -2521,7 +2521,7 @@ const QUESTIONS = [
   "explanation": "Cross-ply and radial tyres behave differently. Mixing types on the same axle is illegal; fitting different types on front and rear axles can create dangerous handling imbalance. Always consult your vehicle manual.",
   "hcRule": "Rule 89",
   "imageUrl": null,
-  "hint": "Rule 89: cross-ply and radial tyres behave differently, so mixing types front and rear upsets the balance."
+  "hint": "Cross-ply and radial tyres behave differently, so mixing types front and rear upsets the balance."
  },
  {
   "id": "Q141",
@@ -2539,7 +2539,7 @@ const QUESTIONS = [
   "explanation": "The driver is legally responsible for ensuring children under 14 are wearing a seat belt or using the appropriate child restraint. Adults over 14 are responsible for themselves.",
   "hcRule": "Rule 100",
   "imageUrl": null,
-  "hint": "Rule 100: for a child under 14, the duty to see them restrained rests with the person driving."
+  "hint": "For a child under 14, the duty to see them restrained rests with the person driving."
  },
  {
   "id": "Q142",
@@ -2568,14 +2568,14 @@ const QUESTIONS = [
    "A. Group 1",
    "B. Group 2",
    "C. Group 3",
-   "D. Group 0 / 0+"
+   "D. Group 0+"
   ],
   "correct": "D",
   "difficulty": "medium",
   "explanation": "Group 0 and 0+ restraints are rear-facing infant carriers for babies from birth up to 10 kg (Group 0) or 13 kg (Group 0+). They must be fitted rear-facing.",
   "hcRule": "Rule 102",
   "imageUrl": null,
-  "hint": "Rule 102: the smallest infant carriers are rear-facing and grouped by the weight of the child, not age."
+  "hint": "The smallest infant carriers are rear-facing and grouped by the weight of the child, not age."
  },
  {
   "id": "Q144",
@@ -2593,7 +2593,7 @@ const QUESTIONS = [
   "explanation": "Head restraints (headrests) limit rearward movement of the head in a rear-end collision, reducing the risk of whiplash injury to the neck. They must be adjusted correctly to be effective.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: it stops the skull snapping backwards in a rear-end impact, cutting the risk of whiplash."
+  "hint": "It stops the skull snapping backwards in a rear-end impact, cutting the risk of whiplash."
  },
  {
   "id": "Q145",
@@ -2611,7 +2611,7 @@ const QUESTIONS = [
   "explanation": "Drivers making deliveries or collections frequently during a journey of less than 50 metres at a time may be exempt from wearing a seat belt during that local delivery work. This is a specific legal exemption.",
   "hcRule": "Rule 100",
   "imageUrl": null,
-  "hint": "Rule 100: there is a narrow exemption for repeated short-hop delivery stops, and only for those hops."
+  "hint": "There is a narrow exemption for repeated short-hop delivery stops, and only for those hops."
  },
  {
   "id": "Q146",
@@ -2629,7 +2629,7 @@ const QUESTIONS = [
   "explanation": "Side airbags deploy from the door or seat side bolster. Sitting too close to the airbag deployment zone can increase injury risk. Sit at the correct distance from doors and use the seat manufacturer's guidance.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: side bags fire from the door or seat edge, so avoid sitting hard against that side panel."
+  "hint": "Side bags fire from the door or seat edge, so avoid sitting hard against that side panel."
  },
  {
   "id": "Q147",
@@ -2647,7 +2647,7 @@ const QUESTIONS = [
   "explanation": "Inspect your seat belt for damage: check the latch clicks firmly, the strap recoils properly, and the webbing is not frayed or cut. A faulty seat belt may not protect you in an accident.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: check the buckle latches, the webbing is sound and the belt retracts freely before setting off."
+  "hint": "Check the buckle latches, the webbing is sound and the belt retracts freely before setting off."
  },
  {
   "id": "Q148",
@@ -2665,7 +2665,7 @@ const QUESTIONS = [
   "explanation": "In licensed taxis without a child seat available, children aged 3+ can travel in the rear wearing an adult belt if available. Children under 3 can travel without restraint in the rear. This is a specific taxi exemption.",
   "hcRule": "Rule 99",
   "imageUrl": null,
-  "hint": "Rule 99: taxis have a limited exemption when a suitable seat is not on board - the child must sit in the rear and an adult belt may be used from age 3."
+  "hint": "Taxis have a limited exemption when no suitable seat is available. Where must the child sit?"
  },
  {
   "id": "Q149",
@@ -2683,7 +2683,7 @@ const QUESTIONS = [
   "explanation": "Adjust the head restraint so its top is at least as high as your eyes or the top of your ears. Too low and it acts as a pivot rather than a support in a crash.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: a restraint set too low pivots at the neck instead of supporting the skull, so raise it to suit."
+  "hint": "A restraint set too low pivots at the neck instead of supporting the skull, so raise it to suit."
  },
  {
   "id": "Q150",
@@ -2719,7 +2719,7 @@ const QUESTIONS = [
   "explanation": "Airbags deploy explosively in milliseconds. Sitting too close, or being out of position, can result in injuries from the bag itself. Always wear a seat belt and maintain correct seating position.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: bags inflate explosively in milliseconds, so sitting near the wheel or slumped sideways can cause injury."
+  "hint": "Bags inflate explosively in milliseconds, so sitting near the wheel or slumped sideways can cause injury."
  },
  {
   "id": "Q152",
@@ -2737,7 +2737,7 @@ const QUESTIONS = [
   "explanation": "i-Size (ECE R129) is a modern EU standard requiring rear-facing use until at least 15 months, improved side-impact testing, and simpler vehicle fit compatibility via ISOFIX.",
   "hcRule": "Rule 102",
   "imageUrl": null,
-  "hint": "Rule 102: the newer child seat standard is tougher than the old weight groups, keeping little ones facing backwards longer."
+  "hint": "The newer child seat standard is tougher than the old weight groups, keeping little ones facing backwards longer."
  },
  {
   "id": "Q153",
@@ -2755,7 +2755,7 @@ const QUESTIONS = [
   "explanation": "Wearing the shoulder belt under the arm does not protect the chest and ribs and can cause serious abdominal injuries. Seat belts must be worn across the chest and lap as designed.",
   "hcRule": "Rule 100",
   "imageUrl": null,
-  "hint": "Rule 100: a strap tucked under the arm loads the ribs and abdomen instead of the chest, and is not correct use."
+  "hint": "A strap tucked under the arm loads the ribs and abdomen instead of the chest, and is not correct use."
  },
  {
   "id": "Q154",
@@ -2773,7 +2773,7 @@ const QUESTIONS = [
   "explanation": "The closer the head restraint is to the back of your head, the more quickly it will support it in a rear impact. A large gap reduces its effectiveness in preventing whiplash.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: the smaller the gap between restraint and head, the sooner it supports the neck in a rear shunt."
+  "hint": "The smaller the gap between restraint and head, the sooner it supports the neck in a rear shunt."
  },
  {
   "id": "Q155",
@@ -2791,7 +2791,7 @@ const QUESTIONS = [
   "explanation": "Pregnant women must wear seat belts with the lap portion under the bump across the top of the thighs, and the shoulder portion between the breasts. Never place the lap belt over the bump.",
   "hcRule": "Rule 100",
   "imageUrl": null,
-  "hint": "Rule 100: a belt is still required in pregnancy; place it to protect the pelvis and chest, not the abdomen."
+  "hint": "A belt is still required in pregnancy; place it to protect the pelvis and chest, not the abdomen."
  },
  {
   "id": "Q156",
@@ -2809,7 +2809,7 @@ const QUESTIONS = [
   "explanation": "Airbag systems must always be disabled (via the battery or system fuse) before working on the steering wheel. An accidental deployment can cause serious injury to anyone nearby.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: isolate the airbag circuit before working on the wheel, because a stray deployment can injure badly."
+  "hint": "Isolate the airbag circuit before working on the wheel, because a stray deployment can injure badly."
  },
  {
   "id": "Q157",
@@ -2827,7 +2827,7 @@ const QUESTIONS = [
   "explanation": "Children must use an appropriate child restraint until they are 135 cm tall or turn 12 years old, whichever comes first. After this they can use an adult seat belt.",
   "hcRule": "Rule 102",
   "imageUrl": null,
-  "hint": "Rule 102: the child seat requirement ends at a height threshold or a birthday, whichever arrives sooner, not at a weight."
+  "hint": "The child seat requirement ends at a height threshold or a birthday, whichever arrives sooner, not at a weight."
  },
  {
   "id": "Q158",
@@ -2845,7 +2845,7 @@ const QUESTIONS = [
   "explanation": "Vehicles manufactured before seat belt fitting regulations came into effect may not have them. However, modern vehicles and all post-regulation vehicles must have seat belts.",
   "hcRule": "Rule 100",
   "imageUrl": null,
-  "hint": "Rule 100: some very old vehicles were built before belts had to be fitted, but all modern cars must have them."
+  "hint": "Some very old vehicles were built before belts had to be fitted, but all modern cars must have them."
  },
  {
   "id": "Q159",
@@ -2863,7 +2863,7 @@ const QUESTIONS = [
   "explanation": "Airbags are Supplemental Restraint Systems (SRS) designed to work with seat belts. Without a seat belt, an inflating airbag can cause fatal injuries. Always wear your seat belt.",
   "hcRule": "Rule 97",
   "imageUrl": null,
-  "hint": "Rule 97: airbags are a supplementary system, so they only work as intended with the belt worn as well."
+  "hint": "Airbags are a supplementary system, so they only work as intended with the belt worn as well."
  },
  {
   "id": "Q160",
@@ -2881,7 +2881,7 @@ const QUESTIONS = [
   "explanation": "ISOFIX is a standardised connection system that anchors child seats directly to the vehicle's chassis via metal brackets. It is more secure than using a seat belt alone and reduces incorrect fitting.",
   "hcRule": "Rule 102",
   "imageUrl": null,
-  "hint": "Rule 102: a standardised fitting that locks the seat to anchor points built into the car, with no belt needed."
+  "hint": "A standardised fitting that locks the seat to anchor points built into the car, with no belt needed."
  },
  {
   "id": "Q161",
@@ -2899,7 +2899,7 @@ const QUESTIONS = [
   "explanation": "The national speed limit on a single carriageway for cars and motorcycles is 60 mph. On a dual carriageway or motorway it is 70 mph. This is indicated by the circular white sign with a diagonal black stripe.",
   "hcRule": "Rule 124",
   "imageUrl": null,
-  "hint": "Rule 124: the national limit is lower on a single carriageway than on a dual, so learn both default figures."
+  "hint": "The national limit is lower on a single carriageway than on a dual, so learn both default figures."
  },
  {
   "id": "Q162",
@@ -2917,7 +2917,7 @@ const QUESTIONS = [
   "explanation": "Cars towing caravans or trailers are limited to 60 mph on motorways and dual carriageways, and 50 mph on single carriageways. They are also not permitted to use the right-hand lane on a 3-lane motorway.",
   "hcRule": "Rule 124",
   "imageUrl": null,
-  "hint": "Rule 124: towing lowers your limit below the ordinary motorway figure and keeps you out of the right-hand lane."
+  "hint": "Towing lowers your limit below the ordinary motorway figure and keeps you out of the right-hand lane."
  },
  {
   "id": "Q163",
@@ -2935,7 +2935,7 @@ const QUESTIONS = [
   "explanation": "The right-hand lane of a motorway is for overtaking only. You must move back to the left as soon as it is safe to do so after overtaking. Travelling in the right lane unnecessarily is 'lane hogging'.",
   "hcRule": "Rule 264",
   "imageUrl": null,
-  "hint": "Rule 264: the outside lane exists to pass slower traffic; sitting there with a clear lane to your left is an offence."
+  "hint": "The outside lane exists to pass slower traffic; sitting there with a clear lane to your left is an offence."
  },
  {
   "id": "Q164",
@@ -2953,7 +2953,7 @@ const QUESTIONS = [
   "explanation": "At an unmarked T-junction, the vehicle on the continuing road (major road) generally has priority over those joining it from the minor road. Always give way to traffic on the road you are joining.",
   "hcRule": "Rule 172",
   "imageUrl": null,
-  "hint": "Rule 172: traffic on the road you are joining keeps its priority, so vehicles emerging must give way."
+  "hint": "Traffic on the road you are joining keeps its priority, so vehicles emerging must give way."
  },
  {
   "id": "Q165",
@@ -2971,7 +2971,7 @@ const QUESTIONS = [
   "explanation": "At a roundabout, you must give way to traffic already circulating on the roundabout (from the right). Only enter when there is a safe gap.",
   "hcRule": "Rule 185",
   "imageUrl": null,
-  "hint": "Rule 185: you yield to traffic already circulating, not to vehicles still waiting to enter it."
+  "hint": "The rule protects traffic already in the junction. Who counts as already circulating?"
  },
  {
   "id": "Q166",
@@ -2989,7 +2989,7 @@ const QUESTIONS = [
   "explanation": "Lane hogging — staying in the middle or right lane when the left lane is clear — is illegal and can attract a fixed penalty. Always move back to the left after overtaking.",
   "hcRule": "Rule 264",
   "imageUrl": null,
-  "hint": "Rule 264: it is occupying a lane you do not need while the lane to your left runs clear, not simply speeding."
+  "hint": "It is occupying a lane you do not need while the lane to your left runs clear, not simply speeding."
  },
  {
   "id": "Q167",
@@ -3013,19 +3013,19 @@ const QUESTIONS = [
   "id": "Q168",
   "category": "rules-of-the-road",
   "subcategory": "junctions",
-  "question": "At a junction, you want to turn right but cannot see past vehicles parked near the junction. What should you do?",
+  "question": "You want to enter a yellow box junction. When may you enter?",
   "options": [
-   "A. Creep forward cautiously until you can see clearly, waiting for a safe gap",
-   "B. Edge out quickly and rely on other drivers to stop",
-   "C. Sound your horn and proceed",
-   "D. Wait for another driver to signal it is safe"
+   "A. Only if your exit road is clear",
+   "B. Whenever you are turning right",
+   "C. If you can wait in the box without blocking anyone",
+   "D. Only when the traffic lights are green"
   ],
   "correct": "A",
   "difficulty": "easy",
-  "explanation": "Creep slowly forward until you can see clearly in both directions. Never rely on other drivers to warn you. Never pull out until you are certain it is safe.",
-  "hcRule": "Rule 170",
+  "explanation": "A yellow box junction must be kept clear. You may enter only if your exit road is clear, or when turning right and prevented from completing the turn by oncoming traffic or other vehicles waiting to turn right.",
+  "hcRule": "Rule 174",
   "imageUrl": null,
-  "hint": "Rule 170: creep forward to gain a view before committing, and never move on another driver flashing or waving you out."
+  "hint": "Think about where you will be able to exit the box, not just where you enter it."
  },
  {
   "id": "Q169",
@@ -3043,7 +3043,7 @@ const QUESTIONS = [
   "explanation": "For exits past the 12 o'clock position (generally right turns or U-turns), approach in the right lane. Signal right on approach, keep right on the roundabout, signal left AFTER passing the exit before yours.",
   "hcRule": "Rule 186",
   "imageUrl": null,
-  "hint": "Rule 186: for an exit beyond twelve o clock, choose the lane that keeps you on the correct side of the ring."
+  "hint": "For an exit beyond twelve o clock, choose the lane that keeps you on the correct side of the ring."
  },
  {
   "id": "Q170",
@@ -3061,7 +3061,7 @@ const QUESTIONS = [
   "explanation": "A solid white centre line means you must not cross or straddle it. It is used where overtaking is dangerous — typically on bends, hills, or near junctions. A hazard warning line (long dashes) means do not cross unless safe.",
   "hcRule": "Rule 128",
   "imageUrl": null,
-  "hint": "Rule 128: a continuous centre line marks a stretch where crossing is banned, however clear the road may look."
+  "hint": "A continuous centre line marks a stretch where crossing is banned, however clear the road may look."
  },
  {
   "id": "Q171",
@@ -3079,7 +3079,7 @@ const QUESTIONS = [
   "explanation": "A give way line (two broken white lines) means you must give priority to traffic on the road you are joining. You do not have to stop unless necessary.",
   "hcRule": "Rule 172",
   "imageUrl": null,
-  "hint": "Rule 172: two broken lines across your lane mean give way; you need not stop if the road is clear."
+  "hint": "Two broken lines across your lane mean give way; you need not stop if the road is clear."
  },
  {
   "id": "Q172",
@@ -3097,7 +3097,7 @@ const QUESTIONS = [
   "explanation": "Variable speed limits displayed on smart motorway gantries are mandatory when displayed on a red-ringed sign. They are enforced by average speed cameras. Treat them the same as any fixed speed limit.",
   "hcRule": "Rule 261",
   "imageUrl": null,
-  "hint": "A red-ringed gantry figure is a mandatory limit enforced by average speed cameras, not advice."
+  "hint": "Match the number on the gantry to the limit it imposes — and how it is enforced."
  },
  {
   "id": "Q173",
@@ -3115,7 +3115,7 @@ const QUESTIONS = [
   "explanation": "A wrong-way driver is an extreme emergency. Flash, sound horn to warn them, and if a collision is imminent, steer to the left onto the hard shoulder or verge. Never stop in the carriageway.",
   "hcRule": "Rule 263",
   "imageUrl": null,
-  "hint": "Rule 263: an oncoming car in your lane is an emergency, so warn with lights and horn and be ready to take the verge."
+  "hint": "An oncoming car in your lane is an emergency, so warn with lights and horn and be ready to take the verge."
  },
  {
   "id": "Q174",
@@ -3133,7 +3133,7 @@ const QUESTIONS = [
   "explanation": "At a mini roundabout, as with all UK roundabouts, you travel anticlockwise around the central marking. You must give way to the right as usual.",
   "hcRule": "Rule 187",
   "imageUrl": null,
-  "hint": "Rule 187: every UK roundabout, including the mini ones, runs the same way round, unlike mainland Europe."
+  "hint": "Every UK roundabout, including the mini ones, runs the same way round, unlike mainland Europe."
  },
  {
   "id": "Q175",
@@ -3169,7 +3169,7 @@ const QUESTIONS = [
   "explanation": "The national speed limit for cars on a dual carriageway is 70 mph. Some stretches may have lower limits shown on signs. Vehicles towing trailers are limited to 60 mph.",
   "hcRule": "Rule 124",
   "imageUrl": null,
-  "hint": "Rule 124: a dual carriageway carries the higher national figure for cars unless signs show a lower one."
+  "hint": "A dual carriageway carries the higher national figure for cars unless signs show a lower one."
  },
  {
   "id": "Q177",
@@ -3187,7 +3187,7 @@ const QUESTIONS = [
   "explanation": "Plan ahead and begin moving to the left lane well before your exit. Use the countdown markers (three, two, one bar) to monitor your approach. Do not cut across lanes at the last second.",
   "hcRule": "Rule 273",
   "imageUrl": null,
-  "hint": "Rule 273: plan ahead and move into the left lane well before your exit - the countdown markers confirm it, they don't start it."
+  "hint": "Plan ahead and move into the left lane well before your exit - the countdown markers confirm it, they don't start it."
  },
  {
   "id": "Q178",
@@ -3205,7 +3205,7 @@ const QUESTIONS = [
   "explanation": "You must be certain there is a safe gap large enough for your complete manoeuvre before emerging. Do not rely on vehicles slowing — they may not. Never emerge on hope.",
   "hcRule": "Rule 172",
   "imageUrl": null,
-  "hint": "Rule 172: only emerge when you are certain the gap lets you clear the junction completely, not merely enter it."
+  "hint": "Only emerge when you are certain the gap lets you clear the junction completely, not merely enter it."
  },
  {
   "id": "Q179",
@@ -3223,7 +3223,7 @@ const QUESTIONS = [
   "explanation": "Unless signs or markings indicate otherwise, use the left lane when going straight ahead. Signal left as you pass the exit before yours to indicate you are leaving. Check right mirror before moving left.",
   "hcRule": "Rule 186",
   "imageUrl": null,
-  "hint": "Rule 186: going straight on normally uses the left-hand lane unless signs or markings direct otherwise."
+  "hint": "Think about your approach position and which exit the road markings point you to."
  },
  {
   "id": "Q180",
@@ -3241,7 +3241,7 @@ const QUESTIONS = [
   "explanation": "Even slightly exceeding the speed limit is illegal and increases stopping distances. In a 30 mph zone, even a few mph extra dramatically reduces reaction time to protect pedestrians.",
   "hcRule": "Rule 124",
   "imageUrl": null,
-  "hint": "Rule 124: a few mph over shortens your stopping margin and is still an endorsable offence, not a rounding error."
+  "hint": "A few mph over shortens your stopping margin and is still an endorsable offence, not a rounding error."
  },
  {
   "id": "Q181",
@@ -3259,7 +3259,7 @@ const QUESTIONS = [
   "explanation": "Diagonal white stripes or chevrons mark separation areas used to protect traffic turning right or to separate opposing traffic. You must not enter a hatched area bounded by a solid white line.",
   "hcRule": "Rule 130",
   "imageUrl": null,
-  "hint": "Rule 130: hatched areas edged with solid white are off limits, because they separate streams of traffic."
+  "hint": "Hatched areas edged with solid white are off limits, because they separate streams of traffic."
  },
  {
   "id": "Q182",
@@ -3277,7 +3277,7 @@ const QUESTIONS = [
   "explanation": "A flashing amber light at a pelican crossing means you may proceed only if the crossing is clear. Give way to any pedestrians still on the crossing.",
   "hcRule": "Rule 196",
   "imageUrl": null,
-  "hint": "Rule 196: flashing amber means yield to anyone still walking across, then move when it is clear."
+  "hint": "Flashing amber means give way to anyone still walking across, then move when it is clear."
  },
  {
   "id": "Q183",
@@ -3367,7 +3367,7 @@ const QUESTIONS = [
   "explanation": "A yellow box junction prevents vehicles blocking the junction. You must not enter until your exit is clear. Exception: you may enter to turn right if only oncoming traffic or vehicles turning right block you.",
   "hcRule": "Rule 174",
   "imageUrl": null,
-  "hint": "Rule 174: the yellow box exists to stop junction blocking, so only commit when the road beyond has room."
+  "hint": "The yellow box exists to stop junction blocking, so only commit when the road beyond has room."
  },
  {
   "id": "Q188",
@@ -3385,7 +3385,7 @@ const QUESTIONS = [
   "explanation": "This sign warns of a school crossing patrol (lollipop person) ahead. You must stop when the crossing patrol shows their stop sign — this is a legal requirement.",
   "hcRule": "Rule 210",
   "imageUrl": null,
-  "hint": "Rule 210: you MUST stop when a school crossing patrol shows a 'Stop for children' sign."
+  "hint": "This patrol controls the crossing. What are you required to do when it shows its sign?"
  },
  {
   "id": "Q189",
@@ -3421,7 +3421,7 @@ const QUESTIONS = [
   "explanation": "The zigzag markings on approaches to zebra crossings prohibit parking or overtaking. They ensure pedestrians and drivers have clear sightlines at the crossing.",
   "hcRule": "Rule 191",
   "imageUrl": null,
-  "hint": "Rule 191: keep the zigzag markings clear of parked cars so drivers and pedestrians can see each other."
+  "hint": "Keep the zigzag markings clear of parked cars so drivers and pedestrians can see each other."
  },
  {
   "id": "Q191",
@@ -3457,7 +3457,7 @@ const QUESTIONS = [
   "explanation": "The triangle showing a train with no barrier or gate warns of an unguarded level crossing. A gate or fence on the sign means a crossing with a barrier or gate. Stop, look and listen for trains before crossing.",
   "hcRule": "Rule 291",
   "imageUrl": null,
-  "hint": "Rule 291: slow down and be ready to stop at any level crossing, and never cross while the warning shows."
+  "hint": "Slow down and be ready to stop at any level crossing, and never cross while the warning shows."
  },
  {
   "id": "Q193",
@@ -3475,7 +3475,7 @@ const QUESTIONS = [
   "explanation": "A circular sign with a red border and a number is a mandatory maximum speed limit. You must not exceed this speed. A circular blue sign with a number is a minimum speed limit.",
   "hcRule": "Rule 124",
   "imageUrl": null,
-  "hint": "Rule 124: a number inside a red ring is the most you may do, not a target and not a minimum."
+  "hint": "A number inside a red ring is the most you may do, not a target and not a minimum."
  },
  {
   "id": "Q194",
@@ -3589,19 +3589,19 @@ const QUESTIONS = [
   "id": "Q200",
   "category": "road-signs",
   "subcategory": "warning-signs",
-  "question": "A triangular sign shows a car skidding to the right with wavy lines beneath it. What does it warn of?",
+  "question": "Which of these is a warning sign?",
   "options": [
-   "A. Speed humps ahead",
-   "B. Slippery road surface ahead",
-   "C. Gravel road ahead",
-   "D. Flooding ahead"
+   "A. A blue circle with a white arrow",
+   "B. A red-bordered triangle",
+   "C. A red ring with nothing inside",
+   "D. A blue rectangle with a white P"
   ],
   "correct": "B",
   "difficulty": "easy",
-  "explanation": "This warning sign indicates a risk of skidding — the road surface may be slippery due to ice, mud, water, or loose material. Reduce speed and drive smoothly.",
-  "hcRule": "Rule 109",
+  "explanation": "Warning signs are red-bordered triangles. They warn of a hazard ahead, such as a bend, a junction or a change in the road surface.",
+  "hcRule": "Traffic signs",
   "imageUrl": null,
-  "hint": "Wavy skid marks under a car mean grip may be poor, so ease off the accelerator and steer smoothly."
+  "hint": "Warning signs share a shape and a border colour; think about which option matches it."
  },
  {
   "id": "Q201",
@@ -3619,7 +3619,7 @@ const QUESTIONS = [
   "explanation": "You must not enter a yellow box junction unless your exit is clear. The exception is turning right — you may wait in the box for a gap in oncoming traffic, provided your exit is clear.",
   "hcRule": "Rule 174",
   "imageUrl": null,
-  "hint": "Rule 174: entry needs a clear exit, with one narrow exception for right-turning traffic held by oncoming vehicles."
+  "hint": "Entry needs a clear exit, with one narrow exception for right-turning traffic held by oncoming vehicles."
  },
  {
   "id": "Q202",
@@ -3637,7 +3637,7 @@ const QUESTIONS = [
   "explanation": "A blue circular sign with a white cycle symbol indicates a route for cyclists only — vehicles are not permitted. A shared route sign (blue rectangle) shows both a walking and cycling symbol.",
   "hcRule": "Rule 140",
   "imageUrl": null,
-  "hint": "Rule 140: a blue circle is an instruction, so a cycle symbol here means the route is for bikes alone."
+  "hint": "Blue circular signs are instructions. What does this one require of cyclists?"
  },
  {
   "id": "Q203",
@@ -4273,7 +4273,7 @@ const QUESTIONS = [
   "id": "Q238",
   "category": "accidents",
   "subcategory": "reporting",
-  "question": "How many days after an accident resulting in injury must you report to police if you did not do so at the scene?",
+  "question": "Within how long after an accident resulting in injury must you report to police if you did not do so at the scene?",
   "options": [
    "A. 24 hours",
    "B. 48 hours",
@@ -5979,21 +5979,21 @@ const QUESTIONS = [
   "id": "Q330",
   "category": "road-signs",
   "subcategory": "sign-recognition",
-  "question": "What does this sign warn of?",
+  "question": "You see this sign on a wet morning. What should you do?",
   "options": [
-   "A. A speed hump ahead",
-   "B. A gravel track ahead",
-   "C. A slippery road surface ahead",
-   "D. A flood warning area"
+   "A. Brake hard to test how much grip there is",
+   "B. Keep your speed and steer around the puddles",
+   "C. Ease off the accelerator and leave a bigger gap",
+   "D. Switch on your fog lights and carry on as normal"
   ],
   "correct": "C",
   "difficulty": "easy",
-  "explanation": "The skidding car warns that grip may be poor. Slow down and steer smoothly.",
+  "explanation": "The sign warns of a slippery road surface. In wet conditions, ease off gently, avoid harsh braking or steering, and leave more room in case you need to stop.",
   "hcRule": "Traffic signs",
   "imageUrl": null,
   "image": "assets/signs/slippery-road.webp",
   "imageAlt": "Red-bordered warning triangle showing a car with wavy skid marks",
-  "hint": "Skid marks under a car inside a triangle: think about the road surface."
+  "hint": "Think about what the sign says about grip, then choose the response that keeps your tyres working."
  },
  {
   "id": "Q331",
@@ -6013,7 +6013,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/no-motor-vehicles.webp",
   "imageAlt": "White circle with a red ring and black car and motorcycle symbols",
-  "hint": "A red ring with a car and a motorcycle inside: motor vehicles are being told no."
+  "hint": "Think about what a red ring means when it contains symbols."
  },
  {
   "id": "Q332",
@@ -6053,7 +6053,7 @@ const QUESTIONS = [
   "imageUrl": null,
   "image": "assets/signs/motorway-start.webp",
   "imageAlt": "Blue rectangular sign with the route number M 62 and a white motorway symbol",
-  "hint": "A blue rectangle with the motorway symbol: motorway rules begin here."
+  "hint": "Look at the symbol inside the blue rectangle, not the colour of the sign itself."
  },
  {
   "id": "Q334",

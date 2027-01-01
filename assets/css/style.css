@@ -1059,12 +1059,11 @@ html[data-theme="dark"] .review-option.opt-incorrect .opt-letter { color: #14110
   margin: 0 0 18px;
   display: flex;
   justify-content: center;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px;
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
 }
-.q-media img { width: 200px; max-width: 100%; height: auto; display: block; }
+.q-media img { width: 200px; max-width: 100%; max-height: 220px; height: auto; object-fit: contain; display: block; }
 
 /* ── Hint ─────────────────────────────────────────────────── */
 .hint-row { margin: 4px 0 16px; }
@@ -1160,7 +1159,7 @@ html[data-theme="dark"] .review-option.opt-incorrect .opt-letter { color: #14110
 .toast { background: #0f1b2d; color: #f7f5f0; }
 [data-theme="dark"] .toast { background: var(--yellow); color: #14110a; }
 
-.q-media { background: #fff; }
+.q-media { background: transparent; }
 .q-media img { border-radius: 6px; }
 
 /* Old compare snapshot keeps its own palette via inline overrides; everything else follows the tokens above. */

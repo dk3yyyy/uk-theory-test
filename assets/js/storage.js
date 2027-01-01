@@ -109,18 +109,15 @@ function _calculateStreak(sessions) {
     .sort((a, b) => new Date(b) - new Date(a));
 
   let streak = 0;
-  let current = new Date();
-  current.setHours(0, 0, 0, 0);
+  const expected = new Date();
+  expected.setHours(0, 0, 0, 0);
+  // A streak is still alive if the latest session was yesterday.
+  if (dates[0] !== expected.toDateString()) expected.setDate(expected.getDate() - 1);
 
   for (const dateStr of dates) {
-    const d = new Date(dateStr);
-    const diff = Math.round((current - d) / (1000 * 60 * 60 * 24));
-    if (diff === streak) {
-      streak++;
-      current = d;
-    } else {
-      break;
-    }
+    if (dateStr !== expected.toDateString()) break;
+    streak++;
+    expected.setDate(expected.getDate() - 1);
   }
   return streak;
 }
